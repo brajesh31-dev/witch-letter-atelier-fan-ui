@@ -4,7 +4,7 @@ Select eligible fictional parcels within a configurable count cap and compute ac
 
 ## Installation and usage
 
-Planned code-only package: `npm install @brajesh31-dev/wla-batch-selector --registry=https://npm.pkg.github.com`. Use source until publication is verified.
+[Public code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-batch-selector): `npm install @brajesh31-dev/wla-batch-selector@0.1.0 --registry=https://npm.pkg.github.com`. Exact archive SHA512 and actual public listing verified via [registry run](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51788834099), [all97 strict Pages](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51788504811), and [final preview strict TypeScript/audit](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51788160572).
 
 ```html
 <script type="module" src="./index.js"></script>
