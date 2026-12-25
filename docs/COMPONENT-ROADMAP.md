@@ -1,6 +1,6 @@
 # Component roadmap: 97 genuinely distinct controls
 
-This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Thirty-nine currently satisfy those requirements; every other row is a design proposal, not an implemented component.
+This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Forty-two currently satisfy those requirements; every other row is a design proposal, not an implemented component.
 
 Each control owns native browser interactions where possible, supports keyboard and touch, writes only text into dynamic text nodes, avoids unnecessary data access, and suppresses nonessential movement when reduced motion is requested. All decoration is original and fictional. Controls involving correspondence are local UI abstractions, not actual messages, reservations, deliveries or payments.
 
@@ -25,7 +25,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Reply Thread | Expand and collapse nested local correspondence entries | Planned |
 | Envelope Insert | Add/remove fictional letter inserts constrained by displayed capacity | Verified live |
 | Ribbon Toggle | Independently toggle a local binding-state indicator | Planned |
-| Postmark Clock | Pick a local date and time with a stamped preview | Planned |
+| Postmark Clock | Pick a local date and time with a stamped preview | Verified live |
 | Contact Picker | Search and select an entry from caller-supplied fictional contacts | Planned |
 | Message Status | A read-only step indicator representing caller-provided delivery states | Planned |
 
@@ -51,7 +51,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Herbarium Matrix | Select a row-and-column intersection in a native table grid | Verified live |
 | Stencil Mirror | Toggle original ornamental preview between mirror orientations | Planned |
 | Border Insets | Edit four independently bounded margin values reflected in a preview | Verified live |
-| Color Harmony | Visualize a simple HSL hue rotation with contrast text, no asset fetching | Planned |
+| Color Harmony | Visualize a simple HSL hue rotation with contrast text, no asset fetching | Verified live |
 | Catalog Breadcrumbs | Navigate an explicitly supplied hierarchy path and backtrack | Planned |
 
 ## 03 — Parcel dispatch (20)
@@ -117,7 +117,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Atelier Budget | Add and remove fictional numeric expense entries with total | Verified live |
 | Workload Gauge | Compare caller-defined capacity and assigned work, labeling overflow | Planned |
 | Deadline Sorter | Sort local task deadlines and surface invalid dates | Planned |
-| Overlap Checker | Show overlaps between two editable local planning intervals | Planned |
+| Overlap Checker | Show overlaps between two editable local planning intervals | Verified live |
 | Resource Assignment | Assign caller-defined fictional resources with capacity constraints | Verified live |
 | Task Notes | Add/remove task notes with a bounded text length | Planned |
 | Progress Compare | Compare two supplied completion values using labeled bars | Planned |
@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 39. Unimplemented: 58. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 42. Unimplemented: 55. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
