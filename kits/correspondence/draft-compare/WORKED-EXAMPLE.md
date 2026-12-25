@@ -6,7 +6,7 @@ Use in a local revision review to show added, removed and unchanged fictional li
 
 ## Expected fixture behavior
 
-Fixture before First|Old|Last versus after First|New|Last gives same,removed,added,same. Edit after to match →3 same, companion empty. Set after '<img>' literally and replace before with220 lines→200 silently. Disabled input no mutation; reconnect and edit Yes gives one event.
+Fixture before First|Old|Last versus after First|New|Last gives same,removed,added,same. Edit after to match →3 same, companion empty. Set afterText '<img>' literally and replace beforeText with220 lines→200 silently. Disabled input no mutation; reconnect and edit Yes gives one event.
 
 This describes expected behavior from the reviewed source and its existing fixture. It does not assert an independent additional browser test or external service result.
 
