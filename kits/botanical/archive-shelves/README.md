@@ -23,4 +23,4 @@ Test independent filter state, multiple category OR behavior, clear, literal cal
 
 ## Installation
 
-Planned code-only package: `npm install @brajesh31-dev/wla-archive-shelves --registry=https://npm.pkg.github.com`. Until publication is verified, use source. License: original code MIT only.
+Public [GitHub code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-archive-shelves): `npm install @brajesh31-dev/wla-archive-shelves@0.1.0 --registry=https://npm.pkg.github.com`. Actual browser fixture, exact code-only inventory and registry publication passed in [Actions 51750503421](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51750503421). Public deployed JS and standalone demo matched the tested source byte-for-byte in the [eighteen-control gallery](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/?v=ef41dad). License: original code MIT only.
