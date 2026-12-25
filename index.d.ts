@@ -7,3 +7,6 @@ export * from './kits/botanical/palette-compare/index.js';
 export * from './kits/reading-room/reading-bookmark/index.js';
 export * from './kits/planning/date-range/index.js';
 export * from './kits/planning/workroom-board/index.js';
+export * from './kits/correspondence/stationery-grid/index.js';
+export * from './kits/reading-room/reading-timer/index.js';
+export * from './kits/planning/inventory-editor/index.js';
