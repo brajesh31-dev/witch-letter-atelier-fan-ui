@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.10.0",
-  "description": "Incremental original native web component preview: thirty verified stationery controls",
+  "version": "0.11.0",
+  "description": "Incremental original native web component preview: thirty-three verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -129,6 +129,18 @@
     "./parcel-dimensions": {
       "types": "./kits/dispatch/parcel-dimensions/index.d.ts",
       "import": "./kits/dispatch/parcel-dimensions/index.js"
+    },
+    "./border-insets": {
+      "types": "./kits/botanical/border-insets/index.d.ts",
+      "import": "./kits/botanical/border-insets/index.js"
+    },
+    "./reading-drawer": {
+      "types": "./kits/reading-room/reading-drawer/index.d.ts",
+      "import": "./kits/reading-room/reading-drawer/index.js"
+    },
+    "./weight-bands": {
+      "types": "./kits/dispatch/weight-bands/index.d.ts",
+      "import": "./kits/dispatch/weight-bands/index.js"
     }
   },
   "files": [
@@ -195,7 +207,13 @@
     "kits/botanical/specimen-sort/index.js",
     "kits/botanical/specimen-sort/index.d.ts",
     "kits/dispatch/parcel-dimensions/index.js",
-    "kits/dispatch/parcel-dimensions/index.d.ts"
+    "kits/dispatch/parcel-dimensions/index.d.ts",
+    "kits/botanical/border-insets/index.js",
+    "kits/botanical/border-insets/index.d.ts",
+    "kits/reading-room/reading-drawer/index.js",
+    "kits/reading-room/reading-drawer/index.d.ts",
+    "kits/dispatch/weight-bands/index.js",
+    "kits/dispatch/weight-bands/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
