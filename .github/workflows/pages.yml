@@ -66,6 +66,12 @@ jobs:
           cp kits/botanical/herbarium-tag-builder/{index.js,demo.html} _site/kits/botanical/herbarium-tag-builder/
           mkdir -p _site/kits/dispatch/timeline-range
           cp kits/dispatch/timeline-range/{index.js,demo.html} _site/kits/dispatch/timeline-range/
+          mkdir -p _site/kits/reading-room/annotation-list
+          cp kits/reading-room/annotation-list/{index.js,demo.html} _site/kits/reading-room/annotation-list/
+          mkdir -p _site/kits/botanical/archive-shelves
+          cp kits/botanical/archive-shelves/{index.js,demo.html} _site/kits/botanical/archive-shelves/
+          mkdir -p _site/kits/planning/day-schedule
+          cp kits/planning/day-schedule/{index.js,demo.html} _site/kits/planning/day-schedule/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
