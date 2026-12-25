@@ -1,9 +1,9 @@
-name: Publish verified seventy-five-component preview batch
+name: Publish verified seventy-eight-component preview batch
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['publication/preview-v0.25.0.json']
+    paths: ['publication/preview-v0.26.0.json']
 permissions:
   contents: read
 jobs:
@@ -16,7 +16,7 @@ jobs:
       packages: write
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - name: Recheck seventy-five components and umbrella entry point in browser
+      - name: Recheck seventy-eight components and umbrella entry point in browser
         run: |
           set -euo pipefail
           python3 -m http.server 8767 --bind 127.0.0.1 >/tmp/wla-server.log 2>&1 &
@@ -32,7 +32,7 @@ jobs:
       - name: Enforce exact code-only inventories before publishing
         run: |
           set -euo pipefail
-          for path in kits/botanical/pressed-leaf-accordion kits/dispatch/parcel-counter kits/reading-room/quote-card; do
+          for path in kits/correspondence/script-size kits/dispatch/dispatch-filter kits/planning/weekly-goal; do
             (cd "$path" && npm pack --offline --dry-run --json >/tmp/wla-individual.json && node -e 'const got=require("/tmp/wla-individual.json")[0].files.map(x=>x.path).sort().join(",");if(got!=="LICENSE,README.md,index.d.ts,index.js,package.json")throw Error(got)')
           done
           npm pack --offline --dry-run --json >/tmp/wla-umbrella.json
@@ -40,7 +40,7 @@ jobs:
           import fs from 'node:fs';
           const packed=JSON.parse(fs.readFileSync('/tmp/wla-umbrella.json','utf8'))[0].files.map(x=>x.path).sort();
           const allowed=['LICENSE','README.md','index.js','index.d.ts','package.json'];
-          for (const path of ['kits/correspondence/seal-press','kits/dispatch/dispatch-window','kits/botanical/archive-index','kits/correspondence/letter-composer','kits/dispatch/route-sequence','kits/botanical/palette-compare','kits/reading-room/reading-bookmark','kits/planning/date-range','kits/planning/workroom-board','kits/correspondence/stationery-grid','kits/reading-room/reading-timer','kits/planning/inventory-editor','kits/correspondence/draft-compare','kits/botanical/herbarium-tag-builder','kits/dispatch/timeline-range','kits/reading-room/annotation-list','kits/botanical/archive-shelves','kits/planning/day-schedule','kits/correspondence/envelope-sizer','kits/reading-room/reader-settings','kits/planning/atelier-budget','kits/correspondence/fold-layout','kits/dispatch/pickup-queue','kits/reading-room/reading-ruler','kits/correspondence/address-block','kits/botanical/herbarium-matrix','kits/planning/stage-history','kits/correspondence/letter-pagination','kits/botanical/specimen-sort','kits/dispatch/parcel-dimensions','kits/botanical/border-insets','kits/reading-room/reading-drawer','kits/dispatch/weight-bands','kits/correspondence/signature-field','kits/reading-room/chapter-outline','kits/dispatch/label-format','kits/correspondence/envelope-insert','kits/dispatch/route-map','kits/planning/resource-assignment','kits/botanical/color-harmony','kits/correspondence/postmark-clock','kits/planning/overlap-checker','kits/botanical/bookplate-editor','kits/dispatch/delivery-calendar','kits/reading-room/footnote-viewer','kits/correspondence/correspondence-tabs','kits/botanical/catalog-breadcrumbs','kits/reading-room/page-zoom','kits/correspondence/stamp-composer','kits/botanical/archive-search-tokens','kits/dispatch/compartment-selector','kits/correspondence/ink-swatch','kits/dispatch/parcel-compare','kits/planning/planning-summary','kits/dispatch/label-duplex','kits/reading-room/index-navigator','kits/planning/deadline-sorter','kits/correspondence/reply-thread','kits/botanical/pattern-tile-picker','kits/planning/workload-gauge','kits/dispatch/route-legend','kits/botanical/paper-gauge','kits/reading-room/text-preview-truncation','kits/correspondence/contact-picker','kits/reading-room/page-spread','kits/planning/appointment-choice','kits/correspondence/message-status','kits/botanical/stencil-mirror','kits/planning/progress-compare','kits/correspondence/letter-stack','kits/botanical/flower-calendar','kits/planning/task-priority','kits/botanical/pressed-leaf-accordion','kits/dispatch/parcel-counter','kits/reading-room/quote-card']) for(const file of ['index.js','index.d.ts','README.md','LICENSE']) allowed.push(path+'/'+file);
+          for (const path of ['kits/correspondence/seal-press','kits/dispatch/dispatch-window','kits/botanical/archive-index','kits/correspondence/letter-composer','kits/dispatch/route-sequence','kits/botanical/palette-compare','kits/reading-room/reading-bookmark','kits/planning/date-range','kits/planning/workroom-board','kits/correspondence/stationery-grid','kits/reading-room/reading-timer','kits/planning/inventory-editor','kits/correspondence/draft-compare','kits/botanical/herbarium-tag-builder','kits/dispatch/timeline-range','kits/reading-room/annotation-list','kits/botanical/archive-shelves','kits/planning/day-schedule','kits/correspondence/envelope-sizer','kits/reading-room/reader-settings','kits/planning/atelier-budget','kits/correspondence/fold-layout','kits/dispatch/pickup-queue','kits/reading-room/reading-ruler','kits/correspondence/address-block','kits/botanical/herbarium-matrix','kits/planning/stage-history','kits/correspondence/letter-pagination','kits/botanical/specimen-sort','kits/dispatch/parcel-dimensions','kits/botanical/border-insets','kits/reading-room/reading-drawer','kits/dispatch/weight-bands','kits/correspondence/signature-field','kits/reading-room/chapter-outline','kits/dispatch/label-format','kits/correspondence/envelope-insert','kits/dispatch/route-map','kits/planning/resource-assignment','kits/botanical/color-harmony','kits/correspondence/postmark-clock','kits/planning/overlap-checker','kits/botanical/bookplate-editor','kits/dispatch/delivery-calendar','kits/reading-room/footnote-viewer','kits/correspondence/correspondence-tabs','kits/botanical/catalog-breadcrumbs','kits/reading-room/page-zoom','kits/correspondence/stamp-composer','kits/botanical/archive-search-tokens','kits/dispatch/compartment-selector','kits/correspondence/ink-swatch','kits/dispatch/parcel-compare','kits/planning/planning-summary','kits/dispatch/label-duplex','kits/reading-room/index-navigator','kits/planning/deadline-sorter','kits/correspondence/reply-thread','kits/botanical/pattern-tile-picker','kits/planning/workload-gauge','kits/dispatch/route-legend','kits/botanical/paper-gauge','kits/reading-room/text-preview-truncation','kits/correspondence/contact-picker','kits/reading-room/page-spread','kits/planning/appointment-choice','kits/correspondence/message-status','kits/botanical/stencil-mirror','kits/planning/progress-compare','kits/correspondence/letter-stack','kits/botanical/flower-calendar','kits/planning/task-priority','kits/botanical/pressed-leaf-accordion','kits/dispatch/parcel-counter','kits/reading-room/quote-card','kits/correspondence/script-size','kits/dispatch/dispatch-filter','kits/planning/weekly-goal']) for(const file of ['index.js','index.d.ts','README.md','LICENSE']) allowed.push(path+'/'+file);
           if (packed.join(',')!==allowed.sort().join(',')) throw Error(packed.join(','));
           JS
       - name: Publish three new code-only components and umbrella update to GitHub Packages
@@ -51,6 +51,6 @@ jobs:
           set -euo pipefail
           trap 'rm -f "$NPM_CONFIG_USERCONFIG"' EXIT
           printf '%s\n' '@brajesh31-dev:registry=https://npm.pkg.github.com' '//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}' > "$NPM_CONFIG_USERCONFIG"
-          for path in kits/botanical/pressed-leaf-accordion kits/dispatch/parcel-counter kits/reading-room/quote-card .; do
+          for path in kits/correspondence/script-size kits/dispatch/dispatch-filter kits/planning/weekly-goal .; do
             (cd "$path" && npm publish --registry=https://npm.pkg.github.com --access public)
           done
