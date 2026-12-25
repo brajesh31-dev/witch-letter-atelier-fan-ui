@@ -1,0 +1,53 @@
+name: Publish verified three-component preview packages
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Recheck three components and umbrella entry point in browser
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8767 --bind 127.0.0.1 >/tmp/wla-server.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          curl --retry 5 --retry-connrefused --fail --silent http://127.0.0.1:8767/ >/dev/null
+          browser="$(command -v google-chrome || command -v chromium || true)"
+          test -x "$browser"
+          for fixture in $(find kits -name '*test.html'); do
+            "$browser" --headless --disable-gpu --dump-dom --virtual-time-budget=3000 "http://127.0.0.1:8767/$fixture" > /tmp/wla-contract.html
+            grep -q 'data-result="pass"' /tmp/wla-contract.html
+          done
+      - name: Enforce exact code-only inventories before publishing
+        run: |
+          set -euo pipefail
+          for path in kits/dispatch/dispatch-window kits/botanical/archive-index; do
+            (cd "$path" && npm pack --offline --dry-run --json >/tmp/wla-individual.json && node -e 'const got=require("/tmp/wla-individual.json")[0].files.map(x=>x.path).sort().join(",");if(got!=="LICENSE,README.md,index.d.ts,index.js,package.json")throw Error(got)')
+          done
+          npm pack --offline --dry-run --json >/tmp/wla-umbrella.json
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          const packed=JSON.parse(fs.readFileSync('/tmp/wla-umbrella.json','utf8'))[0].files.map(x=>x.path).sort();
+          const allowed=['LICENSE','README.md','index.js','index.d.ts','package.json'];
+          for (const path of ['kits/correspondence/seal-press','kits/dispatch/dispatch-window','kits/botanical/archive-index']) for(const file of ['index.js','index.d.ts','README.md','LICENSE']) allowed.push(path+'/'+file);
+          if (packed.join(',')!==allowed.sort().join(',')) throw Error(packed.join(','));
+          JS
+      - name: Publish three new code-only packages to GitHub Packages
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NPM_CONFIG_USERCONFIG: /tmp/wla-preview-packages.npmrc
+        run: |
+          set -euo pipefail
+          trap 'rm -f "$NPM_CONFIG_USERCONFIG"' EXIT
+          printf '%s\n' '@brajesh31-dev:registry=https://npm.pkg.github.com' '//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}' > "$NPM_CONFIG_USERCONFIG"
+          for path in kits/dispatch/dispatch-window kits/botanical/archive-index .; do
+            (cd "$path" && npm publish --registry=https://npm.pkg.github.com --access public)
+          done
