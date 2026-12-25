@@ -1,4 +1,4 @@
-// Aggregate import for the eighty-four independently tested native custom elements.
+// Aggregate import for the eighty-seven independently tested native custom elements.
 export { WlaSealPress } from './kits/correspondence/seal-press/index.js';
 export { WlaDispatchWindow } from './kits/dispatch/dispatch-window/index.js';
 export { WlaArchiveIndex } from './kits/botanical/archive-index/index.js';
@@ -83,3 +83,6 @@ export { WlaDeliveryMilestones } from './kits/dispatch/delivery-milestones/index
 export { WlaPaperTextureSlider } from './kits/botanical/paper-texture-slider/index.js';
 export { WlaSpecimenDrawer } from './kits/botanical/specimen-drawer/index.js';
 export { WlaSortableDispatchTable } from './kits/dispatch/sortable-dispatch-table/index.js';
+export { WlaDestinationMatrix } from './kits/dispatch/destination-matrix/index.js';
+export { WlaReadingProgress } from './kits/reading-room/reading-progress/index.js';
+export { WlaTaskNotes } from './kits/planning/task-notes/index.js';
