@@ -1,6 +1,6 @@
 {
   "name": "@brajesh31-dev/wla-dispatch-filter",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Filter caller-supplied fictional dispatch records by multiple explicit status checkboxes.",
   "type": "module",
   "main": "./index.js",
