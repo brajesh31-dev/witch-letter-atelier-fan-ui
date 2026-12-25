@@ -88,3 +88,6 @@ export * from './kits/planning/task-notes/index.js';
 export * from './kits/botanical/motif-favorites/index.js';
 export * from './kits/reading-room/chapter-search/index.js';
 export * from './kits/reading-room/font-switch/index.js';
+export * from './kits/botanical/leaf-count-stepper/index.js';
+export * from './kits/reading-room/reading-mode/index.js';
+export * from './kits/reading-room/shelf-arrangement/index.js';
