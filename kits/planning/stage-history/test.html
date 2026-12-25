@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Stage History contract</title>
+<wla-stage-history id="a"></wla-stage-history><wla-stage-history id="b"></wla-stage-history><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),select=a.shadowRoot.querySelector('select'),btn=n=>a.shadowRoot.querySelector('[data-action='+n+']');let events=[];const assert=(p,m)=>{if(!p)throw Error(m)},apply=v=>{select.value=v;select.dispatchEvent(new Event('change'));btn('apply').click()};
+try{document.addEventListener('wla-stage-history-change',e=>events.push(e.detail));assert(btn('undo').disabled&&btn('redo').disabled&&a.current==='Draft','initial state');
+apply('Review');apply('Filed');assert(a.history.join()==='Draft,Review,Filed'&&b.current==='Draft'&&events[1].index===2,'real linear history isolated');
+btn('undo').click();assert(a.current==='Review'&&!btn('redo').disabled,'undo');
+btn('redo').click();assert(a.current==='Filed'&&events[3].action==='redo','redo');
+btn('undo').click();apply('Draft');assert(a.history.join()==='Draft,Review,Draft'&&btn('redo').disabled,'new action after undo truncates future');
+a.disabled=true;btn('undo').click();assert(a.current==='Draft'&&events.length===6,'disabled');a.disabled=false;
+a.stages=['<img>','Next'];assert(!a.shadowRoot.querySelector('img')&&a.history.length===1,'safe replacement resets local history');
+a.remove();document.body.append(a);apply('Next');assert(a.current==='Next'&&events.length===7,'reconnect');
+result.value='PASS: stage history';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
