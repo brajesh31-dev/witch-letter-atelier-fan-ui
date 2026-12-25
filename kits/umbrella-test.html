@@ -1,13 +1,14 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><title>Umbrella module browser contract</title>
 <wla-seal-press></wla-seal-press><wla-dispatch-window></wla-dispatch-window><wla-archive-index></wla-archive-index>
+<wla-letter-composer></wla-letter-composer><wla-route-sequence></wla-route-sequence><wla-palette-compare></wla-palette-compare>
 <output id="result">Pending</output>
 <script type="module">
-import {WlaSealPress,WlaDispatchWindow,WlaArchiveIndex} from '../index.js';
+import {WlaSealPress,WlaDispatchWindow,WlaArchiveIndex,WlaLetterComposer,WlaRouteSequence,WlaPaletteCompare} from '../index.js';
 const result=document.querySelector('#result');
 try{
- for(const [name,ctor] of [['wla-seal-press',WlaSealPress],['wla-dispatch-window',WlaDispatchWindow],['wla-archive-index',WlaArchiveIndex]]){
+ for(const [name,ctor] of [['wla-seal-press',WlaSealPress],['wla-dispatch-window',WlaDispatchWindow],['wla-archive-index',WlaArchiveIndex],['wla-letter-composer',WlaLetterComposer],['wla-route-sequence',WlaRouteSequence],['wla-palette-compare',WlaPaletteCompare]]){
   if(customElements.get(name)!==ctor||!(document.querySelector(name) instanceof ctor))throw Error('Registration failed: '+name);
  }
- result.value='PASS: all three independent custom-element constructors loaded from umbrella import';document.documentElement.dataset.result='pass';
+ result.value='PASS: all six independent custom-element constructors loaded from umbrella import';document.documentElement.dataset.result='pass';
 }catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
 </script></html>
