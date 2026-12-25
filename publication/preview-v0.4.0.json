@@ -1,0 +1,28 @@
+{
+  "format": "witch-letter-preview-publication-manifest/1",
+  "status": "requested; publication outcome is recorded by GitHub Actions",
+  "galleryVerifiedSource": "4f4280eb59ea5c687c2a2f5c862f90032bb90638",
+  "browserContractRun": 51747334697,
+  "packages": [
+    {
+      "name": "@brajesh31-dev/wla-stationery-grid",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-reading-timer",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-inventory-editor",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/witch-letter-atelier-ui",
+      "version": "0.4.0"
+    }
+  ],
+  "registry": "https://npm.pkg.github.com",
+  "licenseScope": "original code only",
+  "knownComponents": 12,
+  "finalTarget": 97
+}
