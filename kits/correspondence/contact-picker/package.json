@@ -1,6 +1,6 @@
 {
   "name": "@brajesh31-dev/wla-contact-picker",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Search caller-supplied fictional names and roles then select or clear a local contact.",
   "type": "module",
   "main": "./index.js",
