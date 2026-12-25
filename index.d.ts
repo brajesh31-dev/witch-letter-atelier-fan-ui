@@ -73,3 +73,6 @@ export * from './kits/planning/task-priority/index.js';
 export * from './kits/botanical/pressed-leaf-accordion/index.js';
 export * from './kits/dispatch/parcel-counter/index.js';
 export * from './kits/reading-room/quote-card/index.js';
+export * from './kits/correspondence/script-size/index.js';
+export * from './kits/dispatch/dispatch-filter/index.js';
+export * from './kits/planning/weekly-goal/index.js';
