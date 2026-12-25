@@ -51,14 +51,15 @@ try{
     assert(data.scroll<=data.width+2,'document horizontal overflow '+path+' '+JSON.stringify({width:data.width,scroll:data.scroll}));
     return data;
   }
+  async function diagnoseViewport(width,path){
+    const overflow=await evaluate(`(()=>{const hits=[];const walk=(root)=>{for(const e of root.querySelectorAll('*')){const r=e.getBoundingClientRect();if(r.width&&r.right>${width}+1)hits.push({tag:e.localName,cls:typeof e.className==='string'?e.className:'svg',host:e.getRootNode().host?.localName??null,left:Math.round(r.left*10)/10,right:Math.round(r.right*10)/10,width:Math.round(r.width*10)/10,scroll:e.scrollWidth,client:e.clientWidth});if(e.shadowRoot)walk(e.shadowRoot)}};walk(document);return {inner:innerWidth,root:document.documentElement.clientWidth,screen:screen.width,body:document.body.scrollWidth,visual:visualViewport.width,overflow:hits.sort((a,b)=>b.right-a.right).slice(0,20)}})()`);
+    console.error('Viewport geometry diagnostic',path,JSON.stringify(overflow));
+  }
   const tags=catalog.components.map(x=>x.tag);
   for(const width of [930,390,320])for(const reduced of [false,true]){
     await viewport(width,reduced);
     const result=await navigate('index.html',tags);
-    if(result.width!==width){
-      const overflow=await evaluate(`(()=>{const hits=[];const walk=(root)=>{for(const e of root.querySelectorAll('*')){const r=e.getBoundingClientRect();if(r.width&&r.right>${width}+1)hits.push({tag:e.localName,cls:typeof e.className==='string'?e.className:'svg',host:e.getRootNode().host?.localName??null,left:Math.round(r.left*10)/10,right:Math.round(r.right*10)/10,width:Math.round(r.width*10)/10,scroll:e.scrollWidth,client:e.clientWidth});if(e.shadowRoot)walk(e.shadowRoot)}};walk(document);return {inner:innerWidth,root:document.documentElement.clientWidth,screen:screen.width,body:document.body.scrollWidth,visual:visualViewport.width,overflow:hits.sort((a,b)=>b.right-a.right).slice(0,20)}})()`);
-      console.error('Viewport geometry diagnostic',JSON.stringify(overflow));
-    }
+    if(result.width!==width)await diagnoseViewport(width,'index.html');
     assert(result.width===width,'actual gallery viewport width '+result.width+' expected '+width);
     assert(result.reduce===reduced,'motion preference not applied');
     // Host gallery search must narrow actual section visibility and reset accurately.
@@ -67,7 +68,7 @@ try{
     console.log('Gallery',width,reduced?'reduce':'motion',tags.length,'dual instances');
   }
   await viewport(390,true);
-  for(const c of catalog.components){const result=await navigate(c.demo,[c.tag]);assert(result.reduce&&result.width===390,'actual demo viewport/motion mismatch '+c.tag+' '+result.width);console.log('Standalone',c.tag,result.width,'dual instances')}
+  for(const c of catalog.components){const result=await navigate(c.demo,[c.tag]);if(result.width!==390)await diagnoseViewport(390,c.demo);assert(result.reduce&&result.width===390,'actual demo viewport/motion mismatch '+c.tag+' '+result.width);console.log('Standalone',c.tag,result.width,'dual instances')}
   assert(errors.length===0,'browser errors: '+errors.join('\n'));
   assert(external.length===0,'unexpected external requests: '+external.join('\n'));
   assert(httpErrors.length===0,'HTTP errors: '+httpErrors.join('\n'));
