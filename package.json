@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.28.0",
-  "description": "Incremental original native web component preview: eighty-four verified stationery controls",
+  "version": "0.29.0",
+  "description": "Incremental original native web component preview: eighty-seven verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -345,6 +345,18 @@
     "./sortable-dispatch-table": {
       "types": "./kits/dispatch/sortable-dispatch-table/index.d.ts",
       "import": "./kits/dispatch/sortable-dispatch-table/index.js"
+    },
+    "./destination-matrix": {
+      "types": "./kits/dispatch/destination-matrix/index.d.ts",
+      "import": "./kits/dispatch/destination-matrix/index.js"
+    },
+    "./reading-progress": {
+      "types": "./kits/reading-room/reading-progress/index.d.ts",
+      "import": "./kits/reading-room/reading-progress/index.js"
+    },
+    "./task-notes": {
+      "types": "./kits/planning/task-notes/index.d.ts",
+      "import": "./kits/planning/task-notes/index.js"
     }
   },
   "files": [
@@ -531,7 +543,19 @@
     "kits/dispatch/sortable-dispatch-table/README.md",
     "kits/dispatch/sortable-dispatch-table/LICENSE",
     "kits/dispatch/sortable-dispatch-table/index.js",
-    "kits/dispatch/sortable-dispatch-table/index.d.ts"
+    "kits/dispatch/sortable-dispatch-table/index.d.ts",
+    "kits/dispatch/destination-matrix/README.md",
+    "kits/dispatch/destination-matrix/LICENSE",
+    "kits/dispatch/destination-matrix/index.js",
+    "kits/dispatch/destination-matrix/index.d.ts",
+    "kits/reading-room/reading-progress/README.md",
+    "kits/reading-room/reading-progress/LICENSE",
+    "kits/reading-room/reading-progress/index.js",
+    "kits/reading-room/reading-progress/index.d.ts",
+    "kits/planning/task-notes/README.md",
+    "kits/planning/task-notes/LICENSE",
+    "kits/planning/task-notes/index.js",
+    "kits/planning/task-notes/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
