@@ -64,3 +64,6 @@ export * from './kits/reading-room/text-preview-truncation/index.js';
 export * from './kits/correspondence/contact-picker/index.js';
 export * from './kits/reading-room/page-spread/index.js';
 export * from './kits/planning/appointment-choice/index.js';
+export * from './kits/correspondence/message-status/index.js';
+export * from './kits/botanical/stencil-mirror/index.js';
+export * from './kits/planning/progress-compare/index.js';
