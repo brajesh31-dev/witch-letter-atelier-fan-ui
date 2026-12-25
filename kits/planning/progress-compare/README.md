@@ -4,7 +4,7 @@ Compare two completed/total values using proportional native bars and signed del
 
 ## Install and use
 
-Planned code-only package: `npm install @brajesh31-dev/wla-progress-compare --registry=https://npm.pkg.github.com`. Until publication is verified, use source.
+[Public code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-progress-compare): `npm install @brajesh31-dev/wla-progress-compare@0.1.0 --registry=https://npm.pkg.github.com`. Publication and unauthenticated package listing confirmed. [Hosted package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51771415756); [live Pages verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51771381423).
 
 ```html
 <script type="module" src="./index.js"></script>
