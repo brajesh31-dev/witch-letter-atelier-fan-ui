@@ -2,6 +2,13 @@
 
 This document separates source work from confirmed public artifacts. A preview is not a production release; no number in an unpublished source tree is a claim of public availability. Individual package versions remain immutable. An independently verified correction receives a new patch version rather than altering an existing archive.
 
+## Verified public preview v0.31.0
+
+- 93 original standalone controls verified live and publicly packaged, 94 distinct names including umbrella v0.31.0. Leaf Count Stepper, Reading Mode and Shelf Arrangement public v0.1.0.
+- Actual direct public review verified SVG leaf count and disabled minimum/maximum, local actual contrast palettes and system preference without changing global background, and capacity-aware shelf reordering/transfers with exact focus and companion isolation. Zero site-origin console errors.
+- [Strict Pages run 51786831245](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51786831245), [same-source CodeQL 51786831199](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51786831199), [strict linked93 TypeScript/audit 51786389958](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51786389958) all success. Actual public gallery93/catalog93/sitemap94, new runtime bytes and canonical metadata verified.
+- [Exact registry 51787228691](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51787228691) verified all four original-code archives and public versions. Source of final four controls uploaded; final hosted/public/final documentation gates remain pending.
+
 ## Verified public preview v0.30.0
 
 - 90 original components actually live and 91 distinct public package names, umbrella v0.30.0. New Motif Favorites, Chapter Search and Font Switch were published v0.1.0 after hosted/browser/type/registry gates.
@@ -50,7 +57,7 @@ This document separates source work from confirmed public artifacts. A preview i
 
 ## In development before the final edition
 
-- Leaf Count Stepper, Reading Mode and Shelf Arrangement source committed; hosted/public stages pending.
+- Slot Capacity Meter, Batch Selector, Passage Checklist and Workroom Checklist source committed; final independent/aggregate/Pages/registry stages pending.
 - Expanded public artifact generation derives exact catalog entries and sitemap from the gallery, adds per-demo canonical and social metadata, and rejects unrelated public paths.
 - A stricter browser matrix checks desktop, mobile, reduced motion and independent observable state. The stricter matrix identified and verified responsive corrections documented in v0.26.0 above.
 - Source-only component API, state, accessibility, worked examples and troubleshooting guides are being added separately without modifying historical package archives.
