@@ -1,6 +1,6 @@
 # Component roadmap: 97 genuinely distinct controls
 
-This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Sixty-three currently satisfy those requirements; every other row is a design proposal, not an implemented component.
+This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Sixty-six currently satisfy those requirements; every other row is a design proposal, not an implemented component.
 
 Each control owns native browser interactions where possible, supports keyboard and touch, writes only text into dynamic text nodes, avoids unnecessary data access, and suppresses nonessential movement when reduced motion is requested. All decoration is original and fictional. Controls involving correspondence are local UI abstractions, not actual messages, reservations, deliveries or payments.
 
@@ -26,7 +26,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Envelope Insert | Add/remove fictional letter inserts constrained by displayed capacity | Verified live |
 | Ribbon Toggle | Independently toggle a local binding-state indicator | Planned |
 | Postmark Clock | Pick a local date and time with a stamped preview | Verified live |
-| Contact Picker | Search and select an entry from caller-supplied fictional contacts | Planned |
+| Contact Picker | Search and select an entry from caller-supplied fictional contacts | Verified live |
 | Message Status | A read-only step indicator representing caller-provided delivery states | Planned |
 
 ## 02 — Botanical archive (20)
@@ -99,7 +99,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Reading Ruler | Position a decorative horizontal guide in caller-supplied text | Verified live |
 | Book Spine Picker | Select an available book card by stable ID | Planned |
 | Shelf Arrangement | Reorder book entries and preserve focus after moves | Planned |
-| Page Spread | Toggle one-page/two-page reading layouts | Planned |
+| Page Spread | Toggle one-page/two-page reading layouts | Verified live |
 | Passage Checklist | Mark supplied study passage tasks complete and reset | Planned |
 | Reader Settings | Edit and reset grouped typography values as one payload | Verified live |
 | Text Preview Truncation | Expand and collapse long text at a controlled boundary | Verified live |
@@ -122,10 +122,10 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Task Notes | Add/remove task notes with a bounded text length | Planned |
 | Progress Compare | Compare two supplied completion values using labeled bars | Planned |
 | Workroom Checklist | Toggle local checklist entries and report remaining items | Planned |
-| Appointment Choice | Select at most one from overlapping fictional time options | Planned |
+| Appointment Choice | Select at most one from overlapping fictional time options | Verified live |
 | Stage History | Undo/redo local workflow changes with branch-free history | Verified live |
 | Planning Summary | Aggregate caller-supplied task status counts with no editing side effects | Verified live |
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 63. Unimplemented: 34. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 66. Unimplemented: 31. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
