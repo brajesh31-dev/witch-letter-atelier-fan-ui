@@ -46,3 +46,6 @@ export * from './kits/reading-room/footnote-viewer/index.js';
 export * from './kits/correspondence/correspondence-tabs/index.js';
 export * from './kits/botanical/catalog-breadcrumbs/index.js';
 export * from './kits/reading-room/page-zoom/index.js';
+export * from './kits/correspondence/stamp-composer/index.js';
+export * from './kits/botanical/archive-search-tokens/index.js';
+export * from './kits/dispatch/compartment-selector/index.js';
