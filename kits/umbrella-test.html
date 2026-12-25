@@ -2,14 +2,15 @@
 <wla-seal-press></wla-seal-press><wla-dispatch-window></wla-dispatch-window><wla-archive-index></wla-archive-index>
 <wla-letter-composer></wla-letter-composer><wla-route-sequence></wla-route-sequence><wla-palette-compare></wla-palette-compare>
 <wla-reading-bookmark></wla-reading-bookmark><wla-date-range></wla-date-range><wla-workroom-board></wla-workroom-board>
+<wla-stationery-grid></wla-stationery-grid><wla-reading-timer></wla-reading-timer><wla-inventory-editor></wla-inventory-editor>
 <output id="result">Pending</output>
 <script type="module">
-import {WlaSealPress,WlaDispatchWindow,WlaArchiveIndex,WlaLetterComposer,WlaRouteSequence,WlaPaletteCompare,WlaReadingBookmark,WlaDateRange,WlaWorkroomBoard} from '../index.js';
+import {WlaSealPress,WlaDispatchWindow,WlaArchiveIndex,WlaLetterComposer,WlaRouteSequence,WlaPaletteCompare,WlaReadingBookmark,WlaDateRange,WlaWorkroomBoard,WlaStationeryGrid,WlaReadingTimer,WlaInventoryEditor} from '../index.js';
 const result=document.querySelector('#result');
 try{
- for(const [name,ctor] of [['wla-seal-press',WlaSealPress],['wla-dispatch-window',WlaDispatchWindow],['wla-archive-index',WlaArchiveIndex],['wla-letter-composer',WlaLetterComposer],['wla-route-sequence',WlaRouteSequence],['wla-palette-compare',WlaPaletteCompare],['wla-reading-bookmark',WlaReadingBookmark],['wla-date-range',WlaDateRange],['wla-workroom-board',WlaWorkroomBoard]]){
+ for(const [name,ctor] of [['wla-seal-press',WlaSealPress],['wla-dispatch-window',WlaDispatchWindow],['wla-archive-index',WlaArchiveIndex],['wla-letter-composer',WlaLetterComposer],['wla-route-sequence',WlaRouteSequence],['wla-palette-compare',WlaPaletteCompare],['wla-reading-bookmark',WlaReadingBookmark],['wla-date-range',WlaDateRange],['wla-workroom-board',WlaWorkroomBoard],['wla-stationery-grid',WlaStationeryGrid],['wla-reading-timer',WlaReadingTimer],['wla-inventory-editor',WlaInventoryEditor]]){
   if(customElements.get(name)!==ctor||!(document.querySelector(name) instanceof ctor))throw Error('Registration failed: '+name);
  }
- result.value='PASS: all nine independent custom-element constructors loaded from umbrella import';document.documentElement.dataset.result='pass';
+ result.value='PASS: all twelve independent custom-element constructors loaded from umbrella import';document.documentElement.dataset.result='pass';
 }catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
 </script></html>
