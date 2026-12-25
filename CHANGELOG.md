@@ -2,6 +2,13 @@
 
 This document separates source work from confirmed public artifacts. A preview is not a production release; no number in an unpublished source tree is a claim of public availability. Individual package versions remain immutable. An independently verified correction receives a new patch version rather than altering an existing archive.
 
+## Verified public preview v0.27.0
+
+- 81 independent controls verified deployed, 82 public package names including umbrella v0.27.0. Ribbon Toggle, Book Spine Picker, Delivery Milestones public at v0.1.0.
+- Actual independent public review confirmed pointer/Space toggle and companion isolation, available book spine selection and disabled choice, and expansion of multiple milestone notes without changing delivery statuses. Zero site-origin console errors.
+- Strict [Pages run 51779400538](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51779400538) passed 6 viewport/motion combinations, trusted keyboard/touch and all 81 standalone demos. Transient Chrome profile cleanup concurrency was corrected without weakening assertions; final exact run succeeded.
+- [Registry run 51779791921](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51779791921) verified exact tar SHA512 integrity for three new controls and umbrella; public listings independently checked.
+
 ## Verified public preview v0.26.0
 
 - 78 independent live controls and 79 distinct public package names. Script Size, Dispatch Filter and Weekly Goal added at v0.1.0. Umbrella v0.26.0.
@@ -21,7 +28,7 @@ This document separates source work from confirmed public artifacts. A preview i
 
 ## In development before the final edition
 
-- Ribbon Toggle, Book Spine Picker and Delivery Milestones source committed; hosted checks and publication remain pending.
+- Paper Texture Slider, Specimen Drawer and Sortable Dispatch Table source committed; hosted checks passed; public artifact and registry remain pending.
 - Expanded public artifact generation derives exact catalog entries and sitemap from the gallery, adds per-demo canonical and social metadata, and rejects unrelated public paths.
 - A stricter browser matrix checks desktop, mobile, reduced motion and independent observable state. The stricter matrix identified and verified responsive corrections documented in v0.26.0 above.
 - Source-only component API, state, accessibility, worked examples and troubleshooting guides are being added separately without modifying historical package archives.
