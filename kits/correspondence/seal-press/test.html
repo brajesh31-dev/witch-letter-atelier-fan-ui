@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Seal Press contract test</title>
+<wla-seal-press id="one" recipient="Garden desk"></wla-seal-press>
+<wla-seal-press id="two" sealed></wla-seal-press>
+<output id="result">Pending</output>
+<script type="module">
+import './index.js';
+const a=document.querySelector('#one'), b=document.querySelector('#two');
+const trigger=el=>el.shadowRoot.querySelector('button');
+const assert=(condition,label)=>{if(!condition)throw Error(label)};
+let changes=[];
+try{
+  document.addEventListener('wla-seal-change',e=>changes.push(e.detail));
+  assert(!a.sealed && b.sealed,'initial attribute state');
+  trigger(a).click();
+  assert(a.sealed && b.sealed,'instance isolation');
+  assert(changes.length===1 && changes[0].sealed && !changes[0].previous && changes[0].recipient==='Garden desk','composed event detail');
+  assert(trigger(a).getAttribute('aria-pressed')==='true','accessible state');
+  a.disabled=true;trigger(a).click();
+  assert(a.sealed && changes.length===1,'disabled user action');
+  a.disabled=false;a.sealed=false;
+  assert(changes.length===1 && !a.sealed, 'programmatic update is silent');
+  a.remove();document.body.append(a);a.remove();document.body.append(a);
+  trigger(a).click();
+  assert(changes.length===2 && a.sealed,'reconnect handler count');
+  a.recipient='<img src=x onerror=alert(1)>';
+  assert(!a.shadowRoot.querySelector('img'),'text-only recipient');
+  assert(a.shadowRoot.querySelector('output').value.includes('<img'),'literal untrusted text');
+  result.value='PASS: 8 contract checks'; document.documentElement.dataset.result='pass';
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error;}
+</script></html>
