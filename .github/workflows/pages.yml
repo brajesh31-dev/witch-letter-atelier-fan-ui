@@ -102,6 +102,12 @@ jobs:
           cp kits/reading-room/reading-drawer/{index.js,demo.html} _site/kits/reading-room/reading-drawer/
           mkdir -p _site/kits/dispatch/weight-bands
           cp kits/dispatch/weight-bands/{index.js,demo.html} _site/kits/dispatch/weight-bands/
+          mkdir -p _site/kits/correspondence/signature-field
+          cp kits/correspondence/signature-field/{index.js,demo.html} _site/kits/correspondence/signature-field/
+          mkdir -p _site/kits/reading-room/chapter-outline
+          cp kits/reading-room/chapter-outline/{index.js,demo.html} _site/kits/reading-room/chapter-outline/
+          mkdir -p _site/kits/dispatch/label-format
+          cp kits/dispatch/label-format/{index.js,demo.html} _site/kits/dispatch/label-format/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
