@@ -23,4 +23,4 @@ Check individual toggles, distinct instance state, disabled items, bulk selectio
 
 ## Installation
 
-Planned code-only package: `npm install @brajesh31-dev/wla-stationery-grid --registry=https://npm.pkg.github.com`. Until publication is verified, use source. License: original code MIT only.
+Public [GitHub code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-stationery-grid): `npm install @brajesh31-dev/wla-stationery-grid@0.1.0 --registry=https://npm.pkg.github.com`. Exact package inventory, real browser fixtures and publication passed in [Actions 51747525855](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51747525855). Its public JS and demo from the [twelve-control gallery](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/?v=4f4280e) were byte-compared with hosted-tested source. License: original code MIT only.
