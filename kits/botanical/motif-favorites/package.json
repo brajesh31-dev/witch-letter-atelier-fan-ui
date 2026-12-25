@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/wla-motif-favorites",
+  "version": "0.1.0",
+  "description": "Bookmark caller-supplied fictional motifs and switch to a favorites-only view without changing source order.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui.git",
+    "directory": "kits/botanical/motif-favorites"
+  }
+}
