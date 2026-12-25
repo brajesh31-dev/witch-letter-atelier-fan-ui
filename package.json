@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.23.0",
-  "description": "Incremental original native web component preview: sixty-nine verified stationery controls",
+  "version": "0.24.0",
+  "description": "Incremental original native web component preview: seventy-two verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -285,6 +285,18 @@
     "./progress-compare": {
       "types": "./kits/planning/progress-compare/index.d.ts",
       "import": "./kits/planning/progress-compare/index.js"
+    },
+    "./letter-stack": {
+      "types": "./kits/correspondence/letter-stack/index.d.ts",
+      "import": "./kits/correspondence/letter-stack/index.js"
+    },
+    "./flower-calendar": {
+      "types": "./kits/botanical/flower-calendar/index.d.ts",
+      "import": "./kits/botanical/flower-calendar/index.js"
+    },
+    "./task-priority": {
+      "types": "./kits/planning/task-priority/index.d.ts",
+      "import": "./kits/planning/task-priority/index.js"
     }
   },
   "files": [
@@ -429,7 +441,13 @@
     "kits/botanical/stencil-mirror/index.js",
     "kits/botanical/stencil-mirror/index.d.ts",
     "kits/planning/progress-compare/index.js",
-    "kits/planning/progress-compare/index.d.ts"
+    "kits/planning/progress-compare/index.d.ts",
+    "kits/correspondence/letter-stack/index.js",
+    "kits/correspondence/letter-stack/index.d.ts",
+    "kits/botanical/flower-calendar/index.js",
+    "kits/botanical/flower-calendar/index.d.ts",
+    "kits/planning/task-priority/index.js",
+    "kits/planning/task-priority/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
