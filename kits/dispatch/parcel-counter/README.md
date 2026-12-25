@@ -4,7 +4,7 @@ Adjust fictional parcel count using configured bounds and increments.
 
 ## Install and use
 
-Planned code-only package: `npm install @brajesh31-dev/wla-parcel-counter --registry=https://npm.pkg.github.com`. Until publication is verified, use source.
+[Public code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-parcel-counter): `npm install @brajesh31-dev/wla-parcel-counter@0.1.0 --registry=https://npm.pkg.github.com`. Publication and unauthenticated package listing confirmed. [Hosted package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51773953904); [live Pages verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51773925334).
 
 ```html
 <script type="module" src="./index.js"></script>
