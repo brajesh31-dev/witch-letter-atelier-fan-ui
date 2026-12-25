@@ -85,3 +85,6 @@ export * from './kits/dispatch/sortable-dispatch-table/index.js';
 export * from './kits/dispatch/destination-matrix/index.js';
 export * from './kits/reading-room/reading-progress/index.js';
 export * from './kits/planning/task-notes/index.js';
+export * from './kits/botanical/motif-favorites/index.js';
+export * from './kits/reading-room/chapter-search/index.js';
+export * from './kits/reading-room/font-switch/index.js';
