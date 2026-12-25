@@ -38,12 +38,12 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Herbarium Tag Builder | Create and remove decorative text labels with duplicate handling | Verified live |
 | Specimen Sort | Sort catalog rows by caller-defined fields and explicit direction | Verified live |
 | Palette Compare | Compare two hex color swatches with calculated text contrast ratio | Verified live |
-| Paper Texture Slider | Adjust decorative texture opacity in a bounded range | Planned |
+| Paper Texture Slider | Adjust decorative texture opacity in a bounded range | Verified live |
 | Pattern Tile Picker | Select one non-canonical geometric tile pattern in a grid | Verified live |
 | Flower Calendar | Navigate a fictional seasonal illustration calendar | Verified live |
 | Leaf Count Stepper | Increment and decrement a bounded decorative motif count | Planned |
 | Archive Shelves | Filter using explicit category checkboxes and accessible empty states | Verified live |
-| Specimen Drawer | Open a details disclosure panel for a selected item | Planned |
+| Specimen Drawer | Open a details disclosure panel for a selected item | Verified live |
 | Archive Search Tokens | Add/remove multiple search tokens and show matching item count | Verified live |
 | Bookplate Editor | Choose title, subtitle and decorative border for a bookplate | Verified live |
 | Motif Favorites | Toggle bookmarks in a caller-supplied catalog, with count and event | Planned |
@@ -66,7 +66,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Route Map | Select an accessible route node from caller-supplied graph data | Verified live |
 | Slot Capacity Meter | Show occupied and remaining capacity with numeric labels | Planned |
 | Dispatch Filter | Filter local package records by multiple status checkboxes | Verified live |
-| Sortable Dispatch Table | Sort local entries by column and maintain row IDs | Planned |
+| Sortable Dispatch Table | Sort local entries by column and maintain row IDs | Verified live |
 | Parcel Dimensions | Edit length/width/height with computed volume and unit conversions | Verified live |
 | Weight Bands | Classify numeric fictional weight into caller-defined bands | Verified live |
 | Timeline Range | Adjust start/end bounds together with two accessible range inputs | Verified live |
@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 81. Remaining to live target: 16 (including source in active development). The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 84. Remaining to live target: 13 (including source in active development). The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
