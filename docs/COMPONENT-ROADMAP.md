@@ -1,6 +1,6 @@
 # Component roadmap: 97 genuinely distinct controls
 
-This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Eighteen currently satisfy those requirements; every other row is a design proposal, not an implemented component.
+This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Twenty-one currently satisfy those requirements; every other row is a design proposal, not an implemented component.
 
 Each control owns native browser interactions where possible, supports keyboard and touch, writes only text into dynamic text nodes, avoids unnecessary data access, and suppresses nonessential movement when reduced motion is requested. All decoration is original and fictional. Controls involving correspondence are local UI abstractions, not actual messages, reservations, deliveries or payments.
 
@@ -12,7 +12,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Fold Layout | Select a crease pattern with interactive fold visualization | Planned |
 | Letter Composer | Local draft editor with grapheme count and explicit reset | Verified live |
 | Address Block | Structured fictional recipient/address editor with field-level validation | Planned |
-| Envelope Sizer | Choose an envelope geometry based on document dimensions | Planned |
+| Envelope Sizer | Choose an envelope geometry based on document dimensions | Verified live |
 | Letter Pagination | Navigate locally supplied multi-page letter content | Planned |
 | Script Size | Adjustable reading typography using an input range | Planned |
 | Ink Swatch | Choose a text-contrast-aware ink color from supplied swatches | Planned |
@@ -101,7 +101,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Shelf Arrangement | Reorder book entries and preserve focus after moves | Planned |
 | Page Spread | Toggle one-page/two-page reading layouts | Planned |
 | Passage Checklist | Mark supplied study passage tasks complete and reset | Planned |
-| Reader Settings | Edit and reset grouped typography values as one payload | Planned |
+| Reader Settings | Edit and reset grouped typography values as one payload | Verified live |
 | Text Preview Truncation | Expand and collapse long text at a controlled boundary | Planned |
 
 ## 05 — Atelier planning (17)
@@ -114,7 +114,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Date Range | Select valid start/end dates and report range length | Verified live |
 | Weekly Goal | Increment, decrement and reset a bounded goal counter | Planned |
 | Inventory Editor | Edit a local quantity table with per-cell minimum/maximum constraints | Verified live |
-| Atelier Budget | Add and remove fictional numeric expense entries with total | Planned |
+| Atelier Budget | Add and remove fictional numeric expense entries with total | Verified live |
 | Workload Gauge | Compare caller-defined capacity and assigned work, labeling overflow | Planned |
 | Deadline Sorter | Sort local task deadlines and surface invalid dates | Planned |
 | Overlap Checker | Show overlaps between two editable local planning intervals | Planned |
@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 18. Unimplemented: 79. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 21. Unimplemented: 76. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
