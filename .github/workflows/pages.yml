@@ -48,6 +48,12 @@ jobs:
           cp kits/dispatch/route-sequence/{index.js,demo.html} _site/kits/dispatch/route-sequence/
           mkdir -p _site/kits/botanical/palette-compare
           cp kits/botanical/palette-compare/{index.js,demo.html} _site/kits/botanical/palette-compare/
+          mkdir -p _site/kits/reading-room/reading-bookmark
+          cp kits/reading-room/reading-bookmark/{index.js,demo.html} _site/kits/reading-room/reading-bookmark/
+          mkdir -p _site/kits/planning/date-range
+          cp kits/planning/date-range/{index.js,demo.html} _site/kits/planning/date-range/
+          mkdir -p _site/kits/planning/workroom-board
+          cp kits/planning/workroom-board/{index.js,demo.html} _site/kits/planning/workroom-board/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
