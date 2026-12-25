@@ -6,7 +6,7 @@ An independent, unofficial web-component collection inspired by the gentle fanta
 
 This is an incremental preview, not the finished 97-component library. The target is **97 independent components** from a single random draw. Six original reusable components now have passing hosted browser fixtures, separate packages, and direct public gallery interaction checks. All six component packages are public v0.1.0; the umbrella package is public v0.2.0.
 
-[Open the GitHub Pages preview](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/) · [Browser contract verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51742733651) · [Public Seal Press v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-seal-press).
+[Open the GitHub Pages preview](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/) · [Browser contract verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51744884780) · [Public Seal Press v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-seal-press).
 
 ## Contents
 
@@ -14,6 +14,7 @@ This is an incremental preview, not the finished 97-component library. The targe
 - [Component contracts](#component-contracts)
 - [Interaction and accessibility](#interaction-and-accessibility)
 - [Component catalog](#component-catalog)
+- [Integration guide](#integration-guide)
 - [Distribution](#distribution)
 - [Quality gates](#quality-gates)
 - [Rights and attribution](#rights-and-attribution)
@@ -41,12 +42,11 @@ Mouse interaction must have equivalent keyboard controls. Native controls are pr
 | [Seal Press](kits/correspondence/seal-press/README.md) | Correspondence | Reversible seal, recipient, disabled, composed change | Passed |
 | [Dispatch Window](kits/dispatch/dispatch-window/README.md) | Dispatch | Configurable times, availability, native radio selection | Passed |
 | [Archive Index](kits/botanical/archive-index/README.md) | Botanical | Filterable motif list, independent native selection, safe text and color | Passed |
-
-Each implementation controls a different real interaction. An envelope seal is not a stylized equivalent of a time selection, and neither is equivalent to searching and choosing a stationery motif. No decorative variants are counted as additional controls.
-
 | [Letter Composer](kits/correspondence/letter-composer/README.md) | Correspondence | Grapheme-aware local draft editor, reactive limit, clear event | Passed |
 | [Route Sequence](kits/dispatch/route-sequence/README.md) | Dispatch | Move stops and restore focus with composed order event | Passed |
 | [Palette Compare](kits/botanical/palette-compare/README.md) | Botanical | Relative luminance contrast calculation and color swap | Passed |
+
+Each implementation controls a different real interaction. An envelope seal is not a stylized equivalent of a time selection, and neither is equivalent to searching and choosing a stationery motif. No decorative variants are counted as additional controls.
 
 [97-component roadmap and honest progress](docs/COMPONENT-ROADMAP.md) · [Six-component deployment](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51744973238) · [Six-component package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51745059620).
 
@@ -69,7 +69,7 @@ GitHub Pages hosts the incremental gallery from GitHub Actions. The initial live
 npm install @brajesh31-dev/wla-seal-press@0.1.0 --registry=https://npm.pkg.github.com
 ```
 
-The two independent controls and the umbrella package were published after a second browser verification covering all three components and aggregate registration, plus exact code-only artifact checks. Each registry listing and public visibility was separately confirmed.
+The three-component initial batch and the six-component second batch were published after browser contract verification covering each component and aggregate registration, plus exact code-only artifact checks. Each registry listing and public visibility was separately confirmed.
 
 | GitHub Package | Version | Install |
 |---|---|---|
@@ -81,7 +81,7 @@ The two independent controls and the umbrella package were published after a sec
 | [Palette Compare](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-palette-compare) | 0.1.0 | `npm install @brajesh31-dev/wla-palette-compare@0.1.0 --registry=https://npm.pkg.github.com` |
 | [Umbrella package](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/witch-letter-atelier-ui) | 0.2.0 | `npm install @brajesh31-dev/witch-letter-atelier-ui@0.2.0 --registry=https://npm.pkg.github.com` |
 
-[GitHub source prerelease v0.1.0-preview](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v0.1.0-preview) is explicitly non-production. [Publication checks](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51743584416) verified original-code package contents and actual browser instantiation. Package v0.1.0 is not a claim that all planned 97 components are complete.
+[GitHub source prerelease v0.1.0-preview](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v0.1.0-preview) is explicitly non-production. [Publication checks](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51745059620) verified original-code package contents and actual browser instantiation. The v0.2.0 umbrella preview is not a claim that all planned 97 components are complete.
 
 ## Quality gates
 
