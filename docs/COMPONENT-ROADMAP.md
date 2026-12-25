@@ -1,0 +1,131 @@
+# Component roadmap: 97 genuinely distinct controls
+
+This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Three currently satisfy those requirements; every other row is a design proposal, not an implemented component.
+
+Each control owns native browser interactions where possible, supports keyboard and touch, writes only text into dynamic text nodes, avoids unnecessary data access, and suppresses nonessential movement when reduced motion is requested. All decoration is original and fictional. Controls involving correspondence are local UI abstractions, not actual messages, reservations, deliveries or payments.
+
+## 01 — Correspondence (20)
+
+| Component | Distinct user operation | Status |
+|---|---|---|
+| Seal Press | Reversible boolean closure with sealed envelope choreography | Verified live |
+| Fold Layout | Select a crease pattern with interactive fold visualization | Planned |
+| Letter Composer | Local draft editor with grapheme count and explicit reset | Planned |
+| Address Block | Structured fictional recipient/address editor with field-level validation | Planned |
+| Envelope Sizer | Choose an envelope geometry based on document dimensions | Planned |
+| Letter Pagination | Navigate locally supplied multi-page letter content | Planned |
+| Script Size | Adjustable reading typography using an input range | Planned |
+| Ink Swatch | Choose a text-contrast-aware ink color from supplied swatches | Planned |
+| Stationery Grid | Select multiple paper cards, with clear and select-all operations | Planned |
+| Stamp Composer | Arrange a word/initial monogram into a preview seal without HTML insertion | Planned |
+| Signature Field | Draw and clear a local symbolic flourish using pointer and keyboard alternatives | Planned |
+| Correspondence Tabs | Navigate letter sections with a roving keyboard focus | Planned |
+| Letter Stack | Reorder drafts by accessible move up/down controls and preserve stable IDs | Planned |
+| Draft Compare | Compare two local text revisions with visible textual diffs | Planned |
+| Reply Thread | Expand and collapse nested local correspondence entries | Planned |
+| Envelope Insert | Add/remove fictional letter inserts constrained by displayed capacity | Planned |
+| Ribbon Toggle | Independently toggle a local binding-state indicator | Planned |
+| Postmark Clock | Pick a local date and time with a stamped preview | Planned |
+| Contact Picker | Search and select an entry from caller-supplied fictional contacts | Planned |
+| Message Status | A read-only step indicator representing caller-provided delivery states | Planned |
+
+## 02 — Botanical archive (20)
+
+| Component | Distinct user operation | Status |
+|---|---|---|
+| Archive Index | Search stationery motifs and select an item by stable ID | Verified live |
+| Pressed Leaf Accordion | Expand catalog entries one at a time, preserving keyboard focus | Planned |
+| Herbarium Tag Builder | Create and remove decorative text labels with duplicate handling | Planned |
+| Specimen Sort | Sort catalog rows by caller-defined fields and explicit direction | Planned |
+| Palette Compare | Compare two hex color swatches with calculated text contrast ratio | Planned |
+| Paper Texture Slider | Adjust decorative texture opacity in a bounded range | Planned |
+| Pattern Tile Picker | Select one non-canonical geometric tile pattern in a grid | Planned |
+| Flower Calendar | Navigate a fictional seasonal illustration calendar | Planned |
+| Leaf Count Stepper | Increment and decrement a bounded decorative motif count | Planned |
+| Archive Shelves | Filter using explicit category checkboxes and accessible empty states | Planned |
+| Specimen Drawer | Open a details disclosure panel for a selected item | Planned |
+| Archive Search Tokens | Add/remove multiple search tokens and show matching item count | Planned |
+| Bookplate Editor | Choose title, subtitle and decorative border for a bookplate | Planned |
+| Motif Favorites | Toggle bookmarks in a caller-supplied catalog, with count and event | Planned |
+| Paper Gauge | Compare paper scale using linked numeric bounds with unit label | Planned |
+| Herbarium Matrix | Select a row-and-column intersection in a native table grid | Planned |
+| Stencil Mirror | Toggle original ornamental preview between mirror orientations | Planned |
+| Border Insets | Edit four independently bounded margin values reflected in a preview | Planned |
+| Color Harmony | Visualize a simple HSL hue rotation with contrast text, no asset fetching | Planned |
+| Catalog Breadcrumbs | Navigate an explicitly supplied hierarchy path and backtrack | Planned |
+
+## 03 — Parcel dispatch (20)
+
+| Component | Distinct user operation | Status |
+|---|---|---|
+| Dispatch Window | Select an available fictional departure time | Verified live |
+| Route Sequence | Rearrange three or more fictional stop names using move controls | Planned |
+| Label Duplex | Switch between front and reverse views of a printable local label | Planned |
+| Parcel Counter | Adjust the number of fictional parcels with numeric constraints | Planned |
+| Delivery Calendar | Choose one available date in a month view | Planned |
+| Route Map | Select an accessible route node from caller-supplied graph data | Planned |
+| Slot Capacity Meter | Show occupied and remaining capacity with numeric labels | Planned |
+| Dispatch Filter | Filter local package records by multiple status checkboxes | Planned |
+| Sortable Dispatch Table | Sort local entries by column and maintain row IDs | Planned |
+| Parcel Dimensions | Edit length/width/height with computed volume and unit conversions | Planned |
+| Weight Bands | Classify numeric fictional weight into caller-defined bands | Planned |
+| Timeline Range | Adjust start/end bounds together with two accessible range inputs | Planned |
+| Batch Selector | Select a subset of local parcels, including explicit all/none | Planned |
+| Delivery Milestones | Expand progress steps and view caller-provided notes | Planned |
+| Pickup Queue | Advance and undo a local FIFO sequence with current item details | Planned |
+| Compartment Selector | Select one available compartment from a locker-like grid | Planned |
+| Label Format | Choose among caller-defined paper label templates with aspect preview | Planned |
+| Route Legend | Toggle route layers in a local static diagram | Planned |
+| Parcel Compare | Compare two caller-provided box records in a semantic table | Planned |
+| Destination Matrix | Select accessible destination/route combinations and reject invalid pairs | Planned |
+
+## 04 — Reading room (20)
+
+| Component | Distinct user operation | Status |
+|---|---|---|
+| Reading Bookmark | Set, clear, and return to a numeric local page reference | Planned |
+| Index Navigator | Jump to alphabetically grouped supplied entries | Planned |
+| Reading Progress | Visualize numeric progress with explicit unit and bounds | Planned |
+| Reading Timer | Start, pause, resume and reset a local elapsed-time counter | Planned |
+| Annotation List | Add, edit and remove local text annotations with stable IDs | Planned |
+| Quote Card | Select a caller-provided text excerpt for a local display | Planned |
+| Page Zoom | Adjust local preview scale while preserving readable labels | Planned |
+| Font Switch | Choose among installed system font styles | Planned |
+| Chapter Outline | Expand nested headings and emit selection without global navigation | Planned |
+| Reading Mode | Toggle light/dark paper palettes with contrast-safe text | Planned |
+| Reading Drawer | Open and dismiss a modal details sheet with focus return | Planned |
+| Chapter Search | Filter section titles and mark matches as text without HTML markup | Planned |
+| Footnote Viewer | Expand numbered supplied footnotes inline with focus control | Planned |
+| Reading Ruler | Position a decorative horizontal guide in caller-supplied text | Planned |
+| Book Spine Picker | Select an available book card by stable ID | Planned |
+| Shelf Arrangement | Reorder book entries and preserve focus after moves | Planned |
+| Page Spread | Toggle one-page/two-page reading layouts | Planned |
+| Passage Checklist | Mark supplied study passage tasks complete and reset | Planned |
+| Reader Settings | Edit and reset grouped typography values as one payload | Planned |
+| Text Preview Truncation | Expand and collapse long text at a controlled boundary | Planned |
+
+## 05 — Atelier planning (17)
+
+| Component | Distinct user operation | Status |
+|---|---|---|
+| Day Schedule | Edit a local time block list with valid start/end times | Planned |
+| Workroom Board | Move local tasks between explicit columns using native alternatives | Planned |
+| Task Priority | Select a bounded priority level with explanatory label | Planned |
+| Date Range | Select valid start/end dates and report range length | Planned |
+| Weekly Goal | Increment, decrement and reset a bounded goal counter | Planned |
+| Inventory Editor | Edit a local quantity table with per-cell minimum/maximum constraints | Planned |
+| Atelier Budget | Add and remove fictional numeric expense entries with total | Planned |
+| Workload Gauge | Compare caller-defined capacity and assigned work, labeling overflow | Planned |
+| Deadline Sorter | Sort local task deadlines and surface invalid dates | Planned |
+| Overlap Checker | Show overlaps between two editable local planning intervals | Planned |
+| Resource Assignment | Assign caller-defined fictional resources with capacity constraints | Planned |
+| Task Notes | Add/remove task notes with a bounded text length | Planned |
+| Progress Compare | Compare two supplied completion values using labeled bars | Planned |
+| Workroom Checklist | Toggle local checklist entries and report remaining items | Planned |
+| Appointment Choice | Select at most one from overlapping fictional time options | Planned |
+| Stage History | Undo/redo local workflow changes with branch-free history | Planned |
+| Planning Summary | Aggregate caller-supplied task status counts with no editing side effects | Planned |
+
+## Count
+
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 3. Unimplemented: 94. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
