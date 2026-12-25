@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Date range contract</title>
+<wla-date-range id="a" start="2028-02-28" end="2028-03-01"></wla-date-range><wla-date-range id="b" start="2026-12-25" end="2026-12-25"></wla-date-range><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),start=a.shadowRoot.querySelector('input[data-field=start]'),end=a.shadowRoot.querySelector('input[data-field=end]'),clear=a.shadowRoot.querySelector('button');let events=[];
+const assert=(p,m)=>{if(!p)throw Error(m)};
+try{
+ document.addEventListener('wla-date-range-change',e=>events.push(e.detail));assert(a.days===3&&b.days===1,'leap-day inclusive difference and isolation');
+ a.start='2027-02-29';assert(a.start===''&&a.days===null,'reject impossible date');
+ a.start='2028-03-02';assert(a.days===null&&start.getAttribute('aria-invalid')==='true','reversed date invalid');
+ end.value='2028-03-05';end.dispatchEvent(new Event('change'));assert(a.days===4&&b.days===1&&events[0].valid,'user correction and event');
+ a.disabled=true;clear.click();assert(a.days===4&&events.length===1,'disabled range');a.disabled=false;
+ clear.click();assert(a.days===null&&a.start===''&&events[1].days===null,'clear range');
+ a.remove();document.body.append(a);start.value='2028-03-01';start.dispatchEvent(new Event('change'));assert(a.start==='2028-03-01'&&events.length===3,'reconnect');
+ result.value='PASS: date range';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
