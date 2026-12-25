@@ -13,3 +13,6 @@ export * from './kits/planning/inventory-editor/index.js';
 export * from './kits/correspondence/draft-compare/index.js';
 export * from './kits/botanical/herbarium-tag-builder/index.js';
 export * from './kits/dispatch/timeline-range/index.js';
+export * from './kits/reading-room/annotation-list/index.js';
+export * from './kits/botanical/archive-shelves/index.js';
+export * from './kits/planning/day-schedule/index.js';
