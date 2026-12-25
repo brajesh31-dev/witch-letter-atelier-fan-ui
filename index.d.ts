@@ -43,3 +43,6 @@ export * from './kits/planning/overlap-checker/index.js';
 export * from './kits/botanical/bookplate-editor/index.js';
 export * from './kits/dispatch/delivery-calendar/index.js';
 export * from './kits/reading-room/footnote-viewer/index.js';
+export * from './kits/correspondence/correspondence-tabs/index.js';
+export * from './kits/botanical/catalog-breadcrumbs/index.js';
+export * from './kits/reading-room/page-zoom/index.js';
