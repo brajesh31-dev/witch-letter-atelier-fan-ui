@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.31.0",
-  "description": "Incremental original native web component preview: ninety-three verified stationery controls",
+  "version": "0.32.0",
+  "description": "Incremental original native web component preview: ninety-seven verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -381,6 +381,22 @@
     "./shelf-arrangement": {
       "types": "./kits/reading-room/shelf-arrangement/index.d.ts",
       "import": "./kits/reading-room/shelf-arrangement/index.js"
+    },
+    "./slot-capacity-meter": {
+      "types": "./kits/botanical/slot-capacity-meter/index.d.ts",
+      "import": "./kits/botanical/slot-capacity-meter/index.js"
+    },
+    "./batch-selector": {
+      "types": "./kits/dispatch/batch-selector/index.d.ts",
+      "import": "./kits/dispatch/batch-selector/index.js"
+    },
+    "./passage-checklist": {
+      "types": "./kits/reading-room/passage-checklist/index.d.ts",
+      "import": "./kits/reading-room/passage-checklist/index.js"
+    },
+    "./workroom-checklist": {
+      "types": "./kits/planning/workroom-checklist/index.d.ts",
+      "import": "./kits/planning/workroom-checklist/index.js"
     }
   },
   "files": [
@@ -603,7 +619,23 @@
     "kits/reading-room/shelf-arrangement/README.md",
     "kits/reading-room/shelf-arrangement/LICENSE",
     "kits/reading-room/shelf-arrangement/index.js",
-    "kits/reading-room/shelf-arrangement/index.d.ts"
+    "kits/reading-room/shelf-arrangement/index.d.ts",
+    "kits/botanical/slot-capacity-meter/README.md",
+    "kits/botanical/slot-capacity-meter/LICENSE",
+    "kits/botanical/slot-capacity-meter/index.js",
+    "kits/botanical/slot-capacity-meter/index.d.ts",
+    "kits/dispatch/batch-selector/README.md",
+    "kits/dispatch/batch-selector/LICENSE",
+    "kits/dispatch/batch-selector/index.js",
+    "kits/dispatch/batch-selector/index.d.ts",
+    "kits/reading-room/passage-checklist/README.md",
+    "kits/reading-room/passage-checklist/LICENSE",
+    "kits/reading-room/passage-checklist/index.js",
+    "kits/reading-room/passage-checklist/index.d.ts",
+    "kits/planning/workroom-checklist/README.md",
+    "kits/planning/workroom-checklist/LICENSE",
+    "kits/planning/workroom-checklist/index.js",
+    "kits/planning/workroom-checklist/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
