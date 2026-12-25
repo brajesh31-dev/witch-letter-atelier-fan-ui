@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.26.0",
-  "description": "Incremental original native web component preview: seventy-eight verified stationery controls",
+  "version": "0.27.0",
+  "description": "Incremental original native web component preview: eighty-one verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -321,6 +321,18 @@
     "./weekly-goal": {
       "types": "./kits/planning/weekly-goal/index.d.ts",
       "import": "./kits/planning/weekly-goal/index.js"
+    },
+    "./ribbon-toggle": {
+      "types": "./kits/correspondence/ribbon-toggle/index.d.ts",
+      "import": "./kits/correspondence/ribbon-toggle/index.js"
+    },
+    "./book-spine-picker": {
+      "types": "./kits/reading-room/book-spine-picker/index.d.ts",
+      "import": "./kits/reading-room/book-spine-picker/index.js"
+    },
+    "./delivery-milestones": {
+      "types": "./kits/dispatch/delivery-milestones/index.d.ts",
+      "import": "./kits/dispatch/delivery-milestones/index.js"
     }
   },
   "files": [
@@ -483,7 +495,19 @@
     "kits/dispatch/dispatch-filter/index.js",
     "kits/dispatch/dispatch-filter/index.d.ts",
     "kits/planning/weekly-goal/index.js",
-    "kits/planning/weekly-goal/index.d.ts"
+    "kits/planning/weekly-goal/index.d.ts",
+    "kits/correspondence/ribbon-toggle/README.md",
+    "kits/correspondence/ribbon-toggle/LICENSE",
+    "kits/correspondence/ribbon-toggle/index.js",
+    "kits/correspondence/ribbon-toggle/index.d.ts",
+    "kits/reading-room/book-spine-picker/README.md",
+    "kits/reading-room/book-spine-picker/LICENSE",
+    "kits/reading-room/book-spine-picker/index.js",
+    "kits/reading-room/book-spine-picker/index.d.ts",
+    "kits/dispatch/delivery-milestones/README.md",
+    "kits/dispatch/delivery-milestones/LICENSE",
+    "kits/dispatch/delivery-milestones/index.js",
+    "kits/dispatch/delivery-milestones/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
