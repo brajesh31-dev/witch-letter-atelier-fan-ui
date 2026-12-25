@@ -41,7 +41,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Paper Texture Slider | Adjust decorative texture opacity in a bounded range | Verified live |
 | Pattern Tile Picker | Select one non-canonical geometric tile pattern in a grid | Verified live |
 | Flower Calendar | Navigate a fictional seasonal illustration calendar | Verified live |
-| Leaf Count Stepper | Increment and decrement a bounded decorative motif count | Planned |
+| Leaf Count Stepper | Increment and decrement a bounded decorative motif count | Verified live |
 | Archive Shelves | Filter using explicit category checkboxes and accessible empty states | Verified live |
 | Specimen Drawer | Open a details disclosure panel for a selected item | Verified live |
 | Archive Search Tokens | Add/remove multiple search tokens and show matching item count | Verified live |
@@ -92,13 +92,13 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Page Zoom | Adjust local preview scale while preserving readable labels | Verified live |
 | Font Switch | Choose among installed system font styles | Verified live |
 | Chapter Outline | Expand nested headings and emit selection without global navigation | Verified live |
-| Reading Mode | Toggle light/dark paper palettes with contrast-safe text | Planned |
+| Reading Mode | Toggle light/dark paper palettes with contrast-safe text | Verified live |
 | Reading Drawer | Open and dismiss a modal details sheet with focus return | Verified live |
 | Chapter Search | Filter section titles and mark matches as text without HTML markup | Verified live |
 | Footnote Viewer | Expand numbered supplied footnotes inline with focus control | Verified live |
 | Reading Ruler | Position a decorative horizontal guide in caller-supplied text | Verified live |
 | Book Spine Picker | Select an available book card by stable ID | Verified live |
-| Shelf Arrangement | Reorder book entries and preserve focus after moves | Planned |
+| Shelf Arrangement | Reorder book entries and preserve focus after moves | Verified live |
 | Page Spread | Toggle one-page/two-page reading layouts | Verified live |
 | Passage Checklist | Mark supplied study passage tasks complete and reset | Planned |
 | Reader Settings | Edit and reset grouped typography values as one payload | Verified live |
@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 90. Remaining to live target: 7 (including source in active development). The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 93. Remaining to live target: 4 (including source in active development). The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
