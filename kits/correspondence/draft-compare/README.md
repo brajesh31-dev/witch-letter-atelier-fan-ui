@@ -24,3 +24,7 @@ Check an inserted/replaced line, exact unchanged sequence, edits, safe literal t
 ## Installation
 
 Public [GitHub code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-draft-compare): `npm install @brajesh31-dev/wla-draft-compare@0.1.0 --registry=https://npm.pkg.github.com`. Exact package inventory, browser fixture and registry publication passed in [Actions 51748697611](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51748697611). Public deployed JS and demo matched browser-tested source; direct interaction was verified on the [fifteen-control gallery](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/?v=fbc43a6). License: original code MIT only.
+
+## Native DOM API compatibility correction (v0.2.0)
+
+v0.2.0 uses `beforeText` and `afterText` for text properties, restoring native `Element.before()` and `Element.after()` methods. HTML attributes `before`/`after`, event object fields `before`/`after` and text behavior remain unchanged. The older v0.1.0 archive is retained unchanged and has the historic getter collision. The new code-only install coordinate is `npm install @brajesh31-dev/wla-draft-compare@0.2.0 --registry=https://npm.pkg.github.com`; use it only after actual registry publication and integrity verification. The browser contract now asserts actual native DOM method behavior in addition to all previous component interactions.
