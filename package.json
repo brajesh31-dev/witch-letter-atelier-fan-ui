@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.25.0",
-  "description": "Incremental original native web component preview: seventy-five verified stationery controls",
+  "version": "0.26.0",
+  "description": "Incremental original native web component preview: seventy-eight verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -309,6 +309,18 @@
     "./quote-card": {
       "types": "./kits/reading-room/quote-card/index.d.ts",
       "import": "./kits/reading-room/quote-card/index.js"
+    },
+    "./script-size": {
+      "types": "./kits/correspondence/script-size/index.d.ts",
+      "import": "./kits/correspondence/script-size/index.js"
+    },
+    "./dispatch-filter": {
+      "types": "./kits/dispatch/dispatch-filter/index.d.ts",
+      "import": "./kits/dispatch/dispatch-filter/index.js"
+    },
+    "./weekly-goal": {
+      "types": "./kits/planning/weekly-goal/index.d.ts",
+      "import": "./kits/planning/weekly-goal/index.js"
     }
   },
   "files": [
@@ -465,7 +477,13 @@
     "kits/dispatch/parcel-counter/index.js",
     "kits/dispatch/parcel-counter/index.d.ts",
     "kits/reading-room/quote-card/index.js",
-    "kits/reading-room/quote-card/index.d.ts"
+    "kits/reading-room/quote-card/index.d.ts",
+    "kits/correspondence/script-size/index.js",
+    "kits/correspondence/script-size/index.d.ts",
+    "kits/dispatch/dispatch-filter/index.js",
+    "kits/dispatch/dispatch-filter/index.d.ts",
+    "kits/planning/weekly-goal/index.js",
+    "kits/planning/weekly-goal/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
