@@ -1,6 +1,6 @@
 {
   "name": "@brajesh31-dev/wla-archive-shelves",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Filter a caller-defined local folio collection across multiple inclusive OR category facets.",
   "type": "module",
   "main": "./index.js",
