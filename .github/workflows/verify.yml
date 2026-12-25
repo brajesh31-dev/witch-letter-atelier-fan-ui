@@ -2,6 +2,7 @@ name: Verify draft components
 on:
   push:
     branches: [main]
+    paths: ['kits/**/*.js', 'kits/**/*test.html', 'kits/**/package.json', 'index.js', 'package.json', '.github/workflows/verify.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -29,7 +30,7 @@ jobs:
           curl --retry 5 --retry-connrefused --fail --silent http://127.0.0.1:8767/ >/dev/null
           browser="$(command -v google-chrome || command -v chromium || true)"
           test -x "$browser"
-          for fixture in $(find kits -name test.html); do
+          for fixture in $(find kits -name '*test.html'); do
             "$browser" --headless --disable-gpu --dump-dom --virtual-time-budget=3000 "http://127.0.0.1:8767/$fixture" > /tmp/wla-contract.html
             grep -q 'data-result="pass"' /tmp/wla-contract.html
           done
