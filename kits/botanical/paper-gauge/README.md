@@ -4,7 +4,7 @@ Set noncrossing accepted fictional paper weight bounds on a labeled gsm ruler.
 
 ## Install and use
 
-Planned code-only package: `npm install @brajesh31-dev/wla-paper-gauge --registry=https://npm.pkg.github.com`. Until publication is verified, use source.
+[Public code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-paper-gauge): `npm install @brajesh31-dev/wla-paper-gauge@0.1.0 --registry=https://npm.pkg.github.com`. Publication and unauthenticated package listing confirmed. [Hosted package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51769050182); [live Pages verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51769022492).
 
 ```html
 <script type="module" src="./index.js"></script>
