@@ -4,7 +4,7 @@ Select a graph node and highlight its genuine direct relationship edges.
 
 ## Install and use
 
-[Public code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-route-map): `npm install @brajesh31-dev/wla-route-map@0.1.0 --registry=https://npm.pkg.github.com`. Publication and unauthenticated package listing confirmed. [Hosted package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51759528324); [live Pages verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51759489719).
+[Public code-only package v0.1.1](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-route-map): `npm install @brajesh31-dev/wla-route-map@0.1.1 --registry=https://npm.pkg.github.com`. Exact tar SHA-512 integrity and public listing confirmed in [hosted registry verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51778003461), and [strict Pages verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51777647065). Historical v0.1.0 remains unchanged.
 
 ```html
 <script type="module" src="./index.js"></script>
@@ -13,7 +13,7 @@ Select a graph node and highlight its genuine direct relationship edges.
 
 ## Responsive patch v0.1.1
 
-The v0.1.1 source correction sets an explicit available width and zero minimum sizing on the host and map, preserving full graph geometry, keyboard-visible controls and the equivalent native button list. This prevents the aspect ratio and minimum height from expanding a narrow parent grid. The hosted narrow-viewport regression checks actual rendered geometry; the package version is not a claim of registry availability before the publication gate passes. v0.1.0 remains the unchanged historical package.
+The v0.1.1 source correction sets an explicit available width and zero minimum sizing on the host and map, preserving full graph geometry, keyboard-visible controls and the equivalent native button list. This prevents the aspect ratio and minimum height from expanding a narrow parent grid. The hosted narrow-viewport regression checks actual rendered geometry; the package version and exact integrity are verified by the publication gate. v0.1.0 remains the unchanged historical package.
 
 ## Public contract
 
