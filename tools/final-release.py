@@ -77,6 +77,8 @@ def run():
     require(len(root['exports'])==TARGET+1,'umbrella export count')
     packed=json.loads(npm('pack','--offline','--ignore-scripts','--json','--pack-destination',str(OUT)))[0]
     archive=OUT/packed['filename']
+    require(archive.parent.resolve()==OUT.resolve() and archive.is_file() and archive.suffix=='.tgz','unexpected final umbrella archive path')
+    archive=archive.resolve(strict=True)
     final=inspect_archive(archive,allowed,name,version)
     # A previous successful publication can be resumed only with the exact same bytes.
     query=subprocess.run(['npm','view',name+'@'+version,'dist.integrity','--registry='+REGISTRY,'--json'],text=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
