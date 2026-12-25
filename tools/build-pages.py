@@ -15,6 +15,8 @@ SLUG = re.compile(r"wla-[a-z]+(?:-[a-z]+)*")
 def metadata(source: str, title: str, url: str, description: str) -> str:
     # Source demos keep their content. Insert only missing page-specific metadata.
     additions = []
+    if not re.search(r'<meta\s+[^>]*name=["\']viewport["\']', source, re.I):
+        additions.append('<meta name="viewport" content="width=device-width,initial-scale=1">')
     if not re.search(r'<link\s+[^>]*rel=["\']canonical["\']', source, re.I):
         additions.append(f'<link rel="canonical" href="{html.escape(url, quote=True)}">')
     if not re.search(r'<meta\s+[^>]*name=["\']description["\']', source, re.I):
