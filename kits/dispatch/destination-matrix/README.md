@@ -4,7 +4,7 @@ Select a permitted fictional destination-route pair and reject incompatible comb
 
 ## Installation and usage
 
-Planned code-only package: `npm install @brajesh31-dev/wla-destination-matrix --registry=https://npm.pkg.github.com`. Use source until publication is verified.
+[Public code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-destination-matrix): `npm install @brajesh31-dev/wla-destination-matrix@0.1.0 --registry=https://npm.pkg.github.com`. Exact archive SHA512 and independent public listing verified via [hosted registry run](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51783003235) and [strict Pages verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51782597036).
 
 ```html
 <script type="module" src="./index.js"></script>
