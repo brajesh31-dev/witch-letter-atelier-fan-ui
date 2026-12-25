@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.18.0",
-  "description": "Incremental original native web component preview: fifty-four verified stationery controls",
+  "version": "0.19.0",
+  "description": "Incremental original native web component preview: fifty-seven verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -225,6 +225,18 @@
     "./planning-summary": {
       "types": "./kits/planning/planning-summary/index.d.ts",
       "import": "./kits/planning/planning-summary/index.js"
+    },
+    "./label-duplex": {
+      "types": "./kits/dispatch/label-duplex/index.d.ts",
+      "import": "./kits/dispatch/label-duplex/index.js"
+    },
+    "./index-navigator": {
+      "types": "./kits/reading-room/index-navigator/index.d.ts",
+      "import": "./kits/reading-room/index-navigator/index.js"
+    },
+    "./deadline-sorter": {
+      "types": "./kits/planning/deadline-sorter/index.d.ts",
+      "import": "./kits/planning/deadline-sorter/index.js"
     }
   },
   "files": [
@@ -339,7 +351,13 @@
     "kits/dispatch/parcel-compare/index.js",
     "kits/dispatch/parcel-compare/index.d.ts",
     "kits/planning/planning-summary/index.js",
-    "kits/planning/planning-summary/index.d.ts"
+    "kits/planning/planning-summary/index.d.ts",
+    "kits/dispatch/label-duplex/index.js",
+    "kits/dispatch/label-duplex/index.d.ts",
+    "kits/reading-room/index-navigator/index.js",
+    "kits/reading-room/index-navigator/index.d.ts",
+    "kits/planning/deadline-sorter/index.js",
+    "kits/planning/deadline-sorter/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
