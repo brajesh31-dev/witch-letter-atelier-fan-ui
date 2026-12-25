@@ -1,6 +1,6 @@
 # Component roadmap: 97 genuinely distinct controls
 
-This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Fifteen currently satisfy those requirements; every other row is a design proposal, not an implemented component.
+This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Eighteen currently satisfy those requirements; every other row is a design proposal, not an implemented component.
 
 Each control owns native browser interactions where possible, supports keyboard and touch, writes only text into dynamic text nodes, avoids unnecessary data access, and suppresses nonessential movement when reduced motion is requested. All decoration is original and fictional. Controls involving correspondence are local UI abstractions, not actual messages, reservations, deliveries or payments.
 
@@ -42,7 +42,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Pattern Tile Picker | Select one non-canonical geometric tile pattern in a grid | Planned |
 | Flower Calendar | Navigate a fictional seasonal illustration calendar | Planned |
 | Leaf Count Stepper | Increment and decrement a bounded decorative motif count | Planned |
-| Archive Shelves | Filter using explicit category checkboxes and accessible empty states | Planned |
+| Archive Shelves | Filter using explicit category checkboxes and accessible empty states | Verified live |
 | Specimen Drawer | Open a details disclosure panel for a selected item | Planned |
 | Archive Search Tokens | Add/remove multiple search tokens and show matching item count | Planned |
 | Bookplate Editor | Choose title, subtitle and decorative border for a bookplate | Planned |
@@ -87,7 +87,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Index Navigator | Jump to alphabetically grouped supplied entries | Planned |
 | Reading Progress | Visualize numeric progress with explicit unit and bounds | Planned |
 | Reading Timer | Start, pause, resume and reset a local elapsed-time counter | Verified live |
-| Annotation List | Add, edit and remove local text annotations with stable IDs | Planned |
+| Annotation List | Add, edit and remove local text annotations with stable IDs | Verified live |
 | Quote Card | Select a caller-provided text excerpt for a local display | Planned |
 | Page Zoom | Adjust local preview scale while preserving readable labels | Planned |
 | Font Switch | Choose among installed system font styles | Planned |
@@ -108,7 +108,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 | Component | Distinct user operation | Status |
 |---|---|---|
-| Day Schedule | Edit a local time block list with valid start/end times | Planned |
+| Day Schedule | Edit a local time block list with valid start/end times | Verified live |
 | Workroom Board | Move local tasks between explicit columns using native alternatives | Verified live |
 | Task Priority | Select a bounded priority level with explanatory label | Planned |
 | Date Range | Select valid start/end dates and report range length | Verified live |
@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 15. Unimplemented: 82. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 18. Unimplemented: 79. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
