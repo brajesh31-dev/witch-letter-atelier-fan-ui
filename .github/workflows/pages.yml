@@ -156,6 +156,12 @@ jobs:
           cp kits/botanical/pattern-tile-picker/{index.js,demo.html} _site/kits/botanical/pattern-tile-picker/
           mkdir -p _site/kits/planning/workload-gauge
           cp kits/planning/workload-gauge/{index.js,demo.html} _site/kits/planning/workload-gauge/
+          mkdir -p _site/kits/dispatch/route-legend
+          cp kits/dispatch/route-legend/{index.js,demo.html} _site/kits/dispatch/route-legend/
+          mkdir -p _site/kits/botanical/paper-gauge
+          cp kits/botanical/paper-gauge/{index.js,demo.html} _site/kits/botanical/paper-gauge/
+          mkdir -p _site/kits/reading-room/text-preview-truncation
+          cp kits/reading-room/text-preview-truncation/{index.js,demo.html} _site/kits/reading-room/text-preview-truncation/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
