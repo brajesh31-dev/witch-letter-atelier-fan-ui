@@ -138,6 +138,12 @@ jobs:
           cp kits/botanical/archive-search-tokens/{index.js,demo.html} _site/kits/botanical/archive-search-tokens/
           mkdir -p _site/kits/dispatch/compartment-selector
           cp kits/dispatch/compartment-selector/{index.js,demo.html} _site/kits/dispatch/compartment-selector/
+          mkdir -p _site/kits/correspondence/ink-swatch
+          cp kits/correspondence/ink-swatch/{index.js,demo.html} _site/kits/correspondence/ink-swatch/
+          mkdir -p _site/kits/dispatch/parcel-compare
+          cp kits/dispatch/parcel-compare/{index.js,demo.html} _site/kits/dispatch/parcel-compare/
+          mkdir -p _site/kits/planning/planning-summary
+          cp kits/planning/planning-summary/{index.js,demo.html} _site/kits/planning/planning-summary/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
