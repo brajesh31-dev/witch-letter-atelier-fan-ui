@@ -1,0 +1,29 @@
+{
+  "format": "witch-letter-preview-publication-manifest/1",
+  "status": "requested; publication outcome recorded by GitHub Actions",
+  "gallerySource": "7bea51d55b52d1c6744ff50fae0dbc9446a68ade",
+  "individualBrowserContractRun": 51756293532,
+  "aggregateBrowserRun": 51756420677,
+  "packages": [
+    {
+      "name": "@brajesh31-dev/wla-border-insets",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-reading-drawer",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-weight-bands",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/witch-letter-atelier-ui",
+      "version": "0.11.0"
+    }
+  ],
+  "registry": "https://npm.pkg.github.com",
+  "licenseScope": "original code only",
+  "knownComponents": 33,
+  "finalTarget": 97
+}
