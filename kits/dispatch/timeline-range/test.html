@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Timeline Range contract</title>
+<wla-timeline-range id="a" min="0" max="100" start="20" end="80"></wla-timeline-range><wla-timeline-range id="b" start="30" end="60"></wla-timeline-range><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),start=a.shadowRoot.querySelector('[data-endpoint=start]'),end=a.shadowRoot.querySelector('[data-endpoint=end]');let events=[];const assert=(p,m)=>{if(!p)throw Error(m)},change=(x,v)=>{x.value=String(v);x.dispatchEvent(new Event('input',{bubbles:true}))};
+try{document.addEventListener('wla-timeline-change',e=>events.push(e.detail));assert(a.span===60&&b.span===30,'initial spans');
+change(start,40);assert(a.start===40&&a.span===40&&b.start===30&&events[0].previous.start===20,'independent native start edit');
+change(end,10);assert(a.end===40&&a.span===0&&events.length===2,'end cannot cross start');
+a.start=99;assert(a.start===40&&events.length===2,'programmatic crossing clamped silent');
+a.max=25;assert(a.start===25&&a.end===25&&a.span===0,'bounds recompute');a.max=100;
+a.disabled=true;change(start,10);assert(events.length===2&&start.disabled,'disabled');a.disabled=false;
+a.remove();document.body.append(a);change(end,65);assert(events.length===3&&a.end===65,'reconnect');
+result.value='PASS: timeline range';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
