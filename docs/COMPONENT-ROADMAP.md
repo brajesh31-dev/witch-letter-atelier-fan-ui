@@ -46,7 +46,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Specimen Drawer | Open a details disclosure panel for a selected item | Verified live |
 | Archive Search Tokens | Add/remove multiple search tokens and show matching item count | Verified live |
 | Bookplate Editor | Choose title, subtitle and decorative border for a bookplate | Verified live |
-| Motif Favorites | Toggle bookmarks in a caller-supplied catalog, with count and event | Planned |
+| Motif Favorites | Toggle bookmarks in a caller-supplied catalog, with count and event | Verified live |
 | Paper Gauge | Compare paper scale using linked numeric bounds with unit label | Verified live |
 | Herbarium Matrix | Select a row-and-column intersection in a native table grid | Verified live |
 | Stencil Mirror | Toggle original ornamental preview between mirror orientations | Verified live |
@@ -90,11 +90,11 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Annotation List | Add, edit and remove local text annotations with stable IDs | Verified live |
 | Quote Card | Select a caller-provided text excerpt for a local display | Verified live |
 | Page Zoom | Adjust local preview scale while preserving readable labels | Verified live |
-| Font Switch | Choose among installed system font styles | Planned |
+| Font Switch | Choose among installed system font styles | Verified live |
 | Chapter Outline | Expand nested headings and emit selection without global navigation | Verified live |
 | Reading Mode | Toggle light/dark paper palettes with contrast-safe text | Planned |
 | Reading Drawer | Open and dismiss a modal details sheet with focus return | Verified live |
-| Chapter Search | Filter section titles and mark matches as text without HTML markup | Planned |
+| Chapter Search | Filter section titles and mark matches as text without HTML markup | Verified live |
 | Footnote Viewer | Expand numbered supplied footnotes inline with focus control | Verified live |
 | Reading Ruler | Position a decorative horizontal guide in caller-supplied text | Verified live |
 | Book Spine Picker | Select an available book card by stable ID | Verified live |
@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 87. Remaining to live target: 10 (including source in active development). The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 90. Remaining to live target: 7 (including source in active development). The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
