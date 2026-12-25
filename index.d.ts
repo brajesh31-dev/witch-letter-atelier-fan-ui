@@ -37,3 +37,6 @@ export * from './kits/dispatch/label-format/index.js';
 export * from './kits/correspondence/envelope-insert/index.js';
 export * from './kits/dispatch/route-map/index.js';
 export * from './kits/planning/resource-assignment/index.js';
+export * from './kits/botanical/color-harmony/index.js';
+export * from './kits/correspondence/postmark-clock/index.js';
+export * from './kits/planning/overlap-checker/index.js';
