@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified preview live: 97. Remaining to live component target: 0. Production release remains pending exact 485-guide and final security/package release gates. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 planned and completed components. Verified live: 97. Remaining to live component target: 0. All 485 source-only guides passed exact hash, byte and link checks. [Production v1.0.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v1.0.0) passed final security, compiler, documentation and package archive gates; 98 original-code archives and two integrity manifests are publicly available. This roadmap reports verified repository and release evidence instead of treating proposals as completed controls.
