@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Dispatch Window Contract</title>
+<wla-dispatch-window id="a"></wla-dispatch-window><wla-dispatch-window id="b" value="evening"></wla-dispatch-window><output id="result">Pending</output>
+<script type="module">
+import './index.js';
+const a=document.getElementById('a'),b=document.getElementById('b'),result=document.getElementById('result');
+const check=(p,l)=>{if(!p)throw Error(l)}, radio=(el,id)=>[...el.shadowRoot.querySelectorAll('input')].find(x=>x.value===id);let events=[];
+try{
+ document.addEventListener('wla-dispatch-change',e=>events.push(e.detail));
+ check(a.value===''&&b.value==='evening','initial states');
+ radio(a,'morning').click();check(a.value==='morning'&&b.value==='evening'&&events.length===1,'selection isolation');
+ check(events[0].slot.time==='09:00'&&events[0].previous==='','event payload');
+ radio(a,'noon').click();check(a.value==='morning'&&events.length===1,'unavailable slot rejected');
+ a.disabled=true;radio(a,'evening').click();check(a.value==='morning','disabled control');a.disabled=false;
+ a.slots=[{id:'s',label:'<em>Text</em>',time:'14:10'}];check(a.value===''&&!a.shadowRoot.querySelector('em'),'replacement invalidates old value and uses text');
+ a.value='s';check(radio(a,'s').checked&&events.length===1,'programmatic update silent');
+ a.remove();document.body.append(a);a.slots=[{id:'t',label:'Tomorrow',time:'08:00'}];radio(a,'t').click();check(events.length===2&&a.value==='t','reconnect and next selection');
+ result.value='PASS: dispatch window contract';document.documentElement.dataset.result='pass';
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
