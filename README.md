@@ -12,6 +12,8 @@ This is an incremental preview, not the finished 97-component library. The targe
 
 - [Design language](#design-language)
 - [Component contracts](#component-contracts)
+- [Architecture and lifecycle](docs/ARCHITECTURE.md)
+- [Accessibility verification guide](docs/ACCESSIBILITY.md)
 - [Interaction and accessibility](#interaction-and-accessibility)
 - [Component catalog](#component-catalog)
 - [Integration guide](#integration-guide)
