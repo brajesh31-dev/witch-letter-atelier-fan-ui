@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Inventory editor contract</title>
+<wla-inventory-editor id="a"></wla-inventory-editor><wla-inventory-editor id="b"></wla-inventory-editor><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),input=id=>[...a.shadowRoot.querySelectorAll('input')].find(x=>x.dataset.id===id);let events=[];
+const assert=(p,m)=>{if(!p)throw Error(m)},change=(id,value)=>{const x=input(id);x.value=String(value);x.dispatchEvent(new Event('change',{bubbles:true}))};
+try{document.addEventListener('wla-inventory-change',e=>events.push(e.detail));assert(a.total===21&&b.total===21,'initial totals');
+change('paper',40);assert(a.total===49&&b.total===21&&events[0].previous===12,'independent change');
+change('wax',100);assert(a.items[1].quantity===20&&a.total===63,'upper clamp');
+change('ribbon',-3);assert(a.items[2].quantity===0&&a.total===60,'lower clamp');
+try{a.items=[{id:'bad',quantity:8,min:2,max:3}];throw Error('invalid data accepted')}catch(e){assert(e instanceof TypeError,'strict caller validation')}
+a.items=[{id:'x',label:'<img>',quantity:2,min:1,max:4}];assert(!a.shadowRoot.querySelector('img')&&a.total===2&&events.length===3,'safe replacement silent');
+a.disabled=true;change('x',3);assert(a.total===2&&input('x').disabled,'disabled');a.disabled=false;
+a.remove();document.body.append(a);change('x',3);assert(events.length===4&&a.total===3,'reconnected event');
+result.value='PASS: inventory editor';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
