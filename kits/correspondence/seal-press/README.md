@@ -12,7 +12,7 @@
 </wla-seal-press>
 ```
 
-GitHub Packages installation is planned as `npm install @brajesh31-dev/wla-seal-press --registry=https://npm.pkg.github.com`. This command is not yet available from the registry; until publication is verified, use the source above.
+The original code-only [GitHub Package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-seal-press) is published and public. Configure registry authentication as needed, then run `npm install @brajesh31-dev/wla-seal-press@0.1.0 --registry=https://npm.pkg.github.com`.
 
 ## Public interface
 
@@ -46,4 +46,4 @@ The native button has `aria-pressed`, an accessible text name that describes the
 
 ## Testing
 
-The two-instance `demo.html` provides direct keyboard and pointer testing. Its second instance starts sealed; activating the first should not change it. The automated browser contract is separate in `test.html`. Browser QA is pending on the current execution environment; syntax checking alone is not a substitute.
+The two-instance `demo.html` provides direct keyboard and pointer testing. Its second instance starts sealed; activating the first should not change it. The automated browser contract is separate in `test.html`. Hosted browser verification passed in [Actions run 51742063009](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51742063009). The live gallery was also verified with pointer and Space activation. Syntax checking alone is not a substitute for these checks.
