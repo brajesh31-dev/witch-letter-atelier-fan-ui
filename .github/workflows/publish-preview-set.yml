@@ -1,6 +1,9 @@
 name: Publish verified twelve-component preview batch
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['publication/preview-v0.4.0.json']
 permissions:
   contents: read
 jobs:
