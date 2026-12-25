@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Herbarium Tag Builder contract</title>
+<wla-herbarium-tag-builder id="a"></wla-herbarium-tag-builder><wla-herbarium-tag-builder id="b"></wla-herbarium-tag-builder><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),input=a.shadowRoot.querySelector('input'),form=a.shadowRoot.querySelector('form');let events=[];const assert=(p,m)=>{if(!p)throw Error(m)},add=x=>{input.value=x;form.dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}))};
+try{document.addEventListener('wla-tag-change',e=>events.push(e.detail));add(' pressed  leaves ');assert(a.tags.join()==='pressed leaves'&&b.tags.length===0,'normalized independent tag');
+add('PRESSED LEAVES');assert(a.tags.length===1&&events.length===1,'duplicate blocked');
+add('<img>');assert(a.tags.length===2&&!a.shadowRoot.querySelector('img'),'literal safe text');
+a.shadowRoot.querySelector('li button').click();assert(a.tags[0]==='<img>'&&events[2].action==='remove'&&a.shadowRoot.activeElement?.tagName==='BUTTON','remove and focus');
+a.disabled=true;add('blocked');assert(a.tags.length===1&&input.disabled,'disabled');a.disabled=false;
+a.tags=Array.from({length:25},(_,i)=>'Tag '+i);assert(a.tags.length===20&&events.length===3,'bounded programmatic tags');
+a.tags=['Start'];a.remove();document.body.append(a);add('Next');assert(a.tags.length===2&&events.length===4,'reconnect');
+result.value='PASS: herbarium tags';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
