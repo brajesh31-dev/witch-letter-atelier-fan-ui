@@ -2,6 +2,13 @@
 
 This document separates source work from confirmed public artifacts. A preview is not a production release; no number in an unpublished source tree is a claim of public availability. Individual package versions remain immutable. An independently verified correction receives a new patch version rather than altering an existing archive.
 
+## Verified public preview v0.32.0 — all 97 components live
+
+- All 97 original reusable controls actually deployed and all 98 distinct public package names verified (97 individual plus umbrella v0.32.0). Slot Capacity Meter, Batch Selector, Passage Checklist and Workroom Checklist public v0.1.0. Corrected package versions and historical archives unchanged. Final production v1.0.0 not yet released.
+- Independent direct public QA verified actual per-slot and total occupancy bounds, eligible batch count and actual weight, optional study progress distinct from required, and prerequisite reopening cascade preserving unrelated task completion. Focus and companion isolation verified; zero site-origin console errors.
+- [All97 independent browser run 51787563763](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51787563763), [aggregate browser/static gate 51788122036](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51788122036), [actual strict pinned final consumer and isolated audit 51788160572](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51788160572), [strict Pages deployment 51788504811](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51788504811) and [same-source CodeQL 51788504700](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51788504700) passed. Actual type aliases and 229 unique aggregate names verified; all 97 gallery/catalog and 98 sitemap entries read back.
+- [Exact preview registry run 51788834099](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51788834099) verified five new immutable archives and each public listing. Full final source-only guide and production release gates remain pending.
+
 ## Verified public preview v0.31.0
 
 - 93 original standalone controls verified live and publicly packaged, 94 distinct names including umbrella v0.31.0. Leaf Count Stepper, Reading Mode and Shelf Arrangement public v0.1.0.
@@ -57,7 +64,7 @@ This document separates source work from confirmed public artifacts. A preview i
 
 ## In development before the final edition
 
-- Slot Capacity Meter, Batch Selector, Passage Checklist and Workroom Checklist source committed; final independent/aggregate/Pages/registry stages pending.
+- All 97 component-level preview controls are verified deployed and packaged. Production release awaits complete reviewed exact source-only documentation, final Pages and security checks, and original registry archive release assets.
 - Expanded public artifact generation derives exact catalog entries and sitemap from the gallery, adds per-demo canonical and social metadata, and rejects unrelated public paths.
 - A stricter browser matrix checks desktop, mobile, reduced motion and independent observable state. The stricter matrix identified and verified responsive corrections documented in v0.26.0 above.
 - Source-only component API, state, accessibility, worked examples and troubleshooting guides are being added separately without modifying historical package archives.
