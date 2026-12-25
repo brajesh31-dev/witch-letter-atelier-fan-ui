@@ -77,7 +77,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Label Format | Choose among caller-defined paper label templates with aspect preview | Verified live |
 | Route Legend | Toggle route layers in a local static diagram | Verified live |
 | Parcel Compare | Compare two caller-provided box records in a semantic table | Verified live |
-| Destination Matrix | Select accessible destination/route combinations and reject invalid pairs | Planned |
+| Destination Matrix | Select accessible destination/route combinations and reject invalid pairs | Verified live |
 
 ## 04 — Reading room (20)
 
@@ -85,7 +85,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 |---|---|---|
 | Reading Bookmark | Set, clear, and return to a numeric local page reference | Verified live |
 | Index Navigator | Jump to alphabetically grouped supplied entries | Verified live |
-| Reading Progress | Visualize numeric progress with explicit unit and bounds | Planned |
+| Reading Progress | Visualize numeric progress with explicit unit and bounds | Verified live |
 | Reading Timer | Start, pause, resume and reset a local elapsed-time counter | Verified live |
 | Annotation List | Add, edit and remove local text annotations with stable IDs | Verified live |
 | Quote Card | Select a caller-provided text excerpt for a local display | Verified live |
@@ -119,7 +119,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Deadline Sorter | Sort local task deadlines and surface invalid dates | Verified live |
 | Overlap Checker | Show overlaps between two editable local planning intervals | Verified live |
 | Resource Assignment | Assign caller-defined fictional resources with capacity constraints | Verified live |
-| Task Notes | Add/remove task notes with a bounded text length | Planned |
+| Task Notes | Add/remove task notes with a bounded text length | Verified live |
 | Progress Compare | Compare two supplied completion values using labeled bars | Verified live |
 | Workroom Checklist | Toggle local checklist entries and report remaining items | Planned |
 | Appointment Choice | Select at most one from overlapping fictional time options | Verified live |
@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 84. Remaining to live target: 13 (including source in active development). The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 87. Remaining to live target: 10 (including source in active development). The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
