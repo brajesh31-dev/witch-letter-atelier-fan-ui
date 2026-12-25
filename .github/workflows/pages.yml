@@ -1,0 +1,59 @@
+name: Deploy verified atelier preview
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: pages
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify browser contracts before deployment
+        shell: bash
+        run: |
+          set -euo pipefail
+          find kits -name '*.js' -print0 | xargs -0 -n1 node --check
+          python3 -m http.server 8767 --bind 127.0.0.1 >/tmp/wla-server.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          curl --retry 5 --retry-connrefused --fail --silent http://127.0.0.1:8767/index.html >/tmp/wla-index.html
+          grep -q 'Witch Letter' /tmp/wla-index.html
+          curl --fail --silent http://127.0.0.1:8767/gallery.css >/dev/null
+          browser="$(command -v google-chrome || command -v chromium || true)"
+          test -x "$browser"
+          for fixture in $(find kits -name test.html); do
+            "$browser" --headless --disable-gpu --dump-dom --virtual-time-budget=3000 "http://127.0.0.1:8767/$fixture" > /tmp/wla-contract.html
+            grep -q 'data-result="pass"' /tmp/wla-contract.html
+          done
+      - name: Assemble public preview without package metadata or test fixtures
+        shell: bash
+        run: |
+          mkdir -p _site
+          cp index.html gallery.css robots.txt sitemap.xml _site/
+          mkdir -p _site/kits/correspondence/seal-press
+          cp kits/correspondence/seal-press/{index.js,demo.html} _site/kits/correspondence/seal-press/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    needs: build
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy verified preview
+        id: deployment
+        uses: actions/deploy-pages@v4
