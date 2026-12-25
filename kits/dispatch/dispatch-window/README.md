@@ -28,4 +28,4 @@ Use title/default slots for copy; style parts `panel`, `choices`, `rail`, `marke
 
 ## Package and verification
 
-Intended GitHub package: `npm install @brajesh31-dev/wla-dispatch-window --registry=https://npm.pkg.github.com` (not published yet). Serve the source via HTTP and open `test.html` for eight behavior checks. Tests are not yet confirmed on hosted browser. No third-party media or delivery service is included.
+Public [GitHub Packages v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-dispatch-window): `npm install @brajesh31-dev/wla-dispatch-window@0.1.0 --registry=https://npm.pkg.github.com`. Hosted browser verification and exact package inventory checks passed in [Actions run 51743584416](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51743584416). The live gallery was also tested selecting Morning while a separate instance remained Evening. Serve the source via HTTP and open `test.html` for eight behavior checks. No third-party media or delivery service is included.
