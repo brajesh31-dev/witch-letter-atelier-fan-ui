@@ -180,6 +180,12 @@ jobs:
           cp kits/botanical/flower-calendar/{index.js,demo.html} _site/kits/botanical/flower-calendar/
           mkdir -p _site/kits/planning/task-priority
           cp kits/planning/task-priority/{index.js,demo.html} _site/kits/planning/task-priority/
+          mkdir -p _site/kits/botanical/pressed-leaf-accordion
+          cp kits/botanical/pressed-leaf-accordion/{index.js,demo.html} _site/kits/botanical/pressed-leaf-accordion/
+          mkdir -p _site/kits/dispatch/parcel-counter
+          cp kits/dispatch/parcel-counter/{index.js,demo.html} _site/kits/dispatch/parcel-counter/
+          mkdir -p _site/kits/reading-room/quote-card
+          cp kits/reading-room/quote-card/{index.js,demo.html} _site/kits/reading-room/quote-card/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
