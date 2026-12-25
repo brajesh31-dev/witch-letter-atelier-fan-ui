@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Reading timer contract</title>
+<wla-reading-timer id="a"></wla-reading-timer><wla-reading-timer id="b"></wla-reading-timer><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),toggle=a.shadowRoot.querySelector('[data-action=toggle]'),reset=a.shadowRoot.querySelector('[data-action=reset]');let events=[];const sleep=ms=>new Promise(r=>setTimeout(r,ms)),assert=(p,m)=>{if(!p)throw Error(m)};
+try{document.addEventListener('wla-reading-timer-change',e=>events.push(e.detail));toggle.click();await sleep(150);assert(a.running&&a.elapsed>0&&b.elapsed===0,'monotonic running independent');
+toggle.click();const paused=a.elapsed;await sleep(80);assert(!a.running&&a.elapsed===paused,'pause stable');
+toggle.click();await sleep(80);assert(a.running&&a.elapsed>paused,'resume sums elapsed');
+a.remove();const detached=a.elapsed;await sleep(80);assert(!a.running&&a.elapsed===detached,'disconnect pauses');
+document.body.append(a);toggle.click();await sleep(80);assert(a.running&&events.length===4,'reconnect one handler');
+a.disabled=true;assert(!a.running&&toggle.disabled,'disabling freezes timer');a.disabled=false;reset.click();assert(a.elapsed===0&&events.at(-1).action==='reset'&&!a.running,'reset');
+result.value='PASS: reading timer';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
