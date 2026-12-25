@@ -17,6 +17,7 @@ jobs:
       contents: write
       actions: read
       packages: write
+      security-events: read
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -38,6 +39,16 @@ jobs:
           assert isinstance(run_id,int) and run_id>0
           r=json.loads(subprocess.check_output(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{run_id}"],text=True))
           assert r['head_sha']==sha and r['conclusion']=='success' and r['name']=='Deploy verified atelier preview'
+          codeql_id=m['verifiedCodeQLRun']
+          codeql_source=m['verifiedCodeQLSource']
+          assert isinstance(codeql_id,int) and codeql_id>0
+          assert len(codeql_source)==40 and all(c in '0123456789abcdef' for c in codeql_source)
+          q=json.loads(subprocess.check_output(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{codeql_id}"],text=True))
+          assert q['head_sha']==codeql_source and q['conclusion']=='success' and q['name']=='CodeQL original component analysis'
+          code_changes=subprocess.check_output(['git','diff','--name-only',codeql_source,sha],text=True).splitlines()
+          assert not any(p.endswith(('.js','.mjs','.ts','.html')) or p=='.github/workflows/codeql.yml' for p in code_changes), code_changes
+          alerts=json.loads(subprocess.check_output(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/code-scanning/alerts?state=open&ref=refs%2Fheads%2Fmain&per_page=100"],text=True))
+          assert isinstance(alerts,list) and not alerts, 'Open CodeQL alerts block final publication'
           changed=subprocess.check_output(['git','diff','--name-only',sha,'HEAD'],text=True).splitlines()
           guides={'API-STATE.md','ACCESSIBILITY.md','INSTALLATION.md','TROUBLESHOOTING.md','WORKED-EXAMPLE.md'}
           assert all(p=='publication/final-v1.0.0.json' or p.startswith('docs/') or (p.startswith('kits/') and len(Path(p).parts)==4 and Path(p).name in guides) for p in changed), changed
