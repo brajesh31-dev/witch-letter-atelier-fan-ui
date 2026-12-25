@@ -1,0 +1,35 @@
+name: Verify draft components
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Check JavaScript and offline package files
+        shell: bash
+        run: |
+          set -euo pipefail
+          find kits -name '*.js' -print0 | xargs -0 -n1 node --check
+          for manifest in $(find kits -name package.json); do
+            (cd "$(dirname "$manifest")" && npm pack --offline --dry-run --json)
+          done
+      - name: Test real browser entry point
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8767 --bind 127.0.0.1 >/tmp/wla-server.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          curl --retry 5 --retry-connrefused --fail --silent http://127.0.0.1:8767/ >/dev/null
+          browser="$(command -v google-chrome || command -v chromium || true)"
+          test -x "$browser"
+          for fixture in $(find kits -name test.html); do
+            "$browser" --headless --disable-gpu --dump-dom --virtual-time-budget=3000 "http://127.0.0.1:8767/$fixture" > /tmp/wla-contract.html
+            grep -q 'data-result="pass"' /tmp/wla-contract.html
+          done
