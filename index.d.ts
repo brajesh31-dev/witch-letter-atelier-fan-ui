@@ -70,3 +70,6 @@ export * from './kits/planning/progress-compare/index.js';
 export * from './kits/correspondence/letter-stack/index.js';
 export * from './kits/botanical/flower-calendar/index.js';
 export * from './kits/planning/task-priority/index.js';
+export * from './kits/botanical/pressed-leaf-accordion/index.js';
+export * from './kits/dispatch/parcel-counter/index.js';
+export * from './kits/reading-room/quote-card/index.js';
