@@ -2,12 +2,12 @@
 <wla-archive-shelves id="a"></wla-archive-shelves><wla-archive-shelves id="b"></wla-archive-shelves><output id="result">Pending</output>
 <script type="module">
 import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),filter=name=>[...a.shadowRoot.querySelectorAll('input')].find(x=>x.value===name);let events=[];const assert=(p,m)=>{if(!p)throw Error(m)};
-try{document.addEventListener('wla-shelves-change',e=>events.push(e.detail));filter('Leaves').click();assert(a.matches.length===2&&b.matches.length===4,'category filter isolated');
-filter('Flowers').click();assert(a.matches.length===3&&events[1].filters.join()==='Leaves,Flowers','inclusive OR');
-a.shadowRoot.querySelector('button').click();assert(a.matches.length===4&&events[2].filters.length===0,'clear filters');
-a.items=[{id:'x',title:'<img>',category:'<em>'}];assert(!a.shadowRoot.querySelector('img,em')&&a.matches.length===1,'literal labels');
+try{assert(typeof a.matches==="function"&&a.matches("wla-archive-shelves")&&!a.matches("div"),"native Element.matches restored");document.addEventListener('wla-shelves-change',e=>events.push(e.detail));filter('Leaves').click();assert(a.matchedItems.length===2&&b.matchedItems.length===4,'category filter isolated');
+filter('Flowers').click();assert(a.matchedItems.length===3&&events[1].filters.join()==='Leaves,Flowers','inclusive OR');
+a.shadowRoot.querySelector('button').click();assert(a.matchedItems.length===4&&events[2].filters.length===0,'clear filters');
+a.items=[{id:'x',title:'<img>',category:'<em>'}];assert(!a.shadowRoot.querySelector('img,em')&&a.matchedItems.length===1,'literal labels');
 a.disabled=true;filter('<em>').click();assert(events.length===3&&filter('<em>').disabled,'disabled');a.disabled=false;
-a.items=[];assert(a.matches.length===0&&a.shadowRoot.querySelector('output').value.includes('no matching'),'empty state');a.items=[{id:'one',title:'Card',category:'Paper'}];a.remove();document.body.append(a);filter('Paper').click();assert(events.length===4&&a.filters[0]==='Paper','lifecycle');
+a.items=[];assert(a.matchedItems.length===0&&a.shadowRoot.querySelector('output').value.includes('no matching'),'empty state');a.items=[{id:'one',title:'Card',category:'Paper'}];a.remove();document.body.append(a);filter('Paper').click();assert(events.length===4&&a.filters[0]==='Paper','lifecycle');
 result.value='PASS: archive shelves';document.documentElement.dataset.result='pass'
 }catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
 </script></html>
