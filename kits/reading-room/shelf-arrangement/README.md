@@ -4,7 +4,7 @@ Reorder caller-provided local books within shelves and transfer only into availa
 
 ## Installation and usage
 
-Planned code-only package: `npm install @brajesh31-dev/wla-shelf-arrangement --registry=https://npm.pkg.github.com`. Use source until publication is verified.
+[Public code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-shelf-arrangement): `npm install @brajesh31-dev/wla-shelf-arrangement@0.1.0 --registry=https://npm.pkg.github.com`. Exact archive SHA512 and actual public listing verified via [registry run](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51787228691), [strict Pages](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51786831245), [strict TypeScript/audit](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51786389958).
 
 ```html
 <script type="module" src="./index.js"></script>
