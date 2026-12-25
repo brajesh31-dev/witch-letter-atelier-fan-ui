@@ -4,9 +4,9 @@ An independent, unofficial web-component collection inspired by the gentle fanta
 
 ## Project status
 
-This is an incremental preview, not the finished 97-component library. The target is **97 independent components** from a single random draw. Nine original reusable components now have passing hosted browser fixtures, separate packages, and direct public gallery interaction checks. All nine component packages are public v0.1.0; the umbrella package is public v0.3.0.
+This is an incremental preview, not the finished 97-component library. The target is **97 independent components** from a single random draw. Twelve original reusable components now have passing hosted browser fixtures and separate packages; each is deployed in the public gallery. The first nine were checked through direct public interactions, and the latest three public JS and demo assets are byte-identical to the hosted browser-tested originals. All twelve component packages are publicly listed at v0.1.0; the umbrella package is public v0.4.0.
 
-[Open the GitHub Pages preview](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/) · [Browser contract verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51746128676) · [Public Seal Press v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-seal-press).
+[Open the GitHub Pages preview](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/) · [Browser contract verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51747334697) · [Public Seal Press v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-seal-press).
 
 ## Contents
 
@@ -48,10 +48,13 @@ Mouse interaction must have equivalent keyboard controls. Native controls are pr
 | [Reading Bookmark](kits/reading-room/reading-bookmark/README.md) | Reading room | Bounded current page, save/return/clear, event | Passed |
 | [Date Range](kits/planning/date-range/README.md) | Atelier planning | Inclusive date arithmetic, reversed range invalid state | Passed |
 | [Workroom Board](kits/planning/workroom-board/README.md) | Atelier planning | Three-lane task movement, focus and cloned event | Passed |
+| [Stationery Grid](kits/correspondence/stationery-grid/README.md) | Correspondence | Independent multiselect, bulk actions and unavailable cards | Passed |
+| [Reading Timer](kits/reading-room/reading-timer/README.md) | Reading room | Monotonic elapsed, pause, resume, reset and disconnect freeze | Passed |
+| [Inventory Editor](kits/planning/inventory-editor/README.md) | Atelier planning | Bounded per-row quantities, real totals and event | Passed |
 
 Each implementation controls a different real interaction. An envelope seal is not a stylized equivalent of a time selection, and neither is equivalent to searching and choosing a stationery motif. No decorative variants are counted as additional controls.
 
-[97-component roadmap and honest progress](docs/COMPONENT-ROADMAP.md) · [Nine-component deployment](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51746197192) · [Nine-component package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51746277080).
+[97-component roadmap and honest progress](docs/COMPONENT-ROADMAP.md) · [Twelve-component deployment](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51747395114) · [Twelve-component package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51747525855).
 
 ## Integration guide
 
@@ -72,7 +75,7 @@ GitHub Pages hosts the incremental gallery from GitHub Actions. The initial live
 npm install @brajesh31-dev/wla-seal-press@0.1.0 --registry=https://npm.pkg.github.com
 ```
 
-The initial three-component, six-component second, and nine-component third batches were published after browser contract verification covering each component and aggregate registration, plus exact code-only artifact checks. Each registry listing and public visibility was separately confirmed.
+The initial three-component, six-component second, nine-component third, and twelve-component fourth batches were published after browser contract verification covering each component and aggregate registration, plus exact code-only artifact checks. Each registry listing and public visibility was separately confirmed.
 
 | GitHub Package | Version | Install |
 |---|---|---|
@@ -85,9 +88,12 @@ The initial three-component, six-component second, and nine-component third batc
 | [Reading Bookmark](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-reading-bookmark) | 0.1.0 | `npm install @brajesh31-dev/wla-reading-bookmark@0.1.0 --registry=https://npm.pkg.github.com` |
 | [Date Range](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-date-range) | 0.1.0 | `npm install @brajesh31-dev/wla-date-range@0.1.0 --registry=https://npm.pkg.github.com` |
 | [Workroom Board](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-workroom-board) | 0.1.0 | `npm install @brajesh31-dev/wla-workroom-board@0.1.0 --registry=https://npm.pkg.github.com` |
-| [Umbrella package](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/witch-letter-atelier-ui) | 0.3.0 | `npm install @brajesh31-dev/witch-letter-atelier-ui@0.3.0 --registry=https://npm.pkg.github.com` |
+| [Stationery Grid](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-stationery-grid) | 0.1.0 | `npm install @brajesh31-dev/wla-stationery-grid@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Reading Timer](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-reading-timer) | 0.1.0 | `npm install @brajesh31-dev/wla-reading-timer@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Inventory Editor](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-inventory-editor) | 0.1.0 | `npm install @brajesh31-dev/wla-inventory-editor@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Umbrella package](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/witch-letter-atelier-ui) | 0.4.0 | `npm install @brajesh31-dev/witch-letter-atelier-ui@0.4.0 --registry=https://npm.pkg.github.com` |
 
-[GitHub source prerelease v0.1.0-preview](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v0.1.0-preview) is explicitly non-production. [Publication checks](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51746277080) verified original-code package contents and actual browser instantiation. The v0.3.0 umbrella preview is not a claim that all planned 97 components are complete.
+[GitHub source prerelease v0.1.0-preview](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v0.1.0-preview) is explicitly non-production. [Publication checks](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51747525855) verified original-code package contents and actual browser instantiation. The v0.4.0 umbrella preview is not a claim that all planned 97 components are complete.
 
 ## Quality gates
 
