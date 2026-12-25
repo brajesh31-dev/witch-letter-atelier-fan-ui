@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/wla-palette-compare",
+  "version": "0.1.0",
+  "description": "Explore original ink and paper colors with a mathematically calculated relative luminance contrast ratio.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui.git",
+    "directory": "kits/botanical/palette-compare"
+  }
+}
