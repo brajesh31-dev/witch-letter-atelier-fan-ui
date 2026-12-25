@@ -23,4 +23,4 @@ Move one task and confirm independent instance state, event detail, focus preser
 
 ## Installation
 
-Planned code-only package: `npm install @brajesh31-dev/wla-workroom-board --registry=https://npm.pkg.github.com`. Until confirmed published, use source. License: original code MIT only.
+Public [GitHub package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-workroom-board): `npm install @brajesh31-dev/wla-workroom-board@0.1.0 --registry=https://npm.pkg.github.com`. Original code-only inventory, actual browser and publication verification passed in [Actions 51746277080](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51746277080). The component was directly checked in the [nine-control live gallery](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/?v=a7961ee). License: original code MIT only.
