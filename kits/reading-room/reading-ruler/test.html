@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Reading Ruler contract</title>
+<wla-reading-ruler id="a"></wla-reading-ruler><wla-reading-ruler id="b" position="3"></wla-reading-ruler><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),input=a.shadowRoot.querySelector('input'),next=a.shadowRoot.querySelector('[data-action=next]'),prev=a.shadowRoot.querySelector('[data-action=previous]');let events=[];const assert=(p,m)=>{if(!p)throw Error(m)};
+try{document.addEventListener('wla-reading-position-change',e=>events.push(e.detail));assert(a.position===1&&prev.disabled&&b.position===3,'initial bounds');
+next.click();assert(a.position===2&&b.position===3&&a.shadowRoot.querySelector('[aria-current]').textContent===a.lines[1]&&events[0].action==='next','semantic highlight and isolation');
+input.value='4';input.dispatchEvent(new Event('input'));assert(a.position===4&&events[1].line===a.lines[3],'range event');
+a.lines=['One','<img>'];assert(a.position===2&&!a.shadowRoot.querySelector('img')&&next.disabled,'bound replacement safe text');
+a.disabled=true;prev.click();assert(a.position===2&&events.length===2,'disabled');a.disabled=false;
+a.remove();document.body.append(a);prev.click();assert(a.position===1&&events.length===3,'reconnect');
+result.value='PASS: reading ruler';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
