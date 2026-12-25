@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Reading Bookmark contract</title>
+<wla-reading-bookmark id="a" pages="100" page="24"></wla-reading-bookmark><wla-reading-bookmark id="b" pages="40" page="12" bookmark="9"></wla-reading-bookmark><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),button=(action)=>a.shadowRoot.querySelector('button[data-action="'+action+'"]'),input=a.shadowRoot.querySelector('input');let events=[];
+const assert=(p,m)=>{if(!p)throw Error(m)};
+try{
+ document.addEventListener('wla-bookmark-change',e=>events.push(e.detail));assert(a.bookmark===null&&button('return').disabled,'empty initial bookmark');
+ button('save').click();assert(a.bookmark===24&&b.bookmark===9&&events[0].action==='save','save isolated');
+ a.page=77;button('return').click();assert(a.page===24&&events[1].previous.page===77,'return saved bookmark');
+ button('clear').click();assert(a.bookmark===null&&events[2].bookmark===null,'clear');
+ a.disabled=true;button('save').click();assert(events.length===3&&input.disabled,'disabled');a.disabled=false;
+ a.page=900;assert(a.page===100&&events.length===3,'bounds and programmatic update silent');
+ a.remove();document.body.append(a);input.value='38';input.dispatchEvent(new Event('change'));assert(a.page===38&&events.length===4,'reconnect and native page editing');
+ result.value='PASS: reading bookmark';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
