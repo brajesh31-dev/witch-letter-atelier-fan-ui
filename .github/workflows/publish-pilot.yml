@@ -1,0 +1,43 @@
+name: Publish verified code-only pilot
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-and-publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify the pilot before registry write
+        run: |
+          set -euo pipefail
+          node --check kits/correspondence/seal-press/index.js
+          python3 -m http.server 8767 --bind 127.0.0.1 >/tmp/wla-server.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          curl --retry 5 --retry-connrefused --fail --silent http://127.0.0.1:8767/ >/dev/null
+          browser="$(command -v google-chrome || command -v chromium || true)"
+          test -x "$browser"
+          "$browser" --headless --disable-gpu --dump-dom --virtual-time-budget=3000 http://127.0.0.1:8767/kits/correspondence/seal-press/test.html >/tmp/wla-contract.html
+          grep -q 'data-result="pass"' /tmp/wla-contract.html
+      - name: Inspect code-only package and reject extra files
+        working-directory: kits/correspondence/seal-press
+        run: |
+          set -euo pipefail
+          npm pack --offline --dry-run --json >/tmp/wla-pack.json
+          node -e 'const got=require("/tmp/wla-pack.json")[0].files.map(x=>x.path).sort().join(",");if(got!=="LICENSE,README.md,index.d.ts,index.js,package.json")throw Error(got)'
+      - name: Publish only to GitHub Packages
+        working-directory: kits/correspondence/seal-press
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NPM_CONFIG_USERCONFIG: /tmp/wla-packages.npmrc
+        run: |
+          set -euo pipefail
+          printf '%s\n' '@brajesh31-dev:registry=https://npm.pkg.github.com' '//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}' > "$NPM_CONFIG_USERCONFIG"
+          npm publish --registry=https://npm.pkg.github.com --access public
+          rm -f "$NPM_CONFIG_USERCONFIG"
