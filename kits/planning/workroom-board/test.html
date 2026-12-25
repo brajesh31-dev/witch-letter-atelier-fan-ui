@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Workroom board contract</title>
+<wla-workroom-board id="a"></wla-workroom-board><wla-workroom-board id="b"></wla-workroom-board><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),select=id=>[...a.shadowRoot.querySelectorAll('select')].find(s=>s.dataset.id===id);let events=[];
+const assert=(p,m)=>{if(!p)throw Error(m)};
+try{
+ document.addEventListener('wla-workroom-change',e=>events.push(e.detail));const old=select('ink');old.value='active';old.dispatchEvent(new Event('change',{bubbles:true}));
+ assert(a.tasks[0].status==='active'&&b.tasks[0].status==='waiting','independent lane state');
+ assert(events.length===1&&events[0].previous==='waiting'&&events[0].task.id==='ink','composed event');
+ assert(a.shadowRoot.activeElement?.dataset.id==='ink','focus preserved after movement');
+ a.disabled=true;select('ink').value='done';select('ink').dispatchEvent(new Event('change',{bubbles:true}));assert(a.tasks[0].status==='active'&&events.length===1&&select('ink').disabled,'disabled');a.disabled=false;
+ a.tasks=[{id:'x',title:'<img>',status:'waiting'}];assert(!a.shadowRoot.querySelector('img')&&events.length===1,'safe caller title, silent replacement');
+ try{a.tasks=[{id:'x',title:'Bad',status:'unknown'}];throw Error('invalid not rejected')}catch(e){assert(e instanceof TypeError,'validate lane')}
+ a.remove();document.body.append(a);select('x').value='done';select('x').dispatchEvent(new Event('change',{bubbles:true}));assert(a.tasks[0].status==='done'&&events.length===2,'reconnect movement');
+ result.value='PASS: workroom board';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
