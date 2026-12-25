@@ -1,0 +1,29 @@
+{
+  "format": "witch-letter-preview-publication-manifest/1",
+  "status": "requested; publication outcome recorded by GitHub Actions",
+  "gallerySource": "fbc43a61a884c19b3af9c8beee5cef8e17dfc8b3",
+  "individualBrowserContractRun": 51748193342,
+  "aggregateBrowserRun": 51748575319,
+  "packages": [
+    {
+      "name": "@brajesh31-dev/wla-draft-compare",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-herbarium-tag-builder",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-timeline-range",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/witch-letter-atelier-ui",
+      "version": "0.5.0"
+    }
+  ],
+  "registry": "https://npm.pkg.github.com",
+  "licenseScope": "original code only",
+  "knownComponents": 15,
+  "finalTarget": 97
+}
