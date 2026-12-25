@@ -49,3 +49,6 @@ export * from './kits/reading-room/page-zoom/index.js';
 export * from './kits/correspondence/stamp-composer/index.js';
 export * from './kits/botanical/archive-search-tokens/index.js';
 export * from './kits/dispatch/compartment-selector/index.js';
+export * from './kits/correspondence/ink-swatch/index.js';
+export * from './kits/dispatch/parcel-compare/index.js';
+export * from './kits/planning/planning-summary/index.js';
