@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.24.0",
-  "description": "Incremental original native web component preview: seventy-two verified stationery controls",
+  "version": "0.25.0",
+  "description": "Incremental original native web component preview: seventy-five verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -297,6 +297,18 @@
     "./task-priority": {
       "types": "./kits/planning/task-priority/index.d.ts",
       "import": "./kits/planning/task-priority/index.js"
+    },
+    "./pressed-leaf-accordion": {
+      "types": "./kits/botanical/pressed-leaf-accordion/index.d.ts",
+      "import": "./kits/botanical/pressed-leaf-accordion/index.js"
+    },
+    "./parcel-counter": {
+      "types": "./kits/dispatch/parcel-counter/index.d.ts",
+      "import": "./kits/dispatch/parcel-counter/index.js"
+    },
+    "./quote-card": {
+      "types": "./kits/reading-room/quote-card/index.d.ts",
+      "import": "./kits/reading-room/quote-card/index.js"
     }
   },
   "files": [
@@ -447,7 +459,13 @@
     "kits/botanical/flower-calendar/index.js",
     "kits/botanical/flower-calendar/index.d.ts",
     "kits/planning/task-priority/index.js",
-    "kits/planning/task-priority/index.d.ts"
+    "kits/planning/task-priority/index.d.ts",
+    "kits/botanical/pressed-leaf-accordion/index.js",
+    "kits/botanical/pressed-leaf-accordion/index.d.ts",
+    "kits/dispatch/parcel-counter/index.js",
+    "kits/dispatch/parcel-counter/index.d.ts",
+    "kits/reading-room/quote-card/index.js",
+    "kits/reading-room/quote-card/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
