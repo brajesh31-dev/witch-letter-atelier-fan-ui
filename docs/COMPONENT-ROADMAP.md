@@ -14,7 +14,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Address Block | Structured fictional recipient/address editor with field-level validation | Verified live |
 | Envelope Sizer | Choose an envelope geometry based on document dimensions | Verified live |
 | Letter Pagination | Navigate locally supplied multi-page letter content | Verified live |
-| Script Size | Adjustable reading typography using an input range | Planned |
+| Script Size | Adjustable reading typography using an input range | Verified live |
 | Ink Swatch | Choose a text-contrast-aware ink color from supplied swatches | Verified live |
 | Stationery Grid | Select multiple paper cards, with clear and select-all operations | Verified live |
 | Stamp Composer | Arrange a word/initial monogram into a preview seal without HTML insertion | Verified live |
@@ -65,7 +65,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Delivery Calendar | Choose one available date in a month view | Verified live |
 | Route Map | Select an accessible route node from caller-supplied graph data | Verified live |
 | Slot Capacity Meter | Show occupied and remaining capacity with numeric labels | Planned |
-| Dispatch Filter | Filter local package records by multiple status checkboxes | Planned |
+| Dispatch Filter | Filter local package records by multiple status checkboxes | Verified live |
 | Sortable Dispatch Table | Sort local entries by column and maintain row IDs | Planned |
 | Parcel Dimensions | Edit length/width/height with computed volume and unit conversions | Verified live |
 | Weight Bands | Classify numeric fictional weight into caller-defined bands | Verified live |
@@ -112,7 +112,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Workroom Board | Move local tasks between explicit columns using native alternatives | Verified live |
 | Task Priority | Select a bounded priority level with explanatory label | Verified live |
 | Date Range | Select valid start/end dates and report range length | Verified live |
-| Weekly Goal | Increment, decrement and reset a bounded goal counter | Planned |
+| Weekly Goal | Increment, decrement and reset a bounded goal counter | Verified live |
 | Inventory Editor | Edit a local quantity table with per-cell minimum/maximum constraints | Verified live |
 | Atelier Budget | Add and remove fictional numeric expense entries with total | Verified live |
 | Workload Gauge | Compare caller-defined capacity and assigned work, labeling overflow | Verified live |
@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 75. Unimplemented: 22. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 78. Remaining to live target: 19 (including source in active development). The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
