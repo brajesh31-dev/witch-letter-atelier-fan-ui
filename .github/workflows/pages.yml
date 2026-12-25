@@ -2,7 +2,7 @@ name: Deploy verified atelier preview
 on:
   push:
     branches: [main]
-    paths: ['index.html', 'gallery.css', 'gallery-search.js', 'robots.txt']
+    paths: ['index.html', 'gallery.css', 'gallery-search.js', 'robots.txt', 'tools/build-pages.py', 'tools/browser-matrix.mjs', '.github/workflows/pages.yml']
   workflow_dispatch:
 concurrency:
   group: pages
