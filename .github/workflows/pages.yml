@@ -132,6 +132,12 @@ jobs:
           cp kits/botanical/catalog-breadcrumbs/{index.js,demo.html} _site/kits/botanical/catalog-breadcrumbs/
           mkdir -p _site/kits/reading-room/page-zoom
           cp kits/reading-room/page-zoom/{index.js,demo.html} _site/kits/reading-room/page-zoom/
+          mkdir -p _site/kits/correspondence/stamp-composer
+          cp kits/correspondence/stamp-composer/{index.js,demo.html} _site/kits/correspondence/stamp-composer/
+          mkdir -p _site/kits/botanical/archive-search-tokens
+          cp kits/botanical/archive-search-tokens/{index.js,demo.html} _site/kits/botanical/archive-search-tokens/
+          mkdir -p _site/kits/dispatch/compartment-selector
+          cp kits/dispatch/compartment-selector/{index.js,demo.html} _site/kits/dispatch/compartment-selector/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
