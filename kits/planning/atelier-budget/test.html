@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Atelier Budget contract</title>
+<wla-atelier-budget id="a"></wla-atelier-budget><wla-atelier-budget id="b"></wla-atelier-budget><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),form=a.shadowRoot.querySelector('form'),field=n=>form.querySelector('[name='+n+']');let events=[];const assert=(p,m)=>{if(!p)throw Error(m)},add=(title,amount)=>{field('title').value=title;field('amount').value=amount;form.dispatchEvent(new Event('submit',{cancelable:true}))};
+try{document.addEventListener('wla-budget-change',e=>events.push(e.detail));add('Paper','0.10');add('Ribbon','0.20');assert(a.totalCents===30&&b.totalCents===0&&events[1].totalCents===30,'integer cents exact and isolation: '+a.shadowRoot.querySelector('output').value);
+add('Invalid','0.001');assert(a.expenses.length===2&&events.length===2,'reject precision beyond cents');
+a.shadowRoot.querySelector('tbody button').click();assert(a.totalCents===20&&events[2].action==='remove','remove');
+a.expenses=[{id:'x',title:'<img>',cents:123}];assert(a.totalCents===123&&!a.shadowRoot.querySelector('img')&&events.length===3,'safe literal replacement');
+a.disabled=true;add('Blocked','2.00');assert(a.totalCents===123&&events.length===3,'disabled');a.disabled=false;
+a.remove();document.body.append(a);add('Note','1.00');assert(a.totalCents===223&&events.length===4,'reconnect');
+result.value='PASS: atelier budget';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
