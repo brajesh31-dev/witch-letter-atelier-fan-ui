@@ -4,13 +4,16 @@ An independent, unofficial web-component collection inspired by the gentle fanta
 
 ## Project status
 
-This is the development foundation, not a finished library. The target is **97 independent components** (one random integer drawn within the requested 25–250 range). The gallery must not represent components as complete before they exist and have passed their checks.
+This is an incremental preview, not the finished 97-component library. The target is **97 independent components** from a single random draw. Three original reusable components now have passing hosted browser fixtures; the gallery initially deployed with one verified component, and its next deployment adds the other two.
+
+[Open the GitHub Pages preview](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/) · [Browser contract verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51742733651) · [Public Seal Press v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-seal-press).
 
 ## Contents
 
 - [Design language](#design-language)
 - [Component contracts](#component-contracts)
 - [Interaction and accessibility](#interaction-and-accessibility)
+- [Component catalog](#component-catalog)
 - [Distribution](#distribution)
 - [Quality gates](#quality-gates)
 - [Rights and attribution](#rights-and-attribution)
@@ -31,9 +34,36 @@ Components are organized into five functional neighborhoods: correspondence, bot
 
 Mouse interaction must have equivalent keyboard controls. Native controls are preferred over hand-built approximations. Visible focus, clear accessible names, predictable tab order, and actionable state feedback are essential. Motion must respond to reduced-motion preferences and may not be required to interpret a control. All text should be readable without animations, illustration, sound, or color alone. Validate keyboard paths, independent instances, lifecycle reconnects, invalid input, and state serialization before marking a component complete. No autoplaying sound is included.
 
+## Component catalog
+
+| Component | Kit | Public contract | Browser fixture |
+|---|---|---|---|
+| [Seal Press](kits/correspondence/seal-press/README.md) | Correspondence | Reversible seal, recipient, disabled, composed change | Passed |
+| [Dispatch Window](kits/dispatch/dispatch-window/README.md) | Dispatch | Configurable times, availability, native radio selection | Passed |
+| [Archive Index](kits/botanical/archive-index/README.md) | Botanical | Filterable motif list, independent native selection, safe text and color | Passed |
+
+Each implementation controls a different real interaction. An envelope seal is not a stylized equivalent of a time selection, and neither is equivalent to searching and choosing a stationery motif. No decorative variants are counted as additional controls.
+
+## Integration guide
+
+Use native module imports in a document or bundler targeting browsers with Custom Elements v1 and DOM support. Each module registers one unique custom-element name. The modules do not require global styles, a framework, or dependencies. Import only what your application uses. For example:
+
+```html
+<script type="module" src="./kits/correspondence/seal-press/index.js"></script>
+<wla-seal-press recipient="Garden keeper"></wla-seal-press>
+```
+
+A host may own multiple instances with separate properties and observe their composed events. Change a property rather than querying private shadow elements. The component APIs deliberately distinguish programmatic updates (silent) from user-driven selections (events). Treat event data as untrusted text in consumer code. The gallery permits direct mouse and keyboard experimentation, but the underlying reusable controls need not adopt gallery styling.
+
 ## Distribution
 
-GitHub Pages is the eventual gallery target; a public URL is not claimed until deployed and checked. GitHub Packages is the planned distribution path for original code only. No public npm registry upload is intended. A future package command will use the authenticated GitHub npm registry and scope-specific package name, after actual publishing and verification.
+GitHub Pages hosts the incremental gallery from GitHub Actions. The initial live Seal Press was directly checked by mouse and keyboard and its independent companion instance preserved state. GitHub Packages hosts approved original code only. Public npm is not used. Seal Press v0.1.0 publication passed the browser fixture and exact package inventory checks. Registry authentication may be necessary for package downloads; configure the `@brajesh31-dev` scope with the GitHub registry and authorized token without committing credentials.
+
+```sh
+npm install @brajesh31-dev/wla-seal-press@0.1.0 --registry=https://npm.pkg.github.com
+```
+
+Dispatch Window and Archive Index have independent manifests and verified offline five-file package inventory; their registry publications are still pending. Do not install them by assuming planned versions already exist.
 
 ## Quality gates
 
