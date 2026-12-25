@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths: ['kits/**/*.js', 'kits/**/*test.html', 'kits/**/package.json', 'index.js', 'package.json', '.github/workflows/verify.yml']
   workflow_dispatch:
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
