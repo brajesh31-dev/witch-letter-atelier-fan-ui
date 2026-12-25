@@ -1,0 +1,2918 @@
+{
+  "format": "wla-source-only-guide-catalog/1",
+  "status": "expected reviewed guide bytes; final release validates actual public tree",
+  "components": 97,
+  "guideCount": 485,
+  "guides": [
+    {
+      "path": "kits/botanical/archive-index/ACCESSIBILITY.md",
+      "sha256": "96a337769d1962d7cf99aa96370d4c4b1e20bed27d922c97cd25fc3b865037de",
+      "gitBlob": "506e3f001073059bf58ab659b93848dc39cc6d62",
+      "bytes": 1613
+    },
+    {
+      "path": "kits/botanical/archive-index/API-STATE.md",
+      "sha256": "c29b2229cc676e9676e507c5250b1a1b1b14b7d7d9b8d2127951c002e31949a3",
+      "gitBlob": "25a43400ea2d581c0ef6bf228a497499029e2a24",
+      "bytes": 2327
+    },
+    {
+      "path": "kits/botanical/archive-index/INSTALLATION.md",
+      "sha256": "c26ece7b2865f4940ef9a7de2b91351695d228104ffbcc5ea9cfb30bb817c8d7",
+      "gitBlob": "a65557479eaec0cec060d803ced7ea6680c9d3a0",
+      "bytes": 2034
+    },
+    {
+      "path": "kits/botanical/archive-index/TROUBLESHOOTING.md",
+      "sha256": "ce01f8157e1fc1d9528b7da48961e7866eab8ba3b08f53c433fe1989f90601de",
+      "gitBlob": "aa0b30f304aa2a0f3a0b45bb9b670069981d8de7",
+      "bytes": 1632
+    },
+    {
+      "path": "kits/botanical/archive-index/WORKED-EXAMPLE.md",
+      "sha256": "98a77a6a52e53a173e6deff4d1debb41ebd99b9bebd49011ae667fdb639a4af5",
+      "gitBlob": "8484ee9fd4d86240d959e59a13ed3373ec09ab02",
+      "bytes": 2133
+    },
+    {
+      "path": "kits/botanical/archive-search-tokens/ACCESSIBILITY.md",
+      "sha256": "ee3691c4cdc792e278f5652249abeeca575c79799d6c376a07c1e2d8092b2af2",
+      "gitBlob": "b765014db2174bed38ff8db09638e8ea6d671102",
+      "bytes": 1470
+    },
+    {
+      "path": "kits/botanical/archive-search-tokens/API-STATE.md",
+      "sha256": "f9ee73eddca55322397a02d39c667a79f5edbe09a67ae019f265116491082015",
+      "gitBlob": "06a9183818499381facb74cbe24dd4baf29edfc8",
+      "bytes": 2461
+    },
+    {
+      "path": "kits/botanical/archive-search-tokens/INSTALLATION.md",
+      "sha256": "7143449e4a80982c2c1e47b6080db7eae2ccb11b02d54df0e65d1e98eb863a74",
+      "gitBlob": "b25ba1fa78a9d9091374ba1aa7fed5a6f1992dcf",
+      "bytes": 2401
+    },
+    {
+      "path": "kits/botanical/archive-search-tokens/TROUBLESHOOTING.md",
+      "sha256": "d95176bbb487bdda182cc3b1d655d311403e05205b9e190c0bcdec02ebf7a55c",
+      "gitBlob": "2678c73a557af0d9a8a2026bfeb7ea92ff73c2f9",
+      "bytes": 1611
+    },
+    {
+      "path": "kits/botanical/archive-search-tokens/WORKED-EXAMPLE.md",
+      "sha256": "2dade64f2e935c54254d255d99041cf6973fd857c331ec419c882d6e45a1401f",
+      "gitBlob": "9192f10b7a88b666e17b36b7fbfb446fb3f05ff4",
+      "bytes": 1910
+    },
+    {
+      "path": "kits/botanical/archive-shelves/ACCESSIBILITY.md",
+      "sha256": "50651655df73575f8898a1b35754145344df13615f420e7814faed191a6994cd",
+      "gitBlob": "3d8fee27a0b7fe7a0838be5e9af86fabca59232c",
+      "bytes": 1539
+    },
+    {
+      "path": "kits/botanical/archive-shelves/API-STATE.md",
+      "sha256": "8ebf5f6529aa663335b82e18f2dc16a1911cda5a0a8d27d37d97a0f82a5e32ac",
+      "gitBlob": "a9f558829c8425c48706b065feda4a174d55deaf",
+      "bytes": 2536
+    },
+    {
+      "path": "kits/botanical/archive-shelves/INSTALLATION.md",
+      "sha256": "5875eaa87ccf235f427e6faa9a6757b078e584530b9a82adea0233a5138f7a44",
+      "gitBlob": "448143657c16ce10ecdc5275f3571c482f402879",
+      "bytes": 2382
+    },
+    {
+      "path": "kits/botanical/archive-shelves/TROUBLESHOOTING.md",
+      "sha256": "0e583a7a3183c447f72a7f510731285bd89c311642195e94b663f62fdfe7eca8",
+      "gitBlob": "255eb83937eea740865706081200a81f0ef29050",
+      "bytes": 1548
+    },
+    {
+      "path": "kits/botanical/archive-shelves/WORKED-EXAMPLE.md",
+      "sha256": "0a1d7ad97714ca5e492ce72bcc271ac03739b441faae473ce4e56655f4f393df",
+      "gitBlob": "b198e2d4f8b263f71a9fe69ad44f0911382c17c6",
+      "bytes": 1952
+    },
+    {
+      "path": "kits/botanical/bookplate-editor/ACCESSIBILITY.md",
+      "sha256": "969171ac635707e32b4a16d9f8daf4ecb3829aec06cf9763ceeba853f009f084",
+      "gitBlob": "cb76a99fdf1f6d1158759386839290f717dbe5ce",
+      "bytes": 1562
+    },
+    {
+      "path": "kits/botanical/bookplate-editor/API-STATE.md",
+      "sha256": "90a080fbcf1313bfa6136505aecd953bd87c8027256872c979c8abe06cf979ba",
+      "gitBlob": "6eae69f3ae6890b1217a22397882b2d5a0fcc255",
+      "bytes": 2064
+    },
+    {
+      "path": "kits/botanical/bookplate-editor/INSTALLATION.md",
+      "sha256": "e3a3aae5d22006c98ffe2d9fbf14e1e50333fb7a5d20342f1d321925db6ec35a",
+      "gitBlob": "1859d8ee591f41e48a8a48cad3de478bbcb4f1d6",
+      "bytes": 2083
+    },
+    {
+      "path": "kits/botanical/bookplate-editor/TROUBLESHOOTING.md",
+      "sha256": "511d75b1d145899a231d83cfd2ea2c5a36cd1aeea91a381b7b17f7f59053dd2e",
+      "gitBlob": "9a0f1b891d10b77f6f3000f7dec66c828588a614",
+      "bytes": 1516
+    },
+    {
+      "path": "kits/botanical/bookplate-editor/WORKED-EXAMPLE.md",
+      "sha256": "d4ec5225cc49010afc60d48fa598e21e99c196f2764237d376532f13930112c4",
+      "gitBlob": "7661b77004a9e53071d9dbd4ac9b7c586093effb",
+      "bytes": 2048
+    },
+    {
+      "path": "kits/botanical/border-insets/ACCESSIBILITY.md",
+      "sha256": "135ad9f6c732ec7eee2d2b13bb464d80169a83657e9baddc3aad600f376e1d04",
+      "gitBlob": "e8081dc91027ba0fab2885f9dc726d07fb19d204",
+      "bytes": 1527
+    },
+    {
+      "path": "kits/botanical/border-insets/API-STATE.md",
+      "sha256": "53374e554c7fd4910f99bcaa7109c5a1d45b7339717e2868ee50528746838d73",
+      "gitBlob": "59495f5bdc3329f4f90a038afed790817868077c",
+      "bytes": 1921
+    },
+    {
+      "path": "kits/botanical/border-insets/INSTALLATION.md",
+      "sha256": "65d9a23811a4c6ac321ad5e3df1f5d5f693688bdee30e29782dbcfcc3aa96750",
+      "gitBlob": "224dea9b04ebce72d7e3146ab31a8e90b10cfa4d",
+      "bytes": 2027
+    },
+    {
+      "path": "kits/botanical/border-insets/TROUBLESHOOTING.md",
+      "sha256": "fe6b90c321e0a3b64ab41a9ee1150e8c5e80c2d67ec92e618be2b1f2f1c46fd1",
+      "gitBlob": "5b1bca24caad83e714ce71731f23cd3228311f6a",
+      "bytes": 1528
+    },
+    {
+      "path": "kits/botanical/border-insets/WORKED-EXAMPLE.md",
+      "sha256": "65277e12c04340bcd7cd3080147edd21fcbd0981995ad529c83626dfbab93d6f",
+      "gitBlob": "3b3287c66de02f4e136524887315036c8b17eee7",
+      "bytes": 1900
+    },
+    {
+      "path": "kits/botanical/catalog-breadcrumbs/ACCESSIBILITY.md",
+      "sha256": "a25c255ad34a9e1e4bc8dcc5e5e14e6dc933614cbf8b7ac462d5323aa4db6283",
+      "gitBlob": "1edcb18eb43b18d8ecb28d5cc76e2328e6250d2c",
+      "bytes": 1585
+    },
+    {
+      "path": "kits/botanical/catalog-breadcrumbs/API-STATE.md",
+      "sha256": "4d0324dd120b2d0fa0ae1df1789f89c57d21ac2f06aae140990dd74cb3d55b25",
+      "gitBlob": "6f76723971778c82329346bf06b1ca3a882b39f7",
+      "bytes": 2113
+    },
+    {
+      "path": "kits/botanical/catalog-breadcrumbs/INSTALLATION.md",
+      "sha256": "3a83b5524c9f7ce6397acdf946f6b0ee43a0e49d733689903447da97781ef987",
+      "gitBlob": "cf6002a239699c3a3135094bcf55f6998e90105a",
+      "bytes": 2125
+    },
+    {
+      "path": "kits/botanical/catalog-breadcrumbs/TROUBLESHOOTING.md",
+      "sha256": "7c5df5dfd7c51a99478d08626ad9ddb16502ceb6012e55707e794a0e77666957",
+      "gitBlob": "73407edc0b11c4801e5491e311f8b15874c8bed2",
+      "bytes": 1551
+    },
+    {
+      "path": "kits/botanical/catalog-breadcrumbs/WORKED-EXAMPLE.md",
+      "sha256": "4425150137eb64a9af3686672c9c6482e902cb5fce2fb34874bd3c321c724c29",
+      "gitBlob": "bf8636dccdcad60c076ed3dcd8264d60a694802f",
+      "bytes": 2041
+    },
+    {
+      "path": "kits/botanical/color-harmony/ACCESSIBILITY.md",
+      "sha256": "6f441dc445c42d6ff4cf82a180087385b07bc6bb80e42df28a22a5a2d2cf8ba4",
+      "gitBlob": "35f29f37504279f2a935864176636ee50a12dbd7",
+      "bytes": 1588
+    },
+    {
+      "path": "kits/botanical/color-harmony/API-STATE.md",
+      "sha256": "fa1c35b8362f9e88c8cadb4eee505636f41ecbde7d0b671d7e9e1fdb3ebe7935",
+      "gitBlob": "48c215deac7e967f9c334761fd9b9fb2db4a5910",
+      "bytes": 2148
+    },
+    {
+      "path": "kits/botanical/color-harmony/INSTALLATION.md",
+      "sha256": "fd3aa800df3aa2b9593cb1fd80a672cd914b58cff78bd959458666412b645924",
+      "gitBlob": "407841755832973ab880e16ec54a810abb3fc66e",
+      "bytes": 2091
+    },
+    {
+      "path": "kits/botanical/color-harmony/TROUBLESHOOTING.md",
+      "sha256": "ed4d66ab044ab92eb5e1387d541dfe5034a6bba7f21446ed54ca1e90ba729716",
+      "gitBlob": "b897e3d53795e6f071326830c6db8cdb88343e32",
+      "bytes": 1558
+    },
+    {
+      "path": "kits/botanical/color-harmony/WORKED-EXAMPLE.md",
+      "sha256": "d217fa886d3aca05583aa21773d17695923324d18aca7ef849a08979a854b925",
+      "gitBlob": "2fd58b930467ff4b6f1eb35adb195adf94a83ec5",
+      "bytes": 2028
+    },
+    {
+      "path": "kits/botanical/flower-calendar/ACCESSIBILITY.md",
+      "sha256": "ccb03236cfcb6790b80672977df3031fe3cdf60db4e62021dd3f6285d07db61d",
+      "gitBlob": "0dc4ce80aa63fafb5f507c565f8851a93505057a",
+      "bytes": 1443
+    },
+    {
+      "path": "kits/botanical/flower-calendar/API-STATE.md",
+      "sha256": "ea1066394660ef9f97b970da270345a6bd0c3c74ecb0e7f7a5f82ed6e559f332",
+      "gitBlob": "75697964c7aed1d37816722dcf9f1980b9dcd514",
+      "bytes": 1907
+    },
+    {
+      "path": "kits/botanical/flower-calendar/INSTALLATION.md",
+      "sha256": "559745e9ef0c3751ee233fcbc861a58c81ac64393a3be1674153877769694909",
+      "gitBlob": "12ec885182cec52afb4fe2f5694b22bb6b3f4c48",
+      "bytes": 1977
+    },
+    {
+      "path": "kits/botanical/flower-calendar/TROUBLESHOOTING.md",
+      "sha256": "61f8e7e7406b142facb81a0c68f4d77688dec01c543568afe345c43a01880613",
+      "gitBlob": "beaf7117b5f424d4e8bbf135ef57a86784e8ad3e",
+      "bytes": 1517
+    },
+    {
+      "path": "kits/botanical/flower-calendar/WORKED-EXAMPLE.md",
+      "sha256": "e298a619ac3cba170e71803c08faf117139ffd2e1c117126d5001c49fd0c86ee",
+      "gitBlob": "2da8b8e94eded00daf83cc24ee14ccdfccc00d82",
+      "bytes": 1863
+    },
+    {
+      "path": "kits/botanical/herbarium-matrix/ACCESSIBILITY.md",
+      "sha256": "b4d774d3f804bb78b8b3098ccf74c9061b9ca3c4dc47bc3aa82494f73c95474d",
+      "gitBlob": "7eadbc67c1e12dd5cabdb45f44d221c03dc1a0e6",
+      "bytes": 1576
+    },
+    {
+      "path": "kits/botanical/herbarium-matrix/API-STATE.md",
+      "sha256": "0e424d0403c46f90712715a8186fdfe6ec3afe29935cad3e98f68bf8c9b07a44",
+      "gitBlob": "9b72051c7d0e2bd46475cff5ca9a008925e225e7",
+      "bytes": 2232
+    },
+    {
+      "path": "kits/botanical/herbarium-matrix/INSTALLATION.md",
+      "sha256": "1b32782ef10386e1610a58d930eeb3b6cfdc5632fc77d69462aea632e2aaa733",
+      "gitBlob": "9e677d77ca3d19b3bbfd6b30526596c2138eb243",
+      "bytes": 2051
+    },
+    {
+      "path": "kits/botanical/herbarium-matrix/TROUBLESHOOTING.md",
+      "sha256": "5b7a45aec2ae4b47176d9a7c383badcec4f8601f7d2e41108b81cfe486bff56b",
+      "gitBlob": "ad3976be24960724e958639627c5ff0e5930295c",
+      "bytes": 1516
+    },
+    {
+      "path": "kits/botanical/herbarium-matrix/WORKED-EXAMPLE.md",
+      "sha256": "7196167ecd8bd8e7f55c12380814dc1eb3c4ffe4b5c03f552b0220b4e660176e",
+      "gitBlob": "02d8043adf9ee73465b0185b261ba5f4614deb48",
+      "bytes": 1998
+    },
+    {
+      "path": "kits/botanical/herbarium-tag-builder/ACCESSIBILITY.md",
+      "sha256": "bdbd1e2d67901e7ddb8830d8a24d45e07fbc5958b867ad3769fa5488ae368a0e",
+      "gitBlob": "0bcd6fa0e2ac1d1879ba7e13401325aa1c651427",
+      "bytes": 1551
+    },
+    {
+      "path": "kits/botanical/herbarium-tag-builder/API-STATE.md",
+      "sha256": "49f30894a89dd574dec9ca6fa4a4dff2bd0dfcd588ac37055ed27037ce9036c4",
+      "gitBlob": "db4298e0c2851ac59b9851d80c66fe05bd3b7ed4",
+      "bytes": 2100
+    },
+    {
+      "path": "kits/botanical/herbarium-tag-builder/INSTALLATION.md",
+      "sha256": "54ebef6155a47806daf2f8ee0574bc85c3486b3ca29c3120b275557f130590b1",
+      "gitBlob": "918326551ad58a06e7fa32fdbbc30419d8031e55",
+      "bytes": 2101
+    },
+    {
+      "path": "kits/botanical/herbarium-tag-builder/TROUBLESHOOTING.md",
+      "sha256": "51d567d001f7cf4a974461f55e6e4e13f5b37428225c98e86c6b52569522d949",
+      "gitBlob": "c817eda1e085ec69d94670d74d710a69bc164958",
+      "bytes": 1568
+    },
+    {
+      "path": "kits/botanical/herbarium-tag-builder/WORKED-EXAMPLE.md",
+      "sha256": "aaf218075dd75d0bb7e20e9e5d6b1e1a2658a5bf79b0d86b376945a649bfb32d",
+      "gitBlob": "0d1c16413b32a544178e1b0ba28c875899f56455",
+      "bytes": 2002
+    },
+    {
+      "path": "kits/botanical/leaf-count-stepper/ACCESSIBILITY.md",
+      "sha256": "28113b8a093cc798e592a941cb769ee3f6ed1163c7f681dca04e03477167cf60",
+      "gitBlob": "0765186ba184680aa60f20a2d5b95952f1e3dc07",
+      "bytes": 1432
+    },
+    {
+      "path": "kits/botanical/leaf-count-stepper/API-STATE.md",
+      "sha256": "0acabb2a0187ae3afa0520d5aded348030e2b18d7eb1c3653bf1e38ff073f355",
+      "gitBlob": "8f15ef36dc152804faa5d7b6a36ff5af2a1dbf75",
+      "bytes": 1743
+    },
+    {
+      "path": "kits/botanical/leaf-count-stepper/INSTALLATION.md",
+      "sha256": "e084879bcfe97c16680c873b1eb7765d429467f6e71db103a4e9b14154697cdc",
+      "gitBlob": "4d0c0aba3de026a3eb4a9c530aa8d34a19aae5a2",
+      "bytes": 1960
+    },
+    {
+      "path": "kits/botanical/leaf-count-stepper/TROUBLESHOOTING.md",
+      "sha256": "9d586ead123271155302728633c934a72074fea408c57864f1109d992355f508",
+      "gitBlob": "b8d78afd5ce58949db36da9ac0a02e9d001c6f1a",
+      "bytes": 1507
+    },
+    {
+      "path": "kits/botanical/leaf-count-stepper/WORKED-EXAMPLE.md",
+      "sha256": "e0dac18642c04c7e9143995d411fa51c94f3bca03566d975a8889a98bd16f9c0",
+      "gitBlob": "138593e18e04cc59eb3f82bde48f0692fbe2cdb4",
+      "bytes": 1866
+    },
+    {
+      "path": "kits/botanical/motif-favorites/ACCESSIBILITY.md",
+      "sha256": "a14e46e97c3c3e038819350bc0a168f4cf26cfe2033c7896bd7c5a44f800213e",
+      "gitBlob": "206a26de1223e8feb2e3fa4d2f4a1d4b4efaaa92",
+      "bytes": 1457
+    },
+    {
+      "path": "kits/botanical/motif-favorites/API-STATE.md",
+      "sha256": "0d797b4d9a51c2fec3f8436616651ebfc7949dfe2208360659d08020b4c7e18e",
+      "gitBlob": "a2ec1dfa617a2ed2c6b3e25658c064c0f515cece",
+      "bytes": 1849
+    },
+    {
+      "path": "kits/botanical/motif-favorites/INSTALLATION.md",
+      "sha256": "0e787f1189b67000dd2ee316a0201eaa8934ad580ab8aa94b24a77128e469c09",
+      "gitBlob": "259745a98eb5546161bf9c2efa880ed9aa378773",
+      "bytes": 1942
+    },
+    {
+      "path": "kits/botanical/motif-favorites/TROUBLESHOOTING.md",
+      "sha256": "078f591e40733bd3f09658472f9099508602506de540c3703f99191ede4acaf3",
+      "gitBlob": "9d1e0559e24454ed071330470250f2a79f05829d",
+      "bytes": 1465
+    },
+    {
+      "path": "kits/botanical/motif-favorites/WORKED-EXAMPLE.md",
+      "sha256": "7135af395a75a713fbd4ef9e6cfcd2e63d261af9d74de277230b942f5d3a873d",
+      "gitBlob": "32813fc58dd077ac3f9bf4008a6a385e49c2ba83",
+      "bytes": 1904
+    },
+    {
+      "path": "kits/botanical/palette-compare/ACCESSIBILITY.md",
+      "sha256": "e3de43c00db84e04da5c16cd2c6203fe8b47711b0475220d16300860ce532ef5",
+      "gitBlob": "8ce081c472d7aa25fb08e97718f3aca51785c115",
+      "bytes": 1603
+    },
+    {
+      "path": "kits/botanical/palette-compare/API-STATE.md",
+      "sha256": "422c6417916bf2e1ddddab7f684f077401130630ffc7f2576c7a822829768d4e",
+      "gitBlob": "1175a31991058dcddb6ee6b9b3074e20a1720bca",
+      "bytes": 2185
+    },
+    {
+      "path": "kits/botanical/palette-compare/INSTALLATION.md",
+      "sha256": "6a5c849b63a44036beca392e0695dc2de045db7fa312bcc0969a2cd328fbfd6d",
+      "gitBlob": "f25bc14ba811202d64d6c4fde5077a55e4d5beb7",
+      "bytes": 2082
+    },
+    {
+      "path": "kits/botanical/palette-compare/TROUBLESHOOTING.md",
+      "sha256": "1f3ac9a062baac374c16cec2314ad4a3ba61f7d0d102eec3a11e0bb5dc291a4f",
+      "gitBlob": "fd5868ee45df883979137d2cbaace8bd6e27e973",
+      "bytes": 1595
+    },
+    {
+      "path": "kits/botanical/palette-compare/WORKED-EXAMPLE.md",
+      "sha256": "d03ffe8ed8db49112718276ea0fc4e0b12db3addb070d3d38203564a14979c12",
+      "gitBlob": "b02dc0c39a2566688a4fe15caf94b7a4d02aafe2",
+      "bytes": 2052
+    },
+    {
+      "path": "kits/botanical/paper-gauge/ACCESSIBILITY.md",
+      "sha256": "a80701c9d2b5704aca1b39fbf451dd085dcb2f56f46ac0ecbb60c1272db0b9e7",
+      "gitBlob": "955ce17f5d1c91562c8d586371902259c7b35a68",
+      "bytes": 1426
+    },
+    {
+      "path": "kits/botanical/paper-gauge/API-STATE.md",
+      "sha256": "a37230d347ae880b04f2f5ad51fedfc8fbf9f1a551170ecbfaf63c26e30accda",
+      "gitBlob": "dc518aa7be2f69fbd98a07898f1cfe0fd5283d2e",
+      "bytes": 1810
+    },
+    {
+      "path": "kits/botanical/paper-gauge/INSTALLATION.md",
+      "sha256": "fe2ac54609291448bf9122e8733fa5dbd216eba0f5dc7469a2ce59d22e90e401",
+      "gitBlob": "18bdc7d85888ba569502ec2a013e7c003e871244",
+      "bytes": 1937
+    },
+    {
+      "path": "kits/botanical/paper-gauge/TROUBLESHOOTING.md",
+      "sha256": "42f97c8c3a51c08a66f496e885cf8417a40854afb99c4cb97c6b01f238c52723",
+      "gitBlob": "ed8434bdbc884040c6dc48ae7e8965b185a1f8f9",
+      "bytes": 1495
+    },
+    {
+      "path": "kits/botanical/paper-gauge/WORKED-EXAMPLE.md",
+      "sha256": "c85b90ebc09849fdb5b4985522771efce2c85b0d4f493af05779fbf68052f82d",
+      "gitBlob": "d050e62268d1d55b3f5011bd636b1a29d39f370f",
+      "bytes": 1825
+    },
+    {
+      "path": "kits/botanical/paper-texture-slider/ACCESSIBILITY.md",
+      "sha256": "cf9290b44e4e44ed5806a39024a9da191feba5f25d3089adc1160a14268ac289",
+      "gitBlob": "7dc4fa923b49802e5e645e1e548d47a221d443b9",
+      "bytes": 1589
+    },
+    {
+      "path": "kits/botanical/paper-texture-slider/API-STATE.md",
+      "sha256": "54e0c4795cf1688e9f200a5f76a3ed47c465ba6618a0d9c70cabf5b3e95adeb7",
+      "gitBlob": "f9deacb716f4583ec5cd1e187f0ca16ad6b2942a",
+      "bytes": 1758
+    },
+    {
+      "path": "kits/botanical/paper-texture-slider/INSTALLATION.md",
+      "sha256": "b777ffba677147d8daf92bd9a433b12347ba6d88bcd954895f9a2815b2d93cab",
+      "gitBlob": "d002a2f6e8b49626064c36f8bce7752e50a1cb8c",
+      "bytes": 2079
+    },
+    {
+      "path": "kits/botanical/paper-texture-slider/TROUBLESHOOTING.md",
+      "sha256": "0e8f1f6b3b170e57ab5ecaa8026523075d4ca67f6ad33d3c88af8f4436a80a48",
+      "gitBlob": "f0c3c397e562195e6aea081848241bb4dfa6b695",
+      "bytes": 1523
+    },
+    {
+      "path": "kits/botanical/paper-texture-slider/WORKED-EXAMPLE.md",
+      "sha256": "93a8930adb44fee1b949ce6da8acea59b7c4dfc2f8e788a8dba205ca0eaba209",
+      "gitBlob": "6292c963ee1ae96d745ef0be1be95b5b54adaf28",
+      "bytes": 1924
+    },
+    {
+      "path": "kits/botanical/pattern-tile-picker/ACCESSIBILITY.md",
+      "sha256": "e9aecf96070c20ac6341470005d03fbff8ea545a7e70a3932e35116eff951bfd",
+      "gitBlob": "7d14a94565fc37373f23470df05085adcdaf2cac",
+      "bytes": 1449
+    },
+    {
+      "path": "kits/botanical/pattern-tile-picker/API-STATE.md",
+      "sha256": "1ac8c1400440ca12ad65ba81b9c5100afa8fba0dc8c7a99c0a35c816535cfc1e",
+      "gitBlob": "d1569903554ed8c8fb6678d99c762297e9df2697",
+      "bytes": 1892
+    },
+    {
+      "path": "kits/botanical/pattern-tile-picker/INSTALLATION.md",
+      "sha256": "abb5cb2017b619ed1ef3120840384e10df26cb59db0bd8e438f659b8a5d84473",
+      "gitBlob": "4ede0bc48625344889bb36f1e40ea895931a30c1",
+      "bytes": 1996
+    },
+    {
+      "path": "kits/botanical/pattern-tile-picker/TROUBLESHOOTING.md",
+      "sha256": "19af4d32169cbe18dc94921ad860068c35aab1067022e942d9d24a9184445db0",
+      "gitBlob": "4b73a35304a6ac8db05efe24658dc501a2409298",
+      "bytes": 1510
+    },
+    {
+      "path": "kits/botanical/pattern-tile-picker/WORKED-EXAMPLE.md",
+      "sha256": "710f693b2bef2b5bd0b49607638bf9fa3b4fd364605a6bf370573a6d021e21b4",
+      "gitBlob": "63f3a7613b8ad4e93adcb0eb601bac6e69fdfc7c",
+      "bytes": 1793
+    },
+    {
+      "path": "kits/botanical/pressed-leaf-accordion/ACCESSIBILITY.md",
+      "sha256": "c8e453c467a16141d4229a8f9e990f7300f1fb13e4edc69aefed43ed38ac12ac",
+      "gitBlob": "cbfaa64a4eff3cab20715395c82710026c72711d",
+      "bytes": 1506
+    },
+    {
+      "path": "kits/botanical/pressed-leaf-accordion/API-STATE.md",
+      "sha256": "7b49de2ba7983a0b0aeca9c1e75c031f50828227e8eec76907b3204186a5424e",
+      "gitBlob": "de4b1f5d68cbc63a0e1f0e967190260f0890b46b",
+      "bytes": 1884
+    },
+    {
+      "path": "kits/botanical/pressed-leaf-accordion/INSTALLATION.md",
+      "sha256": "61d8939f6d9977d977899e2a1299a6abde91da7ca48c13bdb49d7ca81fe3f30e",
+      "gitBlob": "5b43dcf6263388deac3c84ea991719dd09bb96e4",
+      "bytes": 2036
+    },
+    {
+      "path": "kits/botanical/pressed-leaf-accordion/TROUBLESHOOTING.md",
+      "sha256": "8588af0c4dd1ed3c627078045c5d85c2d82759b117fcbc8ea30613cdc1875a12",
+      "gitBlob": "ee332023d5c8f383989047bf3282cae056a035ef",
+      "bytes": 1499
+    },
+    {
+      "path": "kits/botanical/pressed-leaf-accordion/WORKED-EXAMPLE.md",
+      "sha256": "c4a7cae627f2b5122839939f4d2dd4c36ad601e1adaec7dc54f1e93882005cf5",
+      "gitBlob": "d8a11f9de58f0f962d0f273c31259204329c8a87",
+      "bytes": 1916
+    },
+    {
+      "path": "kits/botanical/slot-capacity-meter/ACCESSIBILITY.md",
+      "sha256": "eaf22d31f7ecf1fa6e4c978aa61289c8968a23342243d3f611827b58b377f115",
+      "gitBlob": "3b8896bb2444ac532581db06232f7ca7753ba632",
+      "bytes": 1483
+    },
+    {
+      "path": "kits/botanical/slot-capacity-meter/API-STATE.md",
+      "sha256": "fcb1e3d37a5262d59e702ce765fa1376fb5ceebbfb96c0bc1d12597d9d23bcc5",
+      "gitBlob": "6be6bbbdca685d0b527c2a11f107faf3abd94d4d",
+      "bytes": 2030
+    },
+    {
+      "path": "kits/botanical/slot-capacity-meter/INSTALLATION.md",
+      "sha256": "bb2e34216bc641bb6ab93a6f5dc2cb371ceef311a643a6d9298a57883c487214",
+      "gitBlob": "1834e97a14d179905680e4d3361d4fc596259c71",
+      "bytes": 1990
+    },
+    {
+      "path": "kits/botanical/slot-capacity-meter/TROUBLESHOOTING.md",
+      "sha256": "e388d44e71eb99b1fd40aaf29dbad2527748d6d39a8fed08a75d2b11754ac4d5",
+      "gitBlob": "82516b3d5c8b167f7060571f92f56c8a786dc73d",
+      "bytes": 1545
+    },
+    {
+      "path": "kits/botanical/slot-capacity-meter/WORKED-EXAMPLE.md",
+      "sha256": "9d86db43f4d43a98ee9be91c7edacfcee1b5cffb87a29d5808da100e243e6ad6",
+      "gitBlob": "04f87d8b9e80f7b4cf0afd148621e929560d1ebd",
+      "bytes": 1987
+    },
+    {
+      "path": "kits/botanical/specimen-drawer/ACCESSIBILITY.md",
+      "sha256": "1f04648b8a63a0ebda2989a1995c425ed3e932053e3c75a8beee93d152e2c8ec",
+      "gitBlob": "705b995224af1fcb92194bef7e26d0fff2cecca4",
+      "bytes": 1538
+    },
+    {
+      "path": "kits/botanical/specimen-drawer/API-STATE.md",
+      "sha256": "4066f245137e4c319cb51bb15dabc655d1935ec973723b58873f9d46ace42c15",
+      "gitBlob": "554527ac5fd1ae389779e0cec2268ddd20629a60",
+      "bytes": 1945
+    },
+    {
+      "path": "kits/botanical/specimen-drawer/INSTALLATION.md",
+      "sha256": "8a9e54595f6a122fef0b8fd0e7edb9df0c26fcf592c792e809e71049b64698f0",
+      "gitBlob": "74060f186e783e1b3cabec4218060d9b9f035cbf",
+      "bytes": 2004
+    },
+    {
+      "path": "kits/botanical/specimen-drawer/TROUBLESHOOTING.md",
+      "sha256": "3dd95987164119d24765481457b9c98e4f7cf4a6a98046e7c21ba9e1cb8bdd03",
+      "gitBlob": "91c12f218a4f7bf5013901b95b126d2da179ac6d",
+      "bytes": 1601
+    },
+    {
+      "path": "kits/botanical/specimen-drawer/WORKED-EXAMPLE.md",
+      "sha256": "f9c90df25f8c92b761c0b1b7d502295dc020896beff3f1767c9c3c6b393cda7f",
+      "gitBlob": "b039b3e4b1894749981b2465185770837c104503",
+      "bytes": 2008
+    },
+    {
+      "path": "kits/botanical/specimen-sort/ACCESSIBILITY.md",
+      "sha256": "3dfcab1981b75583b55baccba3cefb08853160458e55761b240413d89ed39949",
+      "gitBlob": "b06fc9a5bef5ce0e08ee0d51a1a95f5dd222500c",
+      "bytes": 1563
+    },
+    {
+      "path": "kits/botanical/specimen-sort/API-STATE.md",
+      "sha256": "314c817063c8762c1ea602b2e95d6c00b3262c87b5cac4d0384650e753144752",
+      "gitBlob": "e5dc30c7d02a90cf1a0a4ea494823b4c746d1e18",
+      "bytes": 2104
+    },
+    {
+      "path": "kits/botanical/specimen-sort/INSTALLATION.md",
+      "sha256": "5be28eb5168cfeca34c9bb835cdd2660992e985eb8bd56bc09dd23653cf0bdb5",
+      "gitBlob": "16f67537e365141899f63b0f30e25bfadfe6f27f",
+      "bytes": 2045
+    },
+    {
+      "path": "kits/botanical/specimen-sort/TROUBLESHOOTING.md",
+      "sha256": "510979e1607b06dc80769cc11ea6b3516b70575e3cef4c5508a6a4e132ba70b7",
+      "gitBlob": "a16a65c324dde560f729b83bd3c195cee4e59676",
+      "bytes": 1541
+    },
+    {
+      "path": "kits/botanical/specimen-sort/WORKED-EXAMPLE.md",
+      "sha256": "295c557fce9442083311c27252affd4cf3c41534a80d127d1989d728c81187d8",
+      "gitBlob": "5b9a8d80d5845402bd0f9a9c021f2c5975c3620e",
+      "bytes": 1989
+    },
+    {
+      "path": "kits/botanical/stencil-mirror/ACCESSIBILITY.md",
+      "sha256": "85c613258d5dc87010d779ea11b3c602241a0143c48d15a0416b070318385b46",
+      "gitBlob": "e40bbaa053c789069429dac6a4c8e6d680285b6d",
+      "bytes": 1461
+    },
+    {
+      "path": "kits/botanical/stencil-mirror/API-STATE.md",
+      "sha256": "b2c349f379f850ddc6e43ab402161c145cb1d50b8d5f83ed6e13e78da8690691",
+      "gitBlob": "23c162db025c1fd801453317cc6857defb041cc6",
+      "bytes": 1850
+    },
+    {
+      "path": "kits/botanical/stencil-mirror/INSTALLATION.md",
+      "sha256": "7b287e52508a2567252ffa119c7fc1718fddfc0fc45513c9fa58d1d14d0a095c",
+      "gitBlob": "215bc3d2785b1119df78f46096d637d5fedcd150",
+      "bytes": 1971
+    },
+    {
+      "path": "kits/botanical/stencil-mirror/TROUBLESHOOTING.md",
+      "sha256": "7ef366a975e44c151b911fff66ca152b521d61eb6dab4fc9ee02b6d23940a554",
+      "gitBlob": "1c4e19c44a137404c02260fadde59769a5ee4aeb",
+      "bytes": 1550
+    },
+    {
+      "path": "kits/botanical/stencil-mirror/WORKED-EXAMPLE.md",
+      "sha256": "f6f6eff4de133f3875b1d91f4ec589d2a297a67808625d5cdf9d674f0349ed77",
+      "gitBlob": "1639f53d5bd0d2ba43521baf161afccf0dedf28b",
+      "bytes": 1873
+    },
+    {
+      "path": "kits/correspondence/address-block/ACCESSIBILITY.md",
+      "sha256": "997c67e4d8f894ca801535422bc89cd9d47a39375e48fa839a8d30d27ede9a06",
+      "gitBlob": "8cd4e1be4fec6c1e02a2171e05e12adffb8f35ef",
+      "bytes": 1598
+    },
+    {
+      "path": "kits/correspondence/address-block/API-STATE.md",
+      "sha256": "2fa7912a3cfa116e615c4267099bfe309ec27bb83d64238e99602fdc5483db12",
+      "gitBlob": "300ac1325e234864747d83b73113422911ef63f7",
+      "bytes": 2438
+    },
+    {
+      "path": "kits/correspondence/address-block/INSTALLATION.md",
+      "sha256": "33349d221ff5114ad799ead17667a89053f925807f44964a84e8a749c8333e6f",
+      "gitBlob": "89bca85c366f1852d93863fc5dabb38fad353692",
+      "bytes": 2069
+    },
+    {
+      "path": "kits/correspondence/address-block/TROUBLESHOOTING.md",
+      "sha256": "6faadb2a7667871744f412bc226717e6588271a25c9b16791fc3aae97ece9fb8",
+      "gitBlob": "0a5f53add01baebdbf00f00a1e4b322d15bb5054",
+      "bytes": 1618
+    },
+    {
+      "path": "kits/correspondence/address-block/WORKED-EXAMPLE.md",
+      "sha256": "b8d2e062c00a1d3613dd0ad16f50c1771720735febc60fbc12ccd7ea88a90573",
+      "gitBlob": "8a94cc73ffd776dece61c8988eb50eb896604036",
+      "bytes": 2078
+    },
+    {
+      "path": "kits/correspondence/contact-picker/ACCESSIBILITY.md",
+      "sha256": "e6dc791392ce0aea40812431c96cf102522d35ab3689306dc439507045f99831",
+      "gitBlob": "fe1a99beb934ff5f808c1e7dfc30f489f620c030",
+      "bytes": 1425
+    },
+    {
+      "path": "kits/correspondence/contact-picker/API-STATE.md",
+      "sha256": "65aad3db4c36095da252a6818d4ff05ad2c214a2cbda91e1648f50e489d7d48c",
+      "gitBlob": "1174d4765991caa90fd048b6f035a42fcb64fb10",
+      "bytes": 2323
+    },
+    {
+      "path": "kits/correspondence/contact-picker/INSTALLATION.md",
+      "sha256": "f347edf5ee27645a3f5ea96ea63175bd5d80b367da26600d86677ce1f06c1a9d",
+      "gitBlob": "c8380d6478d6b68a853c969657c23a888857c478",
+      "bytes": 2305
+    },
+    {
+      "path": "kits/correspondence/contact-picker/TROUBLESHOOTING.md",
+      "sha256": "9fb81650e62e8a26d0c7ba1f6b16cf4f2824c6befdb155bafe816d041fc1d89e",
+      "gitBlob": "d9aece38c583a6d6b249754d1ad843d6f76f0bf4",
+      "bytes": 1566
+    },
+    {
+      "path": "kits/correspondence/contact-picker/WORKED-EXAMPLE.md",
+      "sha256": "0147738c615dc17553665c3dd1f535821afd0615ec04766460c5c9b287d6a254",
+      "gitBlob": "78a4f1026fc125e26062d031627d701f1e565451",
+      "bytes": 1822
+    },
+    {
+      "path": "kits/correspondence/correspondence-tabs/ACCESSIBILITY.md",
+      "sha256": "7f06c1252824d856995aed5038189068894bf6203d81404b195429da3aa4b325",
+      "gitBlob": "e5cf57b45aec5323526614abf66b5f948a4a3837",
+      "bytes": 1574
+    },
+    {
+      "path": "kits/correspondence/correspondence-tabs/API-STATE.md",
+      "sha256": "b704bd40b88b967e504823aa55429056a1f59750fa8f86d26b4d458a1e20092e",
+      "gitBlob": "a9b60d8214e6f4231c073b7edfae3f6738fde568",
+      "bytes": 2060
+    },
+    {
+      "path": "kits/correspondence/correspondence-tabs/INSTALLATION.md",
+      "sha256": "656dbed8c6e5df6cd83bb2bc74923aaddf0c3a9fe0487ee09a3433440d8a8bd2",
+      "gitBlob": "5eeda7fc7219d68da2b9edc97506a16dd0b379be",
+      "bytes": 2105
+    },
+    {
+      "path": "kits/correspondence/correspondence-tabs/TROUBLESHOOTING.md",
+      "sha256": "684a6f00145ccc6e13027669cd75c3073995e2f3a059eb2b5fe68e03675ed05d",
+      "gitBlob": "a19b1edb4787a03f5f77a122fc675b619515dbda",
+      "bytes": 1555
+    },
+    {
+      "path": "kits/correspondence/correspondence-tabs/WORKED-EXAMPLE.md",
+      "sha256": "90ca921e9505ab0679e4925031562b5c0dad291c5b3243840498a41dc4608ca9",
+      "gitBlob": "fe1814bedd98524c6b8374e3d00d12d4a20af23c",
+      "bytes": 1992
+    },
+    {
+      "path": "kits/correspondence/draft-compare/ACCESSIBILITY.md",
+      "sha256": "894656f6e711be98f5f2443dc8fce5290bdb6bd3ff2bd6559f8f7edeaa1ed6f0",
+      "gitBlob": "73d5e2d5fc67ed33a670a8032543c4299efd50b6",
+      "bytes": 1616
+    },
+    {
+      "path": "kits/correspondence/draft-compare/API-STATE.md",
+      "sha256": "050d310f7289d2640beeb831dacd3660553a8b5cc1e2b53ab27ced921cd98291",
+      "gitBlob": "d34baf8440fed980d87d060997f9434aedcefe11",
+      "bytes": 2808
+    },
+    {
+      "path": "kits/correspondence/draft-compare/INSTALLATION.md",
+      "sha256": "a3f27a357707f0f1d2de2af0d47a0fad9e3efa881922341ddcb902176d7b5544",
+      "gitBlob": "48f0b4141c238a277e5eeb545f13f921b1014674",
+      "bytes": 2415
+    },
+    {
+      "path": "kits/correspondence/draft-compare/TROUBLESHOOTING.md",
+      "sha256": "44de4fdfb350d328e80b5018106d44fa55f6197c1dac9b22aec58dd8e02d538b",
+      "gitBlob": "b2eaae2c2ff6c91f486206fe43cff5e3dfec0f74",
+      "bytes": 1541
+    },
+    {
+      "path": "kits/correspondence/draft-compare/WORKED-EXAMPLE.md",
+      "sha256": "67539d9a8ef666fe4bbdac8e3efde063e99671b664654ea98b08ec6f6372ebb0",
+      "gitBlob": "2e1597c769c174930eacaa964910adb1b8bae733",
+      "bytes": 2080
+    },
+    {
+      "path": "kits/correspondence/envelope-insert/ACCESSIBILITY.md",
+      "sha256": "b7956e099687f8a98e7daa63129589a4af3b59bf5635b1dd12093baec4ef2852",
+      "gitBlob": "90f70b9e082c7ef95f755fa043e64d525fdecaf4",
+      "bytes": 1636
+    },
+    {
+      "path": "kits/correspondence/envelope-insert/API-STATE.md",
+      "sha256": "91b762f14e6e674001ce70c73258d52ac732be1fca3593f1e1636fc91046e994",
+      "gitBlob": "f4542d87d99d105bff4304d5bd0e6a34715f0a40",
+      "bytes": 2144
+    },
+    {
+      "path": "kits/correspondence/envelope-insert/INSTALLATION.md",
+      "sha256": "0cf0373a315bbd614fda8395e5e3e9e70db9cb65cec3a99f77fa9f10a9abd1ae",
+      "gitBlob": "e1ff1752e1cd9b7c38c559655fd57e0da9d4f997",
+      "bytes": 2087
+    },
+    {
+      "path": "kits/correspondence/envelope-insert/TROUBLESHOOTING.md",
+      "sha256": "83536b0204c90bcb369d7d705d1c69f6a50fa95d3963abb35392078df1697f47",
+      "gitBlob": "4125643650bb473c14e3954c28dadae4a2046183",
+      "bytes": 1613
+    },
+    {
+      "path": "kits/correspondence/envelope-insert/WORKED-EXAMPLE.md",
+      "sha256": "7b3771327767ac152cc063de2dc28b8dd23ba9df14bd3d8dd073e731afdfc09b",
+      "gitBlob": "6d3ef1258afca4b7ed309a2e45a21e98856945ee",
+      "bytes": 2136
+    },
+    {
+      "path": "kits/correspondence/envelope-sizer/ACCESSIBILITY.md",
+      "sha256": "6429edf18d03d24ff01fe2d916679db277c298a63bca4a86363136ea215980f5",
+      "gitBlob": "71a51611450c1e8ef0620cef345df2760d320bcb",
+      "bytes": 1605
+    },
+    {
+      "path": "kits/correspondence/envelope-sizer/API-STATE.md",
+      "sha256": "f216dafe9d9b74e2bc9b286116f31084bf75dc6fb11e421f85acd12d8b604f3c",
+      "gitBlob": "a74868fed20e32d744da677f8278c08cfeeccc3e",
+      "bytes": 2391
+    },
+    {
+      "path": "kits/correspondence/envelope-sizer/INSTALLATION.md",
+      "sha256": "1721478c17036f0ecab36cc18c2003736a2747da0c777d1b76a4d37abc1aa843",
+      "gitBlob": "18779398b1a34dd9316e2db0fd3533ae19ae469c",
+      "bytes": 2081
+    },
+    {
+      "path": "kits/correspondence/envelope-sizer/TROUBLESHOOTING.md",
+      "sha256": "ec8229e02602a1662a04063475392229bf2e8cbb2aa9149d806f138dda083cc2",
+      "gitBlob": "71b69863cc7108e0939f5d78c4a2d229b4e502fe",
+      "bytes": 1558
+    },
+    {
+      "path": "kits/correspondence/envelope-sizer/WORKED-EXAMPLE.md",
+      "sha256": "63008e3283a02b0070b1c491179840046db4838e9dda17e45b363938e98723bc",
+      "gitBlob": "a7d53ce2fcdb21f9802fe2944de645e3bc9fd516",
+      "bytes": 2048
+    },
+    {
+      "path": "kits/correspondence/fold-layout/ACCESSIBILITY.md",
+      "sha256": "9aa4ad72e117dd91f1a2d5cdb9cd1811ca1680ef97d99ee905b33da69ef6ee49",
+      "gitBlob": "c4b38c1e5a94fe079ab1a3e9ef63fe3a9bea43af",
+      "bytes": 1587
+    },
+    {
+      "path": "kits/correspondence/fold-layout/API-STATE.md",
+      "sha256": "a33062755e15e8b03699e565e9b4f5c6f6a2adfcb631b87cf3913532d2596d1a",
+      "gitBlob": "71bc3df3890612b55eed74026084154585767986",
+      "bytes": 2168
+    },
+    {
+      "path": "kits/correspondence/fold-layout/INSTALLATION.md",
+      "sha256": "41467a929ef8eba7c0cabdd492663ec5fcb5ae2ddb0b3dcf9d84f371336d28e2",
+      "gitBlob": "53636b2afe409fd3765174fcb1a59c55fc2a7dae",
+      "bytes": 2026
+    },
+    {
+      "path": "kits/correspondence/fold-layout/TROUBLESHOOTING.md",
+      "sha256": "2c15fa3f4aa2b9cd86b1489e7adeaed34b63b1d744079fc1aa2dc85c2f87e615",
+      "gitBlob": "8e750f9bf32f37cd5fd75326526af1fc55822308",
+      "bytes": 1535
+    },
+    {
+      "path": "kits/correspondence/fold-layout/WORKED-EXAMPLE.md",
+      "sha256": "9c972397088dd945a56abdcb88d05590d4ed6f0b27c7961c7fbfa0199c5af83c",
+      "gitBlob": "ad7e36e2e7c1ddc1b8d83c5b90c6b29ff0b9b54b",
+      "bytes": 2026
+    },
+    {
+      "path": "kits/correspondence/ink-swatch/ACCESSIBILITY.md",
+      "sha256": "b08c18b0ca93796d4b70f8a3db9d771a7a1d65418f0237aeb533581d1039466f",
+      "gitBlob": "eca2a5e956ca1a89ad02bfe74bd1d1317dba9c2b",
+      "bytes": 1463
+    },
+    {
+      "path": "kits/correspondence/ink-swatch/API-STATE.md",
+      "sha256": "426417347b1127bac10c4f10d53cd4abe5aeefaf8c0c509a5b41cf72b4114156",
+      "gitBlob": "e0ece35e70da6c4483aa670823244927e31ad04d",
+      "bytes": 1977
+    },
+    {
+      "path": "kits/correspondence/ink-swatch/INSTALLATION.md",
+      "sha256": "2df3c63adec327a08be913a9e62de9b5a3ead414f08db0c396bf97d34eea07fc",
+      "gitBlob": "c4cb3c31cfae73b7186b94c9f5c3a7fe767146df",
+      "bytes": 1940
+    },
+    {
+      "path": "kits/correspondence/ink-swatch/TROUBLESHOOTING.md",
+      "sha256": "e0c79afca395abf2c732114d5f195a573ea0f10d9288e74c566a996e8f036b7e",
+      "gitBlob": "a7be96d64fe11337700299753b80951344dc136b",
+      "bytes": 1502
+    },
+    {
+      "path": "kits/correspondence/ink-swatch/WORKED-EXAMPLE.md",
+      "sha256": "c039c1cbad5341e866867d6cc302e63711b9064bc661a0f5ff6ff8e305ef5596",
+      "gitBlob": "50f7f24d18995238c38cb1cb108c1a95daca5db5",
+      "bytes": 1846
+    },
+    {
+      "path": "kits/correspondence/letter-composer/ACCESSIBILITY.md",
+      "sha256": "164f71b0bc2c4b39f1a69025477f3527ac159531a24c66183cc712333f101011",
+      "gitBlob": "ce3e87a7f2c4d77d6637a464234b1834ea684330",
+      "bytes": 1638
+    },
+    {
+      "path": "kits/correspondence/letter-composer/API-STATE.md",
+      "sha256": "13cac52bb9910f356412d4dcc8d7fd4961011181838fec4abb3d793b349c8505",
+      "gitBlob": "6fccf672de7327c2d6dd03bc8519c1c820592441",
+      "bytes": 2171
+    },
+    {
+      "path": "kits/correspondence/letter-composer/INSTALLATION.md",
+      "sha256": "2b35f8d9333c56e947b60187fffeebc8b32fde67e2c0ea426f6c4d895653643a",
+      "gitBlob": "8548a87fcd1b6d8a78ffdcb0eac914fb7c8e722e",
+      "bytes": 2091
+    },
+    {
+      "path": "kits/correspondence/letter-composer/TROUBLESHOOTING.md",
+      "sha256": "6cd97f19a5b9c8e61348fe5b7b14183af96ee6c9df2e3c1c31f5768da86bb961",
+      "gitBlob": "1878bee8ea086114c5caf9ffec85d3ab178956c2",
+      "bytes": 1609
+    },
+    {
+      "path": "kits/correspondence/letter-composer/WORKED-EXAMPLE.md",
+      "sha256": "2577c48508de8fa86dea390e41da5ed72568975328e1748d801a785150757943",
+      "gitBlob": "9b0e52d4f1a05cf1362be3dfad38106070367b47",
+      "bytes": 2185
+    },
+    {
+      "path": "kits/correspondence/letter-pagination/ACCESSIBILITY.md",
+      "sha256": "adfef779edb5d2a95120a558ffe104f9e0964fe8c51a1754fd018ee8a671cc79",
+      "gitBlob": "ed777ab30f88896fa33a87de883942699337da3f",
+      "bytes": 1595
+    },
+    {
+      "path": "kits/correspondence/letter-pagination/API-STATE.md",
+      "sha256": "f6d65ed55110cf2913ce3394073c970289deec42d85fae6218651a52f65157e1",
+      "gitBlob": "569bef4a27d0066777d858b6b36c3b68f33d72f0",
+      "bytes": 1921
+    },
+    {
+      "path": "kits/correspondence/letter-pagination/INSTALLATION.md",
+      "sha256": "4f4bc6fb5267bcd502da0d8d285bb06be25bf611bf6a78cc1202ec2d6d74e61f",
+      "gitBlob": "27d226d144e97dfdcb811ff4e055a08cb066329b",
+      "bytes": 2076
+    },
+    {
+      "path": "kits/correspondence/letter-pagination/TROUBLESHOOTING.md",
+      "sha256": "62396ca2daaeae4a444aefdba0b4f109d4cc6a5d82fcf74846868e2aa35662ee",
+      "gitBlob": "a3e5bc35b32d8883a2a3eb8ea2d42a250e7e3840",
+      "bytes": 1525
+    },
+    {
+      "path": "kits/correspondence/letter-pagination/WORKED-EXAMPLE.md",
+      "sha256": "418cc02af057e3c99c89f156815a6b01d991eea0d16b6999017cd88735d6113d",
+      "gitBlob": "0d5ac5ff4f21ec465c4931d0b07f399fa78ece28",
+      "bytes": 2041
+    },
+    {
+      "path": "kits/correspondence/letter-stack/ACCESSIBILITY.md",
+      "sha256": "0e76918699be49d3349da8ed52dd4d9826b122c7b61e6a0ba3565a917bd1e4ef",
+      "gitBlob": "68f547b7d509e6abb2d9fd51ba62e9df0bc3d282",
+      "bytes": 1459
+    },
+    {
+      "path": "kits/correspondence/letter-stack/API-STATE.md",
+      "sha256": "504e3c22c97d7f133031c8423cd8fce402676f647a3440df389a5fb4f374aad1",
+      "gitBlob": "f27ebbd3055980fd1cc670d2ca43d4784b02278a",
+      "bytes": 1868
+    },
+    {
+      "path": "kits/correspondence/letter-stack/INSTALLATION.md",
+      "sha256": "81bfd56d968d0e5ed7cba59695b49b15e069b48271f10d50eb7b791123877040",
+      "gitBlob": "2f6ae728c09b4f46e6ed397404ef8250b7446ed1",
+      "bytes": 1949
+    },
+    {
+      "path": "kits/correspondence/letter-stack/TROUBLESHOOTING.md",
+      "sha256": "c79ee90345e77e31b280bfe1f424cd9115bd12288a1f1ed1f9897f26819c9fcb",
+      "gitBlob": "9cacde5f8c898699f05be614096e34c01071b412",
+      "bytes": 1531
+    },
+    {
+      "path": "kits/correspondence/letter-stack/WORKED-EXAMPLE.md",
+      "sha256": "1025b0ca63c09a1479fb87a520c863dd6cdaef7d06e38da6cf61b91fb80e9a47",
+      "gitBlob": "04063ff660059ade7007381c83cb35b373df8e70",
+      "bytes": 1893
+    },
+    {
+      "path": "kits/correspondence/message-status/ACCESSIBILITY.md",
+      "sha256": "ddc155baba2d709d1d48f24c495ecaad591dfb8870856d2002c858c95aeeadff",
+      "gitBlob": "728d67b3d1aa05d1eade5529184d70a58be0ca5c",
+      "bytes": 1477
+    },
+    {
+      "path": "kits/correspondence/message-status/API-STATE.md",
+      "sha256": "1dd4067e7a80b3d9af08ab1153e4a9c0036313c424112f11f53859ad3a8d9e24",
+      "gitBlob": "223836e2f756047d965928567fb6d547fce9191d",
+      "bytes": 1920
+    },
+    {
+      "path": "kits/correspondence/message-status/INSTALLATION.md",
+      "sha256": "f52eb176bc7a6fc1f02343338978a5489626225057e2af07dbd706d55ce5b784",
+      "gitBlob": "6d780158ff98a41a297d761e30a5edc9b5434313",
+      "bytes": 1974
+    },
+    {
+      "path": "kits/correspondence/message-status/TROUBLESHOOTING.md",
+      "sha256": "8f12ef227e007a51c45e2e9678ae032cb42749bfe7f6ce911e7c11a5e8eaf36c",
+      "gitBlob": "6f622d4033acdcefa48621f92de7116ba193541b",
+      "bytes": 1524
+    },
+    {
+      "path": "kits/correspondence/message-status/WORKED-EXAMPLE.md",
+      "sha256": "d1502760602c33fdd47537a5c68dbb4819d410f8bd3e242ee40b22d256977f7c",
+      "gitBlob": "35ce3fc5b30ecd8360af84f59e082dc9c4dc6334",
+      "bytes": 1899
+    },
+    {
+      "path": "kits/correspondence/postmark-clock/ACCESSIBILITY.md",
+      "sha256": "ee5fa1e960b32940b0781b9acb5e438b35295852adfdb124d7e38e21ca7df9c9",
+      "gitBlob": "cefbc4ffeff31c792d4a7d089d271142fb764d6e",
+      "bytes": 1569
+    },
+    {
+      "path": "kits/correspondence/postmark-clock/API-STATE.md",
+      "sha256": "4354cb9672003b5b4b59fc8c2c3533749f90c1c8e70402dc740cf92368ccb928",
+      "gitBlob": "8a786218f596055df4d5bfcb25fb57b93ee2dbf9",
+      "bytes": 1934
+    },
+    {
+      "path": "kits/correspondence/postmark-clock/INSTALLATION.md",
+      "sha256": "de159ab6820b5499d6162365bcbf01e68c1f74bdb24892ed1616331aaed7cea2",
+      "gitBlob": "4bfe92a351fb8c5457c25c0f251cad02ef7540b9",
+      "bytes": 2071
+    },
+    {
+      "path": "kits/correspondence/postmark-clock/TROUBLESHOOTING.md",
+      "sha256": "a6add9a940e197bed1b35f8fbb957a0992f95dff8c329ce6b0c2b9757fc21a66",
+      "gitBlob": "4b1085cf50df684639ad28603b2ab4ea79daf1d2",
+      "bytes": 1483
+    },
+    {
+      "path": "kits/correspondence/postmark-clock/WORKED-EXAMPLE.md",
+      "sha256": "f9eb5a1c010a513d76fc663647315f8be29ab3335e5351ff82921cfb5400ec18",
+      "gitBlob": "035f6e4c711e89a3451b53424e4b09746eba0ed9",
+      "bytes": 1942
+    },
+    {
+      "path": "kits/correspondence/reply-thread/ACCESSIBILITY.md",
+      "sha256": "1862973d64a8332daa4dc66ca3d53d4cb94623c285f81c223faf1613a42df8c6",
+      "gitBlob": "f2beb58e5ed7e9b6fddbf80bac11cdfe0f048129",
+      "bytes": 1468
+    },
+    {
+      "path": "kits/correspondence/reply-thread/API-STATE.md",
+      "sha256": "13f2b3981653f83bcddabaddc620e418cd1c434369b61d92d099bf6434f7f5e0",
+      "gitBlob": "7ad9443a2aca2345246a73649e9c7480a41a1ad5",
+      "bytes": 1919
+    },
+    {
+      "path": "kits/correspondence/reply-thread/INSTALLATION.md",
+      "sha256": "ecb513dedfe9387ad6b7729feefc5ef5c45726ee1d6a1bc3bfd69d8a61e79d73",
+      "gitBlob": "3e79ee9d2f0d1182be4b5dc98e525785e5f24a56",
+      "bytes": 1957
+    },
+    {
+      "path": "kits/correspondence/reply-thread/TROUBLESHOOTING.md",
+      "sha256": "17eaae279d5978e44cb7b49ee8ac91a7e714048d86067f445da742c121c487a6",
+      "gitBlob": "4bd787cce014d0580ac7db4aafd0c0718b90d00e",
+      "bytes": 1519
+    },
+    {
+      "path": "kits/correspondence/reply-thread/WORKED-EXAMPLE.md",
+      "sha256": "c4d5858a81ba44a806d12d0aa865b05896df9bed764c7e5f2019e68a781b38a3",
+      "gitBlob": "cd93ac727cd5f1eba6b2474ce0a3df07366cffec",
+      "bytes": 1878
+    },
+    {
+      "path": "kits/correspondence/ribbon-toggle/ACCESSIBILITY.md",
+      "sha256": "0a3f30380515dccd38694ed6eaae2b59f191e06ab5b63e7aae233a714e0da243",
+      "gitBlob": "9ff5cf9ae00b2e5240262cf1ef3ace59c4dc9fbf",
+      "bytes": 1530
+    },
+    {
+      "path": "kits/correspondence/ribbon-toggle/API-STATE.md",
+      "sha256": "0b1a4ad6a12a4d0d76a16aa6499a37fc3b8088fdcefa9c665f75cbaac8c24d01",
+      "gitBlob": "c25acf7508562ddcc3d866ee72fda701e9d96941",
+      "bytes": 1842
+    },
+    {
+      "path": "kits/correspondence/ribbon-toggle/INSTALLATION.md",
+      "sha256": "0685fc828eced1cb8a59b17e848af40015afc0a3e5794d12b1bfe733c98a1743",
+      "gitBlob": "eaff147ea73f712f34b08ab17d12b504084aa16a",
+      "bytes": 1996
+    },
+    {
+      "path": "kits/correspondence/ribbon-toggle/TROUBLESHOOTING.md",
+      "sha256": "e06ba1fa0082e6a0848273fe486bdb63c8e029bed15c8db21532547832e4673d",
+      "gitBlob": "4d316fdb95c3475f67f63e873720ed0351a161f2",
+      "bytes": 1550
+    },
+    {
+      "path": "kits/correspondence/ribbon-toggle/WORKED-EXAMPLE.md",
+      "sha256": "d5ee2bc9543b691a574749a475b26368fe1d6549e527f872ca1276cd1a804195",
+      "gitBlob": "0ab8f3e96c82b3374398489940eb095d14db756c",
+      "bytes": 2000
+    },
+    {
+      "path": "kits/correspondence/script-size/ACCESSIBILITY.md",
+      "sha256": "e01f3d87cde20c5045d59c15bd678e5f235296313c5ce39d88031d1d8230d765",
+      "gitBlob": "e35aadde8ee6accd059ea1e69eb6c46e68729eb7",
+      "bytes": 1489
+    },
+    {
+      "path": "kits/correspondence/script-size/API-STATE.md",
+      "sha256": "e4f7d452443a961c01cea60909420d8bba8b26dac4a2675478a6317a3b622060",
+      "gitBlob": "4d326c305731b098e1ca381c3d31c4a48fbb5512",
+      "bytes": 1868
+    },
+    {
+      "path": "kits/correspondence/script-size/INSTALLATION.md",
+      "sha256": "b08f0a8d2a3f42e7cae57c6e3bfbb0f7565eae25e171bb1ebc7e5066f3f141f4",
+      "gitBlob": "ba406d753afc5f81e31c9fa1032fc0f8f06338ff",
+      "bytes": 1960
+    },
+    {
+      "path": "kits/correspondence/script-size/TROUBLESHOOTING.md",
+      "sha256": "ac89236bd1724dad97752d9a6a7e021f5de8ead5daabb16fa6c423041a487cf7",
+      "gitBlob": "b32f42619e40cd838c195524cacb38d2adfdb9ac",
+      "bytes": 1496
+    },
+    {
+      "path": "kits/correspondence/script-size/WORKED-EXAMPLE.md",
+      "sha256": "a77ea23b2ca424541421892858c5d94ea49f3525fbe27a6b29eae87e817254af",
+      "gitBlob": "47098020e0a9137d2f9605cf9e2c2baa8f1b5244",
+      "bytes": 1849
+    },
+    {
+      "path": "kits/correspondence/seal-press/ACCESSIBILITY.md",
+      "sha256": "99066ec8b3fd9884c7997b66f8305f12cc80a9792f559b097df7fa8cf1cd80c1",
+      "gitBlob": "c10a52ad4ec5f28556eaa7ca8c9e6f510950c028",
+      "bytes": 1674
+    },
+    {
+      "path": "kits/correspondence/seal-press/API-STATE.md",
+      "sha256": "2eb8b2628fb17e6cb3bb1a5406bc43e9d440108f6928afe8bc9c4adf878e01d3",
+      "gitBlob": "1d4ff4b636464baa3facb3a18d5c00a2f1f9c101",
+      "bytes": 3049
+    },
+    {
+      "path": "kits/correspondence/seal-press/INSTALLATION.md",
+      "sha256": "ef23a115e889cb966495aa906b5309363be36da2289595bfdd2832ce7350f90d",
+      "gitBlob": "6657cca44f607efcfcbe07af538e89ab28570a24",
+      "bytes": 2056
+    },
+    {
+      "path": "kits/correspondence/seal-press/TROUBLESHOOTING.md",
+      "sha256": "7cfc70aced96ab93e35e02be6db5ca197fe390e14d5a82672cdeab39ae8496b5",
+      "gitBlob": "19376faccb4a7521fcb65719255d4c4eb9268f03",
+      "bytes": 1589
+    },
+    {
+      "path": "kits/correspondence/seal-press/WORKED-EXAMPLE.md",
+      "sha256": "be59fd3241290609839c169b5db6d8dbe77124642b20f89be8d272bbf7be3650",
+      "gitBlob": "af58da05e5cd3cc7dd71417e488fc799aca35f72",
+      "bytes": 2220
+    },
+    {
+      "path": "kits/correspondence/signature-field/ACCESSIBILITY.md",
+      "sha256": "949fe6301389ca90fbfad600b28a387d801de50a8357c5198eecd6858ae92a4b",
+      "gitBlob": "653751948453d2cd8db55bea80de7051849ae67e",
+      "bytes": 1569
+    },
+    {
+      "path": "kits/correspondence/signature-field/API-STATE.md",
+      "sha256": "e32ee37b79282a598affa34623f420207905cd03e9feb70406c78885f0837238",
+      "gitBlob": "f3cbbd966097adced6ad5b06e0970748a568457b",
+      "bytes": 1921
+    },
+    {
+      "path": "kits/correspondence/signature-field/INSTALLATION.md",
+      "sha256": "8d6a0ac42ad059bccb5d39a337cb5035db06d56ab8321d53ca52f1364119874a",
+      "gitBlob": "9293146c75647577627654ea1603180d803a1de7",
+      "bytes": 2060
+    },
+    {
+      "path": "kits/correspondence/signature-field/TROUBLESHOOTING.md",
+      "sha256": "dd93bb84d411b79bbc5ec8fa868e4657f1546649797874f72b99f0a50ce1a666",
+      "gitBlob": "249534a56d55f865079cebb178e11f62514191f4",
+      "bytes": 1545
+    },
+    {
+      "path": "kits/correspondence/signature-field/WORKED-EXAMPLE.md",
+      "sha256": "4cdb6b8f85e231d8a45143578a2b0983fe43074e77e747a9313c70e0eda27bc1",
+      "gitBlob": "a6d77eeef37f5c7e2eb921b87ed6f2d53f7af6ad",
+      "bytes": 2011
+    },
+    {
+      "path": "kits/correspondence/stamp-composer/ACCESSIBILITY.md",
+      "sha256": "16b4ed5c03c9f0e539911cf296c0e2476aca974e49240479a868a36f80a5859d",
+      "gitBlob": "55ea536fb6e359c46544e17fafde40787ed1fcef",
+      "bytes": 1491
+    },
+    {
+      "path": "kits/correspondence/stamp-composer/API-STATE.md",
+      "sha256": "9b67cedb4addec2c469a63cb31ff235ad7bd8f1a83a8feee765b3193297c6b64",
+      "gitBlob": "5d12658c958215f85e76f40cce31b625c19f0192",
+      "bytes": 1826
+    },
+    {
+      "path": "kits/correspondence/stamp-composer/INSTALLATION.md",
+      "sha256": "f030bf3032f03f787f4591e8f06eeb902a25a2df4f1bfc23b1fbb14703344e6f",
+      "gitBlob": "736e32dfac3bc08a3561e31d7b69165c3887cab5",
+      "bytes": 1970
+    },
+    {
+      "path": "kits/correspondence/stamp-composer/TROUBLESHOOTING.md",
+      "sha256": "c7d2edb7ed50b903810de9983ff76fff4ebd8706854f21927e4f50b80d6e9cb9",
+      "gitBlob": "79db0bcca5557f9c4aeaacf78d4a6146dcc436cd",
+      "bytes": 1531
+    },
+    {
+      "path": "kits/correspondence/stamp-composer/WORKED-EXAMPLE.md",
+      "sha256": "dc20092a98f979c500b7c56bc8d53d7b4d23511341b4949c380340a60363fd9b",
+      "gitBlob": "69bd7ce500ecde84583124df521086ed2787cbba",
+      "bytes": 1851
+    },
+    {
+      "path": "kits/correspondence/stationery-grid/ACCESSIBILITY.md",
+      "sha256": "f8b0f6662ca00048104b41eccb3074ca4f347073d98c4bb6a527d35ef3f550ae",
+      "gitBlob": "da4a52aa3e79b7c0c31e4e6776e058088a22eb52",
+      "bytes": 1609
+    },
+    {
+      "path": "kits/correspondence/stationery-grid/API-STATE.md",
+      "sha256": "a734aeedbb7de7a93c5388b35365536bc39d189b6c6e3baf989a2765b0998a2d",
+      "gitBlob": "df960284060d9bb0f6b840925ea123243acc7cd8",
+      "bytes": 2264
+    },
+    {
+      "path": "kits/correspondence/stationery-grid/INSTALLATION.md",
+      "sha256": "41397caac54b46937b30320f37dd69350c23abf0ef24838af9c82306292498fc",
+      "gitBlob": "1d36af2998add7d07ab56c3b36465a0182a9b429",
+      "bytes": 2074
+    },
+    {
+      "path": "kits/correspondence/stationery-grid/TROUBLESHOOTING.md",
+      "sha256": "e3aadd3f9b715e07e956e795b82453424adae67f40ac59f5b44bfe5393e62267",
+      "gitBlob": "9c1d367a07ea1abbbb603322d99cf737f8570587",
+      "bytes": 1614
+    },
+    {
+      "path": "kits/correspondence/stationery-grid/WORKED-EXAMPLE.md",
+      "sha256": "ab41ce5f82c821d9516e3f1d64dd1a6faf5ae5965a3d9ae36f883d08dabbed02",
+      "gitBlob": "eaf3a12e3d24542185f941b2c911ce243a2de8b0",
+      "bytes": 2075
+    },
+    {
+      "path": "kits/dispatch/batch-selector/ACCESSIBILITY.md",
+      "sha256": "855c9defce4253cab11962f07e585a1130b9400699970465bcce862371ec57e6",
+      "gitBlob": "3733a9ccb500dc67b63f386984d79861a45276d1",
+      "bytes": 1455
+    },
+    {
+      "path": "kits/dispatch/batch-selector/API-STATE.md",
+      "sha256": "4dbfcaf77e070391c11efc79e2a169e6786ed299268a8ee24e6dde00656f2a81",
+      "gitBlob": "5bf5bc8ed8be9dfacb583b88804746464ef949f1",
+      "bytes": 2019
+    },
+    {
+      "path": "kits/dispatch/batch-selector/INSTALLATION.md",
+      "sha256": "8ab126bd8437b47b40ea482e1f65cb712eccad63e4d5663ffe36d933f2316063",
+      "gitBlob": "ae1cf86b3e5ff5ec68e9467f78eaa4c5fd5c4880",
+      "bytes": 1937
+    },
+    {
+      "path": "kits/dispatch/batch-selector/TROUBLESHOOTING.md",
+      "sha256": "584282cb96f02057b197e1ea43201c7a5091730e8b77180359ede6950b04e0f2",
+      "gitBlob": "00f1deba32e0e2cbb934d84e55e3aa1a9444c0a5",
+      "bytes": 1589
+    },
+    {
+      "path": "kits/dispatch/batch-selector/WORKED-EXAMPLE.md",
+      "sha256": "067d0862668c0a7df9b91c951e4dda5ed4c78731cf8acde83c0caf56163c0c78",
+      "gitBlob": "169c6113be6b9a8ac18051ced20aaefff868781b",
+      "bytes": 1923
+    },
+    {
+      "path": "kits/dispatch/compartment-selector/ACCESSIBILITY.md",
+      "sha256": "320e535c12d6f6023750a083695437f9db97fa2ba05b42e71ed21f824ff59858",
+      "gitBlob": "29f5b14f4ba4f78d79bb2d839b2815efeac21f8f",
+      "bytes": 1466
+    },
+    {
+      "path": "kits/dispatch/compartment-selector/API-STATE.md",
+      "sha256": "0f8e4cb100bef6b06edfebdac1c06c7c0677de69db2213c025d15a28fbde855a",
+      "gitBlob": "28a1b0d31c0bbffbd603a153d36257d461fc3733",
+      "bytes": 1963
+    },
+    {
+      "path": "kits/dispatch/compartment-selector/INSTALLATION.md",
+      "sha256": "2ef46b57c843b49cd56bd02602e63e8c6bc0a9aa99aacc01abecfb1cdcfb808b",
+      "gitBlob": "facc92bdc44d8f1c1aafa645f0021842a1eec1fc",
+      "bytes": 2032
+    },
+    {
+      "path": "kits/dispatch/compartment-selector/TROUBLESHOOTING.md",
+      "sha256": "8d16f0b110dc828b39aecc8fab5a1611cd5a5376a25f22d6c50c6eb141cfa74a",
+      "gitBlob": "d0b6e329f604f5cf0bedee994e82a75f36e9afbc",
+      "bytes": 1547
+    },
+    {
+      "path": "kits/dispatch/compartment-selector/WORKED-EXAMPLE.md",
+      "sha256": "d78e532aec8b0866b1d92412ff1af80840bce048debde32273615669fea626fb",
+      "gitBlob": "d2db0e694772c93f1c13a9601f25fdf8a3c539ce",
+      "bytes": 1857
+    },
+    {
+      "path": "kits/dispatch/delivery-calendar/ACCESSIBILITY.md",
+      "sha256": "04bc8f6b844adc08627f51a2617efd3f46f15c9e2a6c2a218f725abf5a4726c2",
+      "gitBlob": "ccc8a42f90d51c06b0a7476123862b05dd89ea21",
+      "bytes": 1583
+    },
+    {
+      "path": "kits/dispatch/delivery-calendar/API-STATE.md",
+      "sha256": "cacfba551bb69ec6273736e0fefe993461569b100662d2cb73f9c74dd2b4adaa",
+      "gitBlob": "44652a99d94a46f22ab244d84009dd53880d2f0e",
+      "bytes": 2031
+    },
+    {
+      "path": "kits/dispatch/delivery-calendar/INSTALLATION.md",
+      "sha256": "6a7844705edcb8004a46c6fe25c81d0b70cd0fa7a2fae17792eb8f52792fc68c",
+      "gitBlob": "9d318870c4a4b927cb90bae433c43b53d9c16804",
+      "bytes": 2057
+    },
+    {
+      "path": "kits/dispatch/delivery-calendar/TROUBLESHOOTING.md",
+      "sha256": "8a0d4e120155e490067eeb57cb9b7856cf4ca5fa839d2fa98986acd37b15c848",
+      "gitBlob": "98ef87f9943013ea98f3eb83c9850f490d4edd19",
+      "bytes": 1520
+    },
+    {
+      "path": "kits/dispatch/delivery-calendar/WORKED-EXAMPLE.md",
+      "sha256": "f4f097094507555780f5742707806a05160a00877c631cbef445ecd6286420a5",
+      "gitBlob": "688420d59a82e3470f62bf9e8a288dd5a02a21c7",
+      "bytes": 2035
+    },
+    {
+      "path": "kits/dispatch/delivery-milestones/ACCESSIBILITY.md",
+      "sha256": "f5e422c9e0e7110bab4ba589f09994856d5929e2add851e36d50b60071dd17d1",
+      "gitBlob": "7978f1335ea9d577a230f17a89b98e6901619a52",
+      "bytes": 1536
+    },
+    {
+      "path": "kits/dispatch/delivery-milestones/API-STATE.md",
+      "sha256": "b9708a854ead8a9d2aafe5c34af5cf2f7386e8eb9ef1fd8d5d18e0c6b20921fe",
+      "gitBlob": "d6096f30d5751d78539d12ed91911b2c3e900bd9",
+      "bytes": 2078
+    },
+    {
+      "path": "kits/dispatch/delivery-milestones/INSTALLATION.md",
+      "sha256": "1e7d2318ae3fd1714fc8de1b4082716d25d4cb55a23ab85b07b1000637706804",
+      "gitBlob": "25d44d05224e23edf906c47839982ba70fefe25d",
+      "bytes": 2041
+    },
+    {
+      "path": "kits/dispatch/delivery-milestones/TROUBLESHOOTING.md",
+      "sha256": "212be7008be5046159a1256f85bcfc5f0d6945d2b597c1af21cb0e5aff8cc4cb",
+      "gitBlob": "3038dc687e20ba910532d8f918f665afe774ca20",
+      "bytes": 1587
+    },
+    {
+      "path": "kits/dispatch/delivery-milestones/WORKED-EXAMPLE.md",
+      "sha256": "7832f2269b86cd7acceccf8c769b6321dc37a1fbed4acdd08010ee6d8166100d",
+      "gitBlob": "ae94179bc0c1f388b95b03c81e2b4809e3ffb2cd",
+      "bytes": 2015
+    },
+    {
+      "path": "kits/dispatch/destination-matrix/ACCESSIBILITY.md",
+      "sha256": "fe43c9cb069440b6bf90e1771a638e7c43da9b7f5b8b24965766014b4c1259d3",
+      "gitBlob": "a2536f2f4d83536beb3186137ea5f5daa8b6427d",
+      "bytes": 1461
+    },
+    {
+      "path": "kits/dispatch/destination-matrix/API-STATE.md",
+      "sha256": "deb532b1506274729098af30ead1206067f8e10ac389115b634c6e710fc91bd5",
+      "gitBlob": "d08fa3267ec8b226d8e9874c1aa770bd480f4110",
+      "bytes": 2105
+    },
+    {
+      "path": "kits/dispatch/destination-matrix/INSTALLATION.md",
+      "sha256": "13c22d258d752523bdb85747449dcfef53a8fd52370b798133dd4258bc231379",
+      "gitBlob": "cab03990a0adc8bde4b74e19e80fa2e66d7f9d21",
+      "bytes": 1987
+    },
+    {
+      "path": "kits/dispatch/destination-matrix/TROUBLESHOOTING.md",
+      "sha256": "d020cb20c4931a2d4546d1ded4a0d00b7489cf240f6bf1579df0679357645a26",
+      "gitBlob": "ddd1c4f591d4b7dbbd4c601bba6c44c1cb58c063",
+      "bytes": 1515
+    },
+    {
+      "path": "kits/dispatch/destination-matrix/WORKED-EXAMPLE.md",
+      "sha256": "a8466c0e6bd4707ecc141fdb5bb99a57a5b3a272796d227afb3bba1cd42aab7a",
+      "gitBlob": "8594eaaba65083b1e6453da6b6a1ca1de72d8502",
+      "bytes": 1967
+    },
+    {
+      "path": "kits/dispatch/dispatch-filter/ACCESSIBILITY.md",
+      "sha256": "12f9bad036ac2ac7bee76152bf7d568e40d344742412c218a7462b16feebd495",
+      "gitBlob": "92c3b51ef8b30ec3aac74d8af6dbd900c57f4e96",
+      "bytes": 1466
+    },
+    {
+      "path": "kits/dispatch/dispatch-filter/API-STATE.md",
+      "sha256": "d37d778b28e3743856190249c34e5537061fe89da6a4e8daf4aae304bbd4353d",
+      "gitBlob": "3f292ab3e846c18194300c6a63591ba758188c68",
+      "bytes": 2344
+    },
+    {
+      "path": "kits/dispatch/dispatch-filter/INSTALLATION.md",
+      "sha256": "5bfbd688d5df3878b5f792c4ea195fe2ae30094659b9dae754249e4158d1a8f0",
+      "gitBlob": "bd97f2bc31b052f4bb44130650fccc63cc0ccf5f",
+      "bytes": 2327
+    },
+    {
+      "path": "kits/dispatch/dispatch-filter/TROUBLESHOOTING.md",
+      "sha256": "4f9c67c9b2c487340ab2c5a64ec43b860d944368faff56e51f400779c3d822c9",
+      "gitBlob": "9e247915886e2fec03815f846320ffd4ec0fd084",
+      "bytes": 1535
+    },
+    {
+      "path": "kits/dispatch/dispatch-filter/WORKED-EXAMPLE.md",
+      "sha256": "f36842a479b7b76bd46e4a3ec3921d697cfe3580f369548edb79f44ac94651ba",
+      "gitBlob": "9a7ad62a1f4c43f6bf69a3a0d3c5d16ec72325c9",
+      "bytes": 1827
+    },
+    {
+      "path": "kits/dispatch/dispatch-window/ACCESSIBILITY.md",
+      "sha256": "6e4faf81b26ccda8a882cea60bfeef2a5730ced71e8e13e170ef1d6208672ab1",
+      "gitBlob": "bad272477e92fc924ba4b15c94d0775214b1b80a",
+      "bytes": 1629
+    },
+    {
+      "path": "kits/dispatch/dispatch-window/API-STATE.md",
+      "sha256": "b9d612b9f872d9006741a8d4480898d75a1f0c85e2289b6de0356e830f3d5f55",
+      "gitBlob": "cd411bff67bd36033e12a15da26ffa3187c57637",
+      "bytes": 2270
+    },
+    {
+      "path": "kits/dispatch/dispatch-window/INSTALLATION.md",
+      "sha256": "5e9cc3ed4f078cbdc58c9d9f227a7695ca24215b69916bf5fdc5c8cb2423963c",
+      "gitBlob": "244c231df5cc3ea30b06ca322942f257894d9cd2",
+      "bytes": 2068
+    },
+    {
+      "path": "kits/dispatch/dispatch-window/TROUBLESHOOTING.md",
+      "sha256": "173980da6662df018cccd29e8e188d10ef0a0368dcfb94b3390f34a46e31b8f4",
+      "gitBlob": "cf979dbc7972b711f23089b8392265ed9b4b21b7",
+      "bytes": 1605
+    },
+    {
+      "path": "kits/dispatch/dispatch-window/WORKED-EXAMPLE.md",
+      "sha256": "8f5a23fa644bcc8ec0472779ad83664e114ad6e606da3a6e980f6f62c9d6ed76",
+      "gitBlob": "0c24a1db8f4831efb571bd6e16af685ded64f116",
+      "bytes": 2132
+    },
+    {
+      "path": "kits/dispatch/label-duplex/ACCESSIBILITY.md",
+      "sha256": "c4411283897cab0210e64d43b6cf2780c41099a49a65c5f07fa0ce33a312f574",
+      "gitBlob": "4cf7d0556be2f7b256c4f7ef61c556e62cd52a60",
+      "bytes": 1431
+    },
+    {
+      "path": "kits/dispatch/label-duplex/API-STATE.md",
+      "sha256": "026ed3853b7292d2192b4df079d576f5105bf705464a138c65b5d81074580594",
+      "gitBlob": "280f3ac49cd7e4af0c5b88ee29d03ed6eca33c7c",
+      "bytes": 1848
+    },
+    {
+      "path": "kits/dispatch/label-duplex/INSTALLATION.md",
+      "sha256": "7f3b58a3ff06c092894757142e208cc40ddb4fc97e0345a09d4910c9de18aff9",
+      "gitBlob": "c8675c5b9cd301892a610ff5359d980cc9dc2f13",
+      "bytes": 1959
+    },
+    {
+      "path": "kits/dispatch/label-duplex/TROUBLESHOOTING.md",
+      "sha256": "e6444898a7b1faa7e40806a9800a6dbb0418a4e0d4179d662d90962f079ad696",
+      "gitBlob": "6372f687866e2b9ade8ee92af6d863edb4456060",
+      "bytes": 1447
+    },
+    {
+      "path": "kits/dispatch/label-duplex/WORKED-EXAMPLE.md",
+      "sha256": "dc091bf23c1c643dc5687822e179417e18ba51469cc7b23acd3cb156dbb3dad1",
+      "gitBlob": "a0255168e738cd005469c23e95364bfb6efa9ec2",
+      "bytes": 1832
+    },
+    {
+      "path": "kits/dispatch/label-format/ACCESSIBILITY.md",
+      "sha256": "ebeaf19f83734f805f39d1cf918e6529147d98dfd389cfb044656243bd1167fe",
+      "gitBlob": "ad0c7d2a099274135e0c6395e4deff6ee0d69266",
+      "bytes": 1546
+    },
+    {
+      "path": "kits/dispatch/label-format/API-STATE.md",
+      "sha256": "0980e6b8a9b4c69c69448431caf93be9deb5947ab0fb12afa3c38f33d284f14f",
+      "gitBlob": "521796a1ae7347eae13868b771e14a2b29b55c3e",
+      "bytes": 2036
+    },
+    {
+      "path": "kits/dispatch/label-format/INSTALLATION.md",
+      "sha256": "ecab3f0c29b97b9c4a105323e54cec0aa7c0e9a7ae8d30ff5b19a2ed52b7cdfa",
+      "gitBlob": "85c8b62ce5f3da8583f4585a9424b30646b90cac",
+      "bytes": 2027
+    },
+    {
+      "path": "kits/dispatch/label-format/TROUBLESHOOTING.md",
+      "sha256": "47844e9f36e5825b77bc0b1251f3404f6d4bb1ba5b03f4d27603f34f037da949",
+      "gitBlob": "08316f29c63b1fe479c29eccb250ab6c2c9f67ba",
+      "bytes": 1558
+    },
+    {
+      "path": "kits/dispatch/label-format/WORKED-EXAMPLE.md",
+      "sha256": "1a4ba26bed6f6962f37011e4c548338fde61006093c17e5c55653bd47da96c31",
+      "gitBlob": "ba2673e8499d73993f3d443457272c4e67e2e056",
+      "bytes": 1977
+    },
+    {
+      "path": "kits/dispatch/parcel-compare/ACCESSIBILITY.md",
+      "sha256": "43e3064ce0784b5dc76dcfc40872b6c1cad836bff09be292c06ce1802a3f14c8",
+      "gitBlob": "046ada8f7d546e18044a4ab98e288b08e09f2a1a",
+      "bytes": 1413
+    },
+    {
+      "path": "kits/dispatch/parcel-compare/API-STATE.md",
+      "sha256": "83cdf358444a89fb2b30756d267236988c1845369d2841a577d6c6294098638a",
+      "gitBlob": "6c7b15053764e395a62072e08622aa40818b9002",
+      "bytes": 2080
+    },
+    {
+      "path": "kits/dispatch/parcel-compare/INSTALLATION.md",
+      "sha256": "338704a734bce64cd2bbc9669f2cd06db1518a6d957367fef210d1dab37b63e9",
+      "gitBlob": "79021eab294d704d13c2cd7d4dc58709824c4159",
+      "bytes": 1974
+    },
+    {
+      "path": "kits/dispatch/parcel-compare/TROUBLESHOOTING.md",
+      "sha256": "15f696fc26df55cfdde315c8b760ba9b29678a9749b4f71bd99cc8f2e01c37b7",
+      "gitBlob": "ee68025b86deaae1ce0337a422cb89789abcf52e",
+      "bytes": 1518
+    },
+    {
+      "path": "kits/dispatch/parcel-compare/WORKED-EXAMPLE.md",
+      "sha256": "dbe2b1b1215b33380f07118aa771eced9e2e75658c30d200c784d528e3461746",
+      "gitBlob": "3f75587cbae9b9a3c50b22568d17543bd4ad26af",
+      "bytes": 1784
+    },
+    {
+      "path": "kits/dispatch/parcel-counter/ACCESSIBILITY.md",
+      "sha256": "81a93c429d2bed073a8c7a50d4af3fe424a7d4571df50317c75b2ea28b91f24d",
+      "gitBlob": "0c06d4bdf6a062cb5e597959845acd6e8ffb8139",
+      "bytes": 1465
+    },
+    {
+      "path": "kits/dispatch/parcel-counter/API-STATE.md",
+      "sha256": "3cff04be67f6f605ada0114e332a56496e03f1c811860c1d116fdc95fff03f3b",
+      "gitBlob": "02193308ada2017016ef15cf1230e710de207503",
+      "bytes": 1904
+    },
+    {
+      "path": "kits/dispatch/parcel-counter/INSTALLATION.md",
+      "sha256": "d4848a0324e935c49845bf5fbb25f490f388487e13fa151f7a5ba0a59b38bdd3",
+      "gitBlob": "0c2c3503687804ba996bb3dc49b3b749f5578721",
+      "bytes": 1985
+    },
+    {
+      "path": "kits/dispatch/parcel-counter/TROUBLESHOOTING.md",
+      "sha256": "fa46026bc7c89681a29d95b81b7122d2d8e5617adcea6124cdb7ccf2f2f19e07",
+      "gitBlob": "85f74e42585b58ac70f4160409ddc04cd512ec65",
+      "bytes": 1558
+    },
+    {
+      "path": "kits/dispatch/parcel-counter/WORKED-EXAMPLE.md",
+      "sha256": "23cde7a4d5a3fd23b3d38205713dcb445b26b9bdd988eaa2b336e95fa3c0c7bb",
+      "gitBlob": "dabc5578d34c18c170ee964af42abf87cf573882",
+      "bytes": 1850
+    },
+    {
+      "path": "kits/dispatch/parcel-dimensions/ACCESSIBILITY.md",
+      "sha256": "552c06e4dcaf0811381204a036665173d5e3d0f3cf7102afa59cccf6c51296a9",
+      "gitBlob": "a0c66c5ddeaf14b65189413e3f95c8ca712d5fa9",
+      "bytes": 1543
+    },
+    {
+      "path": "kits/dispatch/parcel-dimensions/API-STATE.md",
+      "sha256": "e75ee276283d726b81d8c2e9de233c1f937a2baf05975dfb0ab95eacd04bf81d",
+      "gitBlob": "a9ae6db47a93c12a59617ff5b8f09042a777ac3b",
+      "bytes": 2005
+    },
+    {
+      "path": "kits/dispatch/parcel-dimensions/INSTALLATION.md",
+      "sha256": "3edfcf5368e6a4683e6589da0d8d71f122d7942cb05606a30b7a465821ceefea",
+      "gitBlob": "5587cb6037c871409b0ac41ff9abb286ef061ea3",
+      "bytes": 2064
+    },
+    {
+      "path": "kits/dispatch/parcel-dimensions/TROUBLESHOOTING.md",
+      "sha256": "7d41bbc4f184b1772d54d75db2b52d4998a753ee071bae277749cb5d6ddfd1c4",
+      "gitBlob": "1b4e9173b21189c770761b3bfef4f1d57e19e5aa",
+      "bytes": 1570
+    },
+    {
+      "path": "kits/dispatch/parcel-dimensions/WORKED-EXAMPLE.md",
+      "sha256": "7fe5758794c35c2e0b4a23ac4cdfcbcfe4613700900ae7eae7b4fac4991de7aa",
+      "gitBlob": "312804e861c56cc95a5c25fb762909a91911b1f6",
+      "bytes": 1985
+    },
+    {
+      "path": "kits/dispatch/pickup-queue/ACCESSIBILITY.md",
+      "sha256": "199dcac0cacc1b7736267cf0d809290dd9a8ec28f9ce497c04fa8b1bdeda74f8",
+      "gitBlob": "6178371e0e848f3f1a4b65b7ab599697ced66fa1",
+      "bytes": 1542
+    },
+    {
+      "path": "kits/dispatch/pickup-queue/API-STATE.md",
+      "sha256": "29167bdd76b05e274c43af14c326c8565bf4472dd0216c94595c0d3a55459d2c",
+      "gitBlob": "a4687acf41265837b0cfceac802744b7fd91200c",
+      "bytes": 2215
+    },
+    {
+      "path": "kits/dispatch/pickup-queue/INSTALLATION.md",
+      "sha256": "8b4f57425ccc3bcfa5140f9435f6c9fc35048127c6e2c8c7d46a3453c019a720",
+      "gitBlob": "f9de11cd6760b7bc8a1d3f18cdeb8912e173c3c3",
+      "bytes": 2010
+    },
+    {
+      "path": "kits/dispatch/pickup-queue/TROUBLESHOOTING.md",
+      "sha256": "060fb29f9326e97524f8431ffb9c2b72c71df991c2116ffd8d7026cd5713d361",
+      "gitBlob": "3b2abe5b82c13b68492b4111ea2e633932f2532b",
+      "bytes": 1576
+    },
+    {
+      "path": "kits/dispatch/pickup-queue/WORKED-EXAMPLE.md",
+      "sha256": "4fb3522cd5ac8af5f9e81fac67be8c70f2dcd6b6f77ca2939fe7b074acaf8a0e",
+      "gitBlob": "959d2db3f6a4cd9379f8a56c8ac48f9328da6b63",
+      "bytes": 1998
+    },
+    {
+      "path": "kits/dispatch/route-legend/ACCESSIBILITY.md",
+      "sha256": "89ff035013ac1c252a9fdbae0f80b54b92e9a8238d4d753c364dfd0cdf579ba9",
+      "gitBlob": "79e394237f62d70b9bb589b575868e46d2ebdeca",
+      "bytes": 1476
+    },
+    {
+      "path": "kits/dispatch/route-legend/API-STATE.md",
+      "sha256": "c27712efc1cca52decf7137b21bbe888780119328a96e5bcea1cd07e6edfb9c3",
+      "gitBlob": "461243589f3a7636f56267fb0abf18616165378e",
+      "bytes": 1889
+    },
+    {
+      "path": "kits/dispatch/route-legend/INSTALLATION.md",
+      "sha256": "4514c4895941746a79bfe35b8ea839e3cbc0c3549fce07dafbe50d980b4b9ff2",
+      "gitBlob": "3f5f19b9e9e21e81bae66bb6c79930698add2d10",
+      "bytes": 1954
+    },
+    {
+      "path": "kits/dispatch/route-legend/TROUBLESHOOTING.md",
+      "sha256": "b1f4ce0b96fd91b32deae2dd15f203d1b8e87e05ac7ea7d92f88148a2a8646c7",
+      "gitBlob": "436d6cafe70765c258eae04f9eed66065f8381bb",
+      "bytes": 1528
+    },
+    {
+      "path": "kits/dispatch/route-legend/WORKED-EXAMPLE.md",
+      "sha256": "83acd8ff14a2d28fc25db7066d6c4a58cacb72b9c2809dfa09725667de3d8260",
+      "gitBlob": "5c5387d92cc574469800e52fd7327eff6579440d",
+      "bytes": 1889
+    },
+    {
+      "path": "kits/dispatch/route-map/ACCESSIBILITY.md",
+      "sha256": "5a9725b334184555e338ae6d7a3842a7a861f9368dddf01be5964889b9201c97",
+      "gitBlob": "7ec1377e50f3b8b817de1d2f7cc4c90d7d9c33a4",
+      "bytes": 1603
+    },
+    {
+      "path": "kits/dispatch/route-map/API-STATE.md",
+      "sha256": "7ba1b18b92502cfd5537d9c1995ba52822d85e41acc20f82fb544f6cab6e5ead",
+      "gitBlob": "95c15c14c100f32b818239991f4e6fe5b3a65b80",
+      "bytes": 2112
+    },
+    {
+      "path": "kits/dispatch/route-map/INSTALLATION.md",
+      "sha256": "dc8f5728d3ddca015975ac59a24c45b98775d46c9a0b1ad197b4f8bd195d6c0e",
+      "gitBlob": "1b63a8f1ee0a30f71a9db0d629655cd4def2c663",
+      "bytes": 2355
+    },
+    {
+      "path": "kits/dispatch/route-map/TROUBLESHOOTING.md",
+      "sha256": "775a3649347bf6a7286817891f1b61dc3c8f98decacd968e9deb289a9afbcad9",
+      "gitBlob": "a06b350e312cf992a4f8d9125e6e06d71d5bafeb",
+      "bytes": 2649
+    },
+    {
+      "path": "kits/dispatch/route-map/WORKED-EXAMPLE.md",
+      "sha256": "317547b6582c14f16684c51402300f0810358e860de1c6410794e8454047e5ee",
+      "gitBlob": "02527df7e18f96817174f831d26cda57d44163de",
+      "bytes": 2095
+    },
+    {
+      "path": "kits/dispatch/route-sequence/ACCESSIBILITY.md",
+      "sha256": "5f42e95cecb26dbea1b6fc16d8ff8002ad15e7cfbd69bba9fdcffc70e89615be",
+      "gitBlob": "a13aaa136882d69e0dfbba492c990272bdd05c78",
+      "bytes": 1640
+    },
+    {
+      "path": "kits/dispatch/route-sequence/API-STATE.md",
+      "sha256": "9bd9b840b16f0073fbddff780990344394ba47b2ef8207a257fd6a8c4fa1e55c",
+      "gitBlob": "30c5555ee999f9ebcc9327efc5756166d431e8c3",
+      "bytes": 2200
+    },
+    {
+      "path": "kits/dispatch/route-sequence/INSTALLATION.md",
+      "sha256": "133a68f84f19e1675b92098f57235e4fa1cb0fe3a03d338e872c4eff3ff46542",
+      "gitBlob": "14d9b292b9ce221f722884602b521d869d134ed9",
+      "bytes": 2065
+    },
+    {
+      "path": "kits/dispatch/route-sequence/TROUBLESHOOTING.md",
+      "sha256": "d3a55d5ac7add61d51f6ce64a9e89351e376858fe004a3f0d027224b76a3de58",
+      "gitBlob": "de8558a3a18a8b7fb7845898e7589cdbc3725a34",
+      "bytes": 1577
+    },
+    {
+      "path": "kits/dispatch/route-sequence/WORKED-EXAMPLE.md",
+      "sha256": "6edee21ba1ebff51617ee240366801f4feff15eb2ac1ead9a82108e0d0eca12a",
+      "gitBlob": "edfa7f35f7ac8ad76b30a169e132cf119e5b5e3e",
+      "bytes": 2143
+    },
+    {
+      "path": "kits/dispatch/sortable-dispatch-table/ACCESSIBILITY.md",
+      "sha256": "61e18068b9f3dde64ccd4ba8f71f373485ff876d807066fb46b7b1ab857635d8",
+      "gitBlob": "fe5ed8a9bd9dd51101bdceb864135bca81d223bb",
+      "bytes": 1541
+    },
+    {
+      "path": "kits/dispatch/sortable-dispatch-table/API-STATE.md",
+      "sha256": "cbefb97e7cd95fc1dee66857fccee7408af716f9c215e11c140b3ea8127d6a92",
+      "gitBlob": "92d12b53f6a7297f2fc222fc03d40ec627c62b3f",
+      "bytes": 2141
+    },
+    {
+      "path": "kits/dispatch/sortable-dispatch-table/INSTALLATION.md",
+      "sha256": "f1527c254d91266661e5cbee6c2c74ca1a505152e5aacbb59b2df8f9420c4cd7",
+      "gitBlob": "ae977a4efa3a7497ab05547cdd55c5122e4eb059",
+      "bytes": 2071
+    },
+    {
+      "path": "kits/dispatch/sortable-dispatch-table/TROUBLESHOOTING.md",
+      "sha256": "c9b862150271940df351802375caa1ebfd6466d9c81dc5cc209a0e81085c6278",
+      "gitBlob": "3f158d9ec3589b1ca18c8a50d2cd620309d58294",
+      "bytes": 1624
+    },
+    {
+      "path": "kits/dispatch/sortable-dispatch-table/WORKED-EXAMPLE.md",
+      "sha256": "cff812588c837947d839ef92ec3c9d92947c52d4191fad5f150f660b505006d5",
+      "gitBlob": "97ecd48257b3f4c5ae6a2e78e900d7792ad44552",
+      "bytes": 1969
+    },
+    {
+      "path": "kits/dispatch/timeline-range/ACCESSIBILITY.md",
+      "sha256": "cbc25a95aa5e4ad5c3120d189340461ef86083b88742f3bf3ee32d777a8d08b8",
+      "gitBlob": "f14500bf0c289749f64d14733ed125f8f9434882",
+      "bytes": 1572
+    },
+    {
+      "path": "kits/dispatch/timeline-range/API-STATE.md",
+      "sha256": "82ae862dbb4631caf4127b9cdaa528df52d49e58c08987ede5f4a9537aeef485",
+      "gitBlob": "766c2beb31253d07a944f9843251afb74d63f1cc",
+      "bytes": 2117
+    },
+    {
+      "path": "kits/dispatch/timeline-range/INSTALLATION.md",
+      "sha256": "4d0bdfd338f41bf5001deabd03e91ef70ad3836ef57746034c20c9c1ea9cc0b6",
+      "gitBlob": "48bff5a23cec8a2d0a17c90cef308058520dec82",
+      "bytes": 2045
+    },
+    {
+      "path": "kits/dispatch/timeline-range/TROUBLESHOOTING.md",
+      "sha256": "8312ae0b0e721a2c97b1bd7cda9cb966e1a1c64109fefeb9c1765da2742fca7b",
+      "gitBlob": "b884ca7846700b0a2043d7a36015e015f8efd93f",
+      "bytes": 1573
+    },
+    {
+      "path": "kits/dispatch/timeline-range/WORKED-EXAMPLE.md",
+      "sha256": "091692f4ba79aa21789ccf5c3f242c2d3f13934a1c47d5a96040a0347d00aa09",
+      "gitBlob": "48868645d1c4321126d49c3d6687fe722492a71e",
+      "bytes": 1993
+    },
+    {
+      "path": "kits/dispatch/weight-bands/ACCESSIBILITY.md",
+      "sha256": "a0fdf7f6f3390d935a4c83a06b9090d22427adc5dbe740fbff6b03cdf734ea08",
+      "gitBlob": "d8bf4cdbb620d1f746d05fc1c655474c17f1bd83",
+      "bytes": 1548
+    },
+    {
+      "path": "kits/dispatch/weight-bands/API-STATE.md",
+      "sha256": "59b5455ac79c567e27f3a01d4cc673dc40a13ff23b92213c16f4ba58b90c368c",
+      "gitBlob": "fa67c7995d11c982c938ab9a4fa47675c657136d",
+      "bytes": 1987
+    },
+    {
+      "path": "kits/dispatch/weight-bands/INSTALLATION.md",
+      "sha256": "7487f2511a46a82351f266e48ec16e323f7dce805a1260585fa0d4eb28ce0343",
+      "gitBlob": "8401f6372ddf0fdedf29de919e16b850c49aebba",
+      "bytes": 2037
+    },
+    {
+      "path": "kits/dispatch/weight-bands/TROUBLESHOOTING.md",
+      "sha256": "9782dabc47c9bf3ed961dedf43577d6e68a210d38e35fd67f387056b1535d3cc",
+      "gitBlob": "f4b4d411037ff2fde1019887d5455ddf5440d057",
+      "bytes": 1524
+    },
+    {
+      "path": "kits/dispatch/weight-bands/WORKED-EXAMPLE.md",
+      "sha256": "c4bbab21e800db1ed4fd73f306e24c3edc32ddef94d6af9a84ec5b772fa6ca76",
+      "gitBlob": "1f918366821495a3ff9920d3f575dbc07f9b23ba",
+      "bytes": 1973
+    },
+    {
+      "path": "kits/planning/appointment-choice/ACCESSIBILITY.md",
+      "sha256": "2b2d78735408bf69c6d8d19e5706c5702330f16cfc12da8c38c8c7c7a2761807",
+      "gitBlob": "c3e5eb2d459fbf7b6b57f662a29567bfc5e258dc",
+      "bytes": 1488
+    },
+    {
+      "path": "kits/planning/appointment-choice/API-STATE.md",
+      "sha256": "c901e61f0cfa84a317f16b7a7a74442e867c16dcb19b700b1799966a05016ca5",
+      "gitBlob": "6ad441c1d709d4ccdc58a3cf132fd40d20477666",
+      "bytes": 2024
+    },
+    {
+      "path": "kits/planning/appointment-choice/INSTALLATION.md",
+      "sha256": "966628dc5636248a318330a195a705c46c499a15ac752fa3e0b1d9d5287af846",
+      "gitBlob": "5919b2f8f11864cc86a5e2934a2ebbdec98aa73a",
+      "bytes": 2003
+    },
+    {
+      "path": "kits/planning/appointment-choice/TROUBLESHOOTING.md",
+      "sha256": "0fb5b0df8bf89dcf614c46e4a7f2529203d40d7c237cf3d6e6896d4d1eee6526",
+      "gitBlob": "608fa06b2f95ac950f5e5173cb2bee94afc9b6aa",
+      "bytes": 1542
+    },
+    {
+      "path": "kits/planning/appointment-choice/WORKED-EXAMPLE.md",
+      "sha256": "124e2f44c0e4acedadc82fc42b0c8d7216dbcadecd62632329c60c1fd76f4434",
+      "gitBlob": "47bc723424442d9fd97bbc3a87f940ff33f2c1db",
+      "bytes": 1902
+    },
+    {
+      "path": "kits/planning/atelier-budget/ACCESSIBILITY.md",
+      "sha256": "ca014176fb42b762c2cbcc6aa0e2d2a4d3223e40b8ef591b3441e9f8de195bea",
+      "gitBlob": "7504223f12c46902f9c769dcf1e92a7c201e683c",
+      "bytes": 1553
+    },
+    {
+      "path": "kits/planning/atelier-budget/API-STATE.md",
+      "sha256": "0d003686e4949e6ea8fc7d8f58cd219422ffcfe4844541e4e49b6fe334d55cd2",
+      "gitBlob": "6d1eee78a5d59c8c3b10eb83a65bd28764095621",
+      "bytes": 2165
+    },
+    {
+      "path": "kits/planning/atelier-budget/INSTALLATION.md",
+      "sha256": "3033ebb36295a62d1727d3c574bd5da3fbfbb7a2644cdc80f79d47681470dc3d",
+      "gitBlob": "f1bc1edaba11499238af2b82420e7b110acb8d69",
+      "bytes": 2040
+    },
+    {
+      "path": "kits/planning/atelier-budget/TROUBLESHOOTING.md",
+      "sha256": "c52516a44127de8f361585c48e7d351ece9f3e058206f064309737352cb77a8c",
+      "gitBlob": "940456e692738fe484bcd64cdaeaff9e0717a63c",
+      "bytes": 1536
+    },
+    {
+      "path": "kits/planning/atelier-budget/WORKED-EXAMPLE.md",
+      "sha256": "84c3060582f2adb408d3c2ffd704a27c2c7aab7b5cf6c87a885038a30dbe8e0f",
+      "gitBlob": "c45e64c1a4c4131e5387a0e94ec22ee910d26cd0",
+      "bytes": 1924
+    },
+    {
+      "path": "kits/planning/date-range/ACCESSIBILITY.md",
+      "sha256": "91433ccb1cf7a9fc99c95beb4e27a8c7fbe1d9e18efca483334fd384f8a8cc04",
+      "gitBlob": "903420768aaad6ef8a834a320bd7941c8610c756",
+      "bytes": 1594
+    },
+    {
+      "path": "kits/planning/date-range/API-STATE.md",
+      "sha256": "9fa4e16b2b0df400bcf1c721b717efca278efb5669ed28832a49703b15fd1c6e",
+      "gitBlob": "ef3c4e9b561285e8d941f57bdf889e6994365bfc",
+      "bytes": 2092
+    },
+    {
+      "path": "kits/planning/date-range/INSTALLATION.md",
+      "sha256": "1adba1022abc7345159938aab07c6cc6a2aa0d24d6fcf074b42376ab18ba97b2",
+      "gitBlob": "c2110def0ebc763d3e36297f825578a050b9d401",
+      "bytes": 2007
+    },
+    {
+      "path": "kits/planning/date-range/TROUBLESHOOTING.md",
+      "sha256": "666c81269bd797c82b36e6bcce198a3947ee4c200046d7222079adb8377a2a0e",
+      "gitBlob": "4c45f3ca958e1a69e094446c48d96dc91d3ebb67",
+      "bytes": 1531
+    },
+    {
+      "path": "kits/planning/date-range/WORKED-EXAMPLE.md",
+      "sha256": "2e69c329ec5d6554a8bb58b6a63022d0b9ada82d3e9df8946297e6c890987190",
+      "gitBlob": "da88c4c6631d5054735b57124531237554016921",
+      "bytes": 2027
+    },
+    {
+      "path": "kits/planning/day-schedule/ACCESSIBILITY.md",
+      "sha256": "9e1093239c4c4bc1a90309b65c49fc20d0da6d2718c33fe145b216a80a665e4e",
+      "gitBlob": "cc75f8dbd374541bfe643c6905b29d855f567da8",
+      "bytes": 1563
+    },
+    {
+      "path": "kits/planning/day-schedule/API-STATE.md",
+      "sha256": "87c1140fa637cda1bcd5dbe277312f4c699d7b3db92386b6afc2451d558c5b6d",
+      "gitBlob": "cdc2e3bf72f389edd5f92ff4e9ef794541544859",
+      "bytes": 2295
+    },
+    {
+      "path": "kits/planning/day-schedule/INSTALLATION.md",
+      "sha256": "c0c63b52c24f2b2883cb79927298605eeac21d27871d78e809471371aab2b2a6",
+      "gitBlob": "b0d2e409d26e3122109cc86321eb022d41d4e314",
+      "bytes": 2035
+    },
+    {
+      "path": "kits/planning/day-schedule/TROUBLESHOOTING.md",
+      "sha256": "97cc50701bb62d890c5db2d8aca4a22c267a8e43a48c903cbf75cfcdf01fdf6b",
+      "gitBlob": "3d8aa5c9ada692fcb241cfb0a87f5db9c94f855a",
+      "bytes": 1593
+    },
+    {
+      "path": "kits/planning/day-schedule/WORKED-EXAMPLE.md",
+      "sha256": "31104cbab486974257ee518c15a3eb6afcc56b81042d1d63bec5db058d9b4f59",
+      "gitBlob": "2d72eb7a69ed971b4c447a6cbe4f44270c9110e3",
+      "bytes": 1980
+    },
+    {
+      "path": "kits/planning/deadline-sorter/ACCESSIBILITY.md",
+      "sha256": "2defa7e2d4f5d36e505f37878c41cf78948b85c11e01b0b488b107106950cead",
+      "gitBlob": "5d0993781c398d26fcc3c487b6689238af431cfe",
+      "bytes": 1452
+    },
+    {
+      "path": "kits/planning/deadline-sorter/API-STATE.md",
+      "sha256": "1c05091e2f7f5ae4f99f47a5aecd0677e1b4ab979ebeb87be85744867d3282c4",
+      "gitBlob": "f3efa05f65c2bc59661ccbf8f074a8520c7d6cca",
+      "bytes": 1925
+    },
+    {
+      "path": "kits/planning/deadline-sorter/INSTALLATION.md",
+      "sha256": "a187f5fc44e6c2e8874e9c06dea1e3891ebd0189c7c07f21a380da0ee3a0de31",
+      "gitBlob": "ee474bf17a25d412a28c1e8b681e669260ed4954",
+      "bytes": 1988
+    },
+    {
+      "path": "kits/planning/deadline-sorter/TROUBLESHOOTING.md",
+      "sha256": "87d787df824aa060f622a920a495240c75c073a79e3d65ce38cb3fa0c7b17442",
+      "gitBlob": "06b17eb3bfb838f58bced694c36b6b6806b90d52",
+      "bytes": 1525
+    },
+    {
+      "path": "kits/planning/deadline-sorter/WORKED-EXAMPLE.md",
+      "sha256": "36f8c683bbdfd6b76cbdc4d8859a005047e54b0c816467b7d32471c46c2a2812",
+      "gitBlob": "73cffc437d9783f7c42584ff64f361cc696a1d12",
+      "bytes": 1823
+    },
+    {
+      "path": "kits/planning/inventory-editor/ACCESSIBILITY.md",
+      "sha256": "c6deba8a890051452c16cc67390c88a1152bed78ddf2a39bf704a39bce6a56f1",
+      "gitBlob": "410544fe4606da41336479f8a2823b5070a533b2",
+      "bytes": 1581
+    },
+    {
+      "path": "kits/planning/inventory-editor/API-STATE.md",
+      "sha256": "b17b45e099a286353ded74b33612cdfc9e08bc96410cce080b51130019ff10b8",
+      "gitBlob": "4ec0222440b4d59277a056f59ef4f19d4aba2ec3",
+      "bytes": 2221
+    },
+    {
+      "path": "kits/planning/inventory-editor/INSTALLATION.md",
+      "sha256": "7b16deeb00b7cc317488c8cc60c897356cd180dda839b7b14ba4846aec93a1d2",
+      "gitBlob": "6602f23151b38da38edbb19dac8aef20403d61e3",
+      "bytes": 2074
+    },
+    {
+      "path": "kits/planning/inventory-editor/TROUBLESHOOTING.md",
+      "sha256": "c63965a8a4be778d8a9ebe6eb4fc5d55929b7d53923f401c9701583be071b5bb",
+      "gitBlob": "2944666cf8a74d605daf3fb10dfacccfb461c11b",
+      "bytes": 1606
+    },
+    {
+      "path": "kits/planning/inventory-editor/WORKED-EXAMPLE.md",
+      "sha256": "224122e5d6043dfea6f2c07c996908e2644ff3e69c738ccbed5a18b6346608c2",
+      "gitBlob": "9cb2269922f0444e7e931389e3dad78735b89ecb",
+      "bytes": 2031
+    },
+    {
+      "path": "kits/planning/overlap-checker/ACCESSIBILITY.md",
+      "sha256": "ec5a8b767a82fce47dda0e4b36eb9f419a4de5d4b434729a2df721011d34da1a",
+      "gitBlob": "e8db0df9dce9df74ffb13ac88af2aafc648c8916",
+      "bytes": 1579
+    },
+    {
+      "path": "kits/planning/overlap-checker/API-STATE.md",
+      "sha256": "9227c0b16ff7836e197ae18c5ba670bac4620d1bce5b3f0a8fdfe89ec52235ea",
+      "gitBlob": "d69d9e255ffbd19dddcc75d62ca73be4b09665c7",
+      "bytes": 2161
+    },
+    {
+      "path": "kits/planning/overlap-checker/INSTALLATION.md",
+      "sha256": "b4326d1ce657e5239f0d948be46601040afa4dabcd076cbd12173ba6443b2fed",
+      "gitBlob": "309ef28f4b8148f601207d28ed36a52c4bed75a2",
+      "bytes": 2062
+    },
+    {
+      "path": "kits/planning/overlap-checker/TROUBLESHOOTING.md",
+      "sha256": "dcc011b0ef10af995aa0e348accbb2d2feac9f03a54905bfc3e7f0c52b7784f4",
+      "gitBlob": "adaf50a98aeb657eae3234937bfd1ae2a3c1fd00",
+      "bytes": 1552
+    },
+    {
+      "path": "kits/planning/overlap-checker/WORKED-EXAMPLE.md",
+      "sha256": "7eff4623ff5f82a2eb28c193185bfeb74a86c1f9ac2d6f9cc6034079b5fbc076",
+      "gitBlob": "c63cc2c09d29aefc09115e7d4f0898e79a3e26ac",
+      "bytes": 2019
+    },
+    {
+      "path": "kits/planning/planning-summary/ACCESSIBILITY.md",
+      "sha256": "0fad74dc1028216773f4a8263ec474546c1ad2fbd038ea4104666f398eb6e2d9",
+      "gitBlob": "366bc18f10abf6cffb55b8a4f2ad928df0c161eb",
+      "bytes": 1422
+    },
+    {
+      "path": "kits/planning/planning-summary/API-STATE.md",
+      "sha256": "e3aa59831d7964079aea717572e26a9fb07d20889663e8c9f85a02a3bfa32030",
+      "gitBlob": "29656239dab658d7747a25042d77f6b3b2f98317",
+      "bytes": 1980
+    },
+    {
+      "path": "kits/planning/planning-summary/INSTALLATION.md",
+      "sha256": "8120396e0c36894ea4f581a09c315b8c4a940fc73f3a959c4cbcd7488faa5477",
+      "gitBlob": "d2ed0345ab734fcc272b65717564d07858b3bd29",
+      "bytes": 1971
+    },
+    {
+      "path": "kits/planning/planning-summary/TROUBLESHOOTING.md",
+      "sha256": "2dd589a4136c87f1ca374e4ff4beee3c02064294ef49cc6968fff7fea086b646",
+      "gitBlob": "7133d359954233bb5ef6488e7f23f81f3a03d414",
+      "bytes": 1447
+    },
+    {
+      "path": "kits/planning/planning-summary/WORKED-EXAMPLE.md",
+      "sha256": "918a767db3607676139b10d0647b6da16da33321c452225cb7cf1d3375d663e6",
+      "gitBlob": "565260dc676c946f3ed65fc5e123ce757de287a0",
+      "bytes": 1761
+    },
+    {
+      "path": "kits/planning/progress-compare/ACCESSIBILITY.md",
+      "sha256": "517c721e4f040edabaaf6343a725e6ed911790c08ffd5981e5239551998ffb71",
+      "gitBlob": "59971192cc26c80d73ea61286e40f96d81c375ee",
+      "bytes": 1446
+    },
+    {
+      "path": "kits/planning/progress-compare/API-STATE.md",
+      "sha256": "223560b0312831fa9c8150b1fd222628f0ee3719e11b11ec3af9ff555c494e51",
+      "gitBlob": "61fa665b0fd6d65c459619f01debea284c53a968",
+      "bytes": 2044
+    },
+    {
+      "path": "kits/planning/progress-compare/INSTALLATION.md",
+      "sha256": "3059afcd7b3e32e9e6cf7cfd40ebbd083bc2ec686616fbb9cacc45eb4788c01a",
+      "gitBlob": "00dfec75909e5bfa69872714cd0864e92ca71985",
+      "bytes": 2004
+    },
+    {
+      "path": "kits/planning/progress-compare/TROUBLESHOOTING.md",
+      "sha256": "077ee79c87f554360b9b30713af7f2730b9bbb157526566ce2c798eb601c18ba",
+      "gitBlob": "9ef449b1a865650e103b1c626df8e5c89b298109",
+      "bytes": 1526
+    },
+    {
+      "path": "kits/planning/progress-compare/WORKED-EXAMPLE.md",
+      "sha256": "527eacd96ac3eb1fcb698701fd4685a4a10345a2f7c7d5561942a334018ae9ed",
+      "gitBlob": "c4d25f287afa24ecc21af1158f65c2c6abfdfdbf",
+      "bytes": 1832
+    },
+    {
+      "path": "kits/planning/resource-assignment/ACCESSIBILITY.md",
+      "sha256": "25376c5db545c3955546abe0afe739fd33a89fc7545012b6647f225bfa16b8bb",
+      "gitBlob": "be5dd3f22fe84f88a93361799314ed42d8463a77",
+      "bytes": 1592
+    },
+    {
+      "path": "kits/planning/resource-assignment/API-STATE.md",
+      "sha256": "59d1eaac97648f9b28ef6f23c8fcc38e9aee157384b8cebfcb22f712e7efc8ef",
+      "gitBlob": "97a3cd6faba618151497b9ab189fd2cea06adcef",
+      "bytes": 2471
+    },
+    {
+      "path": "kits/planning/resource-assignment/INSTALLATION.md",
+      "sha256": "f843a3006c92c673f4ea10789ec385fcc849739d8b878409ac9fe8cfef2f53b4",
+      "gitBlob": "09bb22836ae4294d673da223fb7cd5f4b310bb6e",
+      "bytes": 2094
+    },
+    {
+      "path": "kits/planning/resource-assignment/TROUBLESHOOTING.md",
+      "sha256": "9f733a197eb0f3ddefc346e780299bc2272aa05138abe0576b1c0253b60ab85e",
+      "gitBlob": "34d7e0b1b0e4cbb6715d5c809ccfaa6ed3690c20",
+      "bytes": 1676
+    },
+    {
+      "path": "kits/planning/resource-assignment/WORKED-EXAMPLE.md",
+      "sha256": "be58fd94c462aebf22c8b85ced9a0f6c0565dc53aff9b02d5a50302efae835b9",
+      "gitBlob": "75491b1468c31bfcb31ce9694c5d6fcf242b9738",
+      "bytes": 2094
+    },
+    {
+      "path": "kits/planning/stage-history/ACCESSIBILITY.md",
+      "sha256": "501264467206a237a5f4f4a185cb3ee6fc9cb54844f5d3883973465891ff967c",
+      "gitBlob": "3ae5c6577af7fcece323707f97c63a454b3aff14",
+      "bytes": 1530
+    },
+    {
+      "path": "kits/planning/stage-history/API-STATE.md",
+      "sha256": "2a11fee2593d7e0e2edc7a690e34c21679c2bd498a5a9aca1d0f755397156648",
+      "gitBlob": "0bf34dff64a1915f77e3611c992534fd8c679abc",
+      "bytes": 2140
+    },
+    {
+      "path": "kits/planning/stage-history/INSTALLATION.md",
+      "sha256": "43e504cad7ffd249832183735a8991d5dcbdcdb6416fc613eb7ec8321ad079d6",
+      "gitBlob": "be2fd201c438e3aad09671687e58c59af03fa0ba",
+      "bytes": 2029
+    },
+    {
+      "path": "kits/planning/stage-history/TROUBLESHOOTING.md",
+      "sha256": "3bde51ace88d33dd8a179fdd8c383dba9eb4344ef8f1dfe79129d0b2857a1b1b",
+      "gitBlob": "9b490352fadc1600aef730ce6e3705f2045c2bd0",
+      "bytes": 1536
+    },
+    {
+      "path": "kits/planning/stage-history/WORKED-EXAMPLE.md",
+      "sha256": "8d7bc8961d053f17935666851f21c374ef360562b3206360ee96839c05778305",
+      "gitBlob": "242ef15363be11f0cc7c6f4ed85c512cd104edd6",
+      "bytes": 1967
+    },
+    {
+      "path": "kits/planning/task-notes/ACCESSIBILITY.md",
+      "sha256": "6953cefce75479437a248372a967c89c70f541bdbd07acaa03778a4ae3836959",
+      "gitBlob": "81f4b4dc9ae6c429a11f1bf5402621260f35704c",
+      "bytes": 1441
+    },
+    {
+      "path": "kits/planning/task-notes/API-STATE.md",
+      "sha256": "74966f0fa8a97690653d180cb7a5e1ebd1cffd91cacf952c2aa65de69e08e9eb",
+      "gitBlob": "52691edf9eff8ee08cecae1880b2f855fba367df",
+      "bytes": 1932
+    },
+    {
+      "path": "kits/planning/task-notes/INSTALLATION.md",
+      "sha256": "c6aa2f5fbef375a7e2692884e8b8bf183118769d5d95cfb36e707ea616b9f2f8",
+      "gitBlob": "b1f5605613836df30901e5026821eb920077b149",
+      "bytes": 1915
+    },
+    {
+      "path": "kits/planning/task-notes/TROUBLESHOOTING.md",
+      "sha256": "9f40ab56dab764d5d91cff41aa72f49fba0869f75b0141180b0943d3848f4582",
+      "gitBlob": "bdc77b28ad339ede525ce9947f62dd9c2bff1278",
+      "bytes": 1510
+    },
+    {
+      "path": "kits/planning/task-notes/WORKED-EXAMPLE.md",
+      "sha256": "1de85a5859ea90641bda0ed0da39066dfccb98241d3190d71958d2d2b8aabbc6",
+      "gitBlob": "3d5ad195dc07d6a88ef64bed1f2b38efae7766d0",
+      "bytes": 1926
+    },
+    {
+      "path": "kits/planning/task-priority/ACCESSIBILITY.md",
+      "sha256": "6309d1196398d533dc99d536b42196ae2cb7b2064c1041ccb78bfdb36dc126c6",
+      "gitBlob": "ebd53b77810a84deb4fbbff44714a8711bca0473",
+      "bytes": 1478
+    },
+    {
+      "path": "kits/planning/task-priority/API-STATE.md",
+      "sha256": "ef19963978dc1e4707f1209626762c623544ddab7921f992fa62e92de0ed6ecb",
+      "gitBlob": "1b47bc0b82d5ea165e78f2852aabf95c873cae4a",
+      "bytes": 1869
+    },
+    {
+      "path": "kits/planning/task-priority/INSTALLATION.md",
+      "sha256": "817d08cec9a67863b984b4e1b4c5064b1c1e2ea4724bcc4dd873d3cb9b85c30a",
+      "gitBlob": "c3fa880d70283d8a366ea8b66def6e506f3ef0bd",
+      "bytes": 1986
+    },
+    {
+      "path": "kits/planning/task-priority/TROUBLESHOOTING.md",
+      "sha256": "03f132c77fb74e70f1f2013e0cae914f4c020d2b18522512f3c87f04406e9107",
+      "gitBlob": "77de2e0d0e866b0d28bb58d3fc2689c9e6fde2ca",
+      "bytes": 1492
+    },
+    {
+      "path": "kits/planning/task-priority/WORKED-EXAMPLE.md",
+      "sha256": "1778f040507b32cdaf4a1b92650f0a5efafc089f3f1cab266101071e6c96e269",
+      "gitBlob": "b0be8aeaf23ec4e776644c758c780c66860d47ca",
+      "bytes": 1842
+    },
+    {
+      "path": "kits/planning/weekly-goal/ACCESSIBILITY.md",
+      "sha256": "17336980d76b53a0ac78569d3f88db1607f4264488a96e6776172e7e2584842a",
+      "gitBlob": "aff7666b2bcf032551e6bfa27e62053241524502",
+      "bytes": 1457
+    },
+    {
+      "path": "kits/planning/weekly-goal/API-STATE.md",
+      "sha256": "e24eb43e03d96943f62940a2ff359d556fd5fa61e4087dc5c59853405e6ff4f2",
+      "gitBlob": "e094e1ac95be27fe0137eef35c1ea1516b15f866",
+      "bytes": 1796
+    },
+    {
+      "path": "kits/planning/weekly-goal/INSTALLATION.md",
+      "sha256": "132f17a7c6e63620e66c7a0194d9773d07b602617ec27e24b97db4500b1af8d8",
+      "gitBlob": "21dc6b55be16690a3f630eff7b7901eadb119d98",
+      "bytes": 1937
+    },
+    {
+      "path": "kits/planning/weekly-goal/TROUBLESHOOTING.md",
+      "sha256": "0ff6bfce753bd1ab026c830949d81c359596325ddc5b6de63a609c493b8a2ff8",
+      "gitBlob": "c5297056991ba6aec915cd526673948dddbdc747",
+      "bytes": 1535
+    },
+    {
+      "path": "kits/planning/weekly-goal/WORKED-EXAMPLE.md",
+      "sha256": "6ada1e2362c72f5d2799880e8210637489a295438ea29d95b77bff70d69671e7",
+      "gitBlob": "89de28b2ea1e31734bb4cb939c72042a0c0494ac",
+      "bytes": 1850
+    },
+    {
+      "path": "kits/planning/workload-gauge/ACCESSIBILITY.md",
+      "sha256": "a0e5e24eccb9fead939df522e93b5685b91561ba64c97949fe7279ae7f89ebc9",
+      "gitBlob": "ff32a6d1a5f4528efbb3fd5da6de88f32e1516db",
+      "bytes": 1439
+    },
+    {
+      "path": "kits/planning/workload-gauge/API-STATE.md",
+      "sha256": "9fd3fd7360614ea28d6be8fa482f079c7b3bcf1696bafaf01722d095870d359d",
+      "gitBlob": "d4679d99026959d06cd02ee0f8bf9f7c6efa9d9a",
+      "bytes": 1912
+    },
+    {
+      "path": "kits/planning/workload-gauge/INSTALLATION.md",
+      "sha256": "452179453d53945b713a4fc888b8117df496c68c1264aa378bc1e1eeb2c15f43",
+      "gitBlob": "fd22d24f25aeaf04473462670aeae36af5df1754",
+      "bytes": 1972
+    },
+    {
+      "path": "kits/planning/workload-gauge/TROUBLESHOOTING.md",
+      "sha256": "16f6844952d31b329007c58abaa8cbdb689d341a48f761fdccd56b7c8ff72527",
+      "gitBlob": "cc213aebeaec15c6e956a05c486cf728d3ebd028",
+      "bytes": 1455
+    },
+    {
+      "path": "kits/planning/workload-gauge/WORKED-EXAMPLE.md",
+      "sha256": "0d1c0ee5c159c4df53ed824600d9a045e7d2d4fcc255cb3b21ea9fdd1a47226e",
+      "gitBlob": "889dfd16b42602ce0a940c80a566f8f85a5161be",
+      "bytes": 1789
+    },
+    {
+      "path": "kits/planning/workroom-board/ACCESSIBILITY.md",
+      "sha256": "36fad101c4f22d0fa7f1840c82587428cf21722486f3ff04bcbad29bb02b1231",
+      "gitBlob": "64619aeb1655699cd102b8cd1a08128d57798876",
+      "bytes": 1602
+    },
+    {
+      "path": "kits/planning/workroom-board/API-STATE.md",
+      "sha256": "d2607299b77baac75363392e3f61fff7e4c7efc28fbde739794ec2faf92c2d35",
+      "gitBlob": "11a259b28e80c402af3172c62659bedbcbbb711f",
+      "bytes": 2249
+    },
+    {
+      "path": "kits/planning/workroom-board/INSTALLATION.md",
+      "sha256": "b83eb814900c4eb8e1a29f2ba55d48cb7d2a2b5bae5cbaa357178e3cd80cf5c4",
+      "gitBlob": "ff37beb0ab7300a3ad89f725a7b02f58086baf3d",
+      "bytes": 2060
+    },
+    {
+      "path": "kits/planning/workroom-board/TROUBLESHOOTING.md",
+      "sha256": "a9761751c27a1ff0755dc9a1f908829117f7d9c55d54b3fd1df872a342193a29",
+      "gitBlob": "a85a2a933058cc56f47e5820bef19efddc151264",
+      "bytes": 1590
+    },
+    {
+      "path": "kits/planning/workroom-board/WORKED-EXAMPLE.md",
+      "sha256": "addbb73157949660805de8437535744e6aafbc51a48c18656234b4f358a1b680",
+      "gitBlob": "39b08d21b94af74c3ac1dc363694774a8cd4febe",
+      "bytes": 2124
+    },
+    {
+      "path": "kits/planning/workroom-checklist/ACCESSIBILITY.md",
+      "sha256": "57dd5996db9afb700ae59be09d6c6e35a9e5ca142d666b545a5deb07fb625af6",
+      "gitBlob": "598ee15d3a9c8009c9b407b4075887403eee4589",
+      "bytes": 1515
+    },
+    {
+      "path": "kits/planning/workroom-checklist/API-STATE.md",
+      "sha256": "fec2586051329f247e87a24ccf4cb8541295888f6aabfa2845f6b92b43c576cd",
+      "gitBlob": "fa587383c7c8073ede54083f2e1043aff2d5a272",
+      "bytes": 2092
+    },
+    {
+      "path": "kits/planning/workroom-checklist/INSTALLATION.md",
+      "sha256": "eb2758734d8cafe5843a81cd7851d9d6b1468b7283e7bb9f62849fddfa06db1f",
+      "gitBlob": "f1ebef00cb0de256bbb92a752f0936ea62812333",
+      "bytes": 1977
+    },
+    {
+      "path": "kits/planning/workroom-checklist/TROUBLESHOOTING.md",
+      "sha256": "2c2d37cee608e86405a0f4e2fbc2dff0a36aca0b2dfbd7e8f2f1a0ebd3d209fa",
+      "gitBlob": "0561129089bf9ee26dd1e8fe270ae7374bfb6c53",
+      "bytes": 1650
+    },
+    {
+      "path": "kits/planning/workroom-checklist/WORKED-EXAMPLE.md",
+      "sha256": "53e736dfe5266026f96d6ed5d94e41ed285f5dcbfdaccfb96dce4f56092d61ac",
+      "gitBlob": "cec92a65e963c824dfcde9a518c4f734d18aa604",
+      "bytes": 2059
+    },
+    {
+      "path": "kits/reading-room/annotation-list/ACCESSIBILITY.md",
+      "sha256": "ed4f394df0b6e446ce9403d678d35aac59c10634de5e2a261d405334abbdc496",
+      "gitBlob": "1524aa8b42ef17bdd26ed5c87d25b8e3c387f100",
+      "bytes": 1586
+    },
+    {
+      "path": "kits/reading-room/annotation-list/API-STATE.md",
+      "sha256": "46049b63eb07da77fe8c1254e7ca1cdb5ff31d5103899c4079b2d8467c0b7e94",
+      "gitBlob": "fb9260abace538ed45e4dd8247330928cff9e22f",
+      "bytes": 2150
+    },
+    {
+      "path": "kits/reading-room/annotation-list/INSTALLATION.md",
+      "sha256": "7035fe6e1f0bca9d0c2b8ffaeeb6f0a2322f1d8bc6cd51a61c29d1dd9a3d2f0b",
+      "gitBlob": "b0c8b78c64fb38c01cc48d236d17819b9c75649f",
+      "bytes": 2060
+    },
+    {
+      "path": "kits/reading-room/annotation-list/TROUBLESHOOTING.md",
+      "sha256": "057860a3d8fdced71aec22e8e9ac71113d58c39a3e90fab7e6ff8eb865b58002",
+      "gitBlob": "fcdee9709f374df9bb8ed92c43fcf6331a6bc92a",
+      "bytes": 1549
+    },
+    {
+      "path": "kits/reading-room/annotation-list/WORKED-EXAMPLE.md",
+      "sha256": "22095664b804845eefe462488a80d87daff7dbcb11db12f6fcc93dfd8a8f4f00",
+      "gitBlob": "b0cb7af96c1670fe300033a1a786f2eed3d4e7fa",
+      "bytes": 2037
+    },
+    {
+      "path": "kits/reading-room/book-spine-picker/ACCESSIBILITY.md",
+      "sha256": "13d5b893c97f82ef2258077bee8f513b3f4dc4c0f16a55b0ccb3447149d83e04",
+      "gitBlob": "cc0b0a6ba60931deba88de116249a7fefa19d233",
+      "bytes": 1502
+    },
+    {
+      "path": "kits/reading-room/book-spine-picker/API-STATE.md",
+      "sha256": "2e403e22edb799bc8aa20801acf184fec597aafc1035aa358ec6315f8dc91f7a",
+      "gitBlob": "10f2958f4b6ed51edaf88072d25162ca497066af",
+      "bytes": 2033
+    },
+    {
+      "path": "kits/reading-room/book-spine-picker/INSTALLATION.md",
+      "sha256": "bfbdf318e736b95a6a43584d767245341b17dcd7116f3a424281aaa6d8f43f63",
+      "gitBlob": "06aa5cdda4701210423e774468f48f1cd0c9ed3f",
+      "bytes": 1998
+    },
+    {
+      "path": "kits/reading-room/book-spine-picker/TROUBLESHOOTING.md",
+      "sha256": "a88d4809b02d41b2d7c08bd49f06b7790be3be8ea088c4de703e7522b2325a9f",
+      "gitBlob": "c5f0b29d0989c2d29f5c71d5065d33ea448b72d5",
+      "bytes": 1602
+    },
+    {
+      "path": "kits/reading-room/book-spine-picker/WORKED-EXAMPLE.md",
+      "sha256": "0ea809e6cb8bac9cf9026b2374ebd9a8dbf4a933831222336bffe0d22d787102",
+      "gitBlob": "1f25707bd2d75e5498a86e30e651502d5ef3cf66",
+      "bytes": 1960
+    },
+    {
+      "path": "kits/reading-room/chapter-outline/ACCESSIBILITY.md",
+      "sha256": "96939cf8a5772b46c0ee9e2812d26bb488aa0de1196bde36e38642f5ce7907a8",
+      "gitBlob": "f70df95a2ed1ff64f60208f6d391bfaca1214834",
+      "bytes": 1584
+    },
+    {
+      "path": "kits/reading-room/chapter-outline/API-STATE.md",
+      "sha256": "6e57b62ecc725d7503467655100368c69a5a0821e9145ea58fb3f2446f3732c5",
+      "gitBlob": "84c7a11a83b4f87f046fdd8eea26cd353f074bf1",
+      "bytes": 2057
+    },
+    {
+      "path": "kits/reading-room/chapter-outline/INSTALLATION.md",
+      "sha256": "9b341572a68b0c07e00e9838052d4f1d5e8fef693cc5d418147e6888dfd8e4f4",
+      "gitBlob": "d9839eda50978d7387c595c7c20d3e173debd142",
+      "bytes": 2070
+    },
+    {
+      "path": "kits/reading-room/chapter-outline/TROUBLESHOOTING.md",
+      "sha256": "2a9b8adc64b618f64bfe2e9a39b2f9d2fb3fa03a80e46c6be9e47cbc49c1e4e1",
+      "gitBlob": "29f63bd5ecea62cfbf4d483580b23ddb1139cfe4",
+      "bytes": 1560
+    },
+    {
+      "path": "kits/reading-room/chapter-outline/WORKED-EXAMPLE.md",
+      "sha256": "7d6a6b79ab44dac8e659aecdcee1508943ae7a1ca03fc8af646a39f4cb3cbccf",
+      "gitBlob": "b7b5a60b2292034440a2c05b8c46d1c3320c9c3d",
+      "bytes": 2036
+    },
+    {
+      "path": "kits/reading-room/chapter-search/ACCESSIBILITY.md",
+      "sha256": "7896ade41c0d9ec1022c942277e88a03091a99eb026137e6677eb50259376661",
+      "gitBlob": "4f91cf7e830e83506cfb498732b6ca6ba3af879b",
+      "bytes": 1419
+    },
+    {
+      "path": "kits/reading-room/chapter-search/API-STATE.md",
+      "sha256": "06293dbf362f5d52e80c279780c7102009aa91a2dac06b4ceb2dfed97506c1b4",
+      "gitBlob": "e478cb2ead07d4edd902d351f44e457e7c2be46f",
+      "bytes": 2233
+    },
+    {
+      "path": "kits/reading-room/chapter-search/INSTALLATION.md",
+      "sha256": "02e38a9dc4212cf02d23cac0d4f0760e011099f9962f25b2118193fa2dfcc8cf",
+      "gitBlob": "74c6f1441732ce3d01c030949a699b8569e5e8ce",
+      "bytes": 1942
+    },
+    {
+      "path": "kits/reading-room/chapter-search/TROUBLESHOOTING.md",
+      "sha256": "1cb4f7753f21237a2f5286ffa0ec6c84f415ddc23855afad355f6abcf2b68abd",
+      "gitBlob": "bc5d4e5efa7a75b7e0e454169ede01c53beac158",
+      "bytes": 1535
+    },
+    {
+      "path": "kits/reading-room/chapter-search/WORKED-EXAMPLE.md",
+      "sha256": "abb1578cf44394a3537b7a3b84a071d34ba9c1efee30c5c1f45996d8e9dd94c9",
+      "gitBlob": "e8b5e9104f8705a47ba7fd269f4e51b1b301bda6",
+      "bytes": 1866
+    },
+    {
+      "path": "kits/reading-room/font-switch/ACCESSIBILITY.md",
+      "sha256": "826567d9575410d7729e31bc5168c8e56ab2934c119e57b344a1320f1b8d9463",
+      "gitBlob": "1b2b751385a1b67df4bbf6b225c627a457d113cf",
+      "bytes": 1445
+    },
+    {
+      "path": "kits/reading-room/font-switch/API-STATE.md",
+      "sha256": "5ac8e7e77b378888b29a03469fa393efb92829839451a64c3db6f0bd11eb3e1e",
+      "gitBlob": "34ec0f17d8d100d555a8693abd3abe68e2d79092",
+      "bytes": 1767
+    },
+    {
+      "path": "kits/reading-room/font-switch/INSTALLATION.md",
+      "sha256": "c52808e56f326f1a00e77a6cd6d7746f9858e21f01eb73987f799205bad12600",
+      "gitBlob": "d6a719f92790b48490fc89376aaf0c9d97460fff",
+      "bytes": 1899
+    },
+    {
+      "path": "kits/reading-room/font-switch/TROUBLESHOOTING.md",
+      "sha256": "4be419fa869cf20342e460f20c2342bf49daf2ca5df6aea79a9b1671f3331261",
+      "gitBlob": "de0df23c6c5c84634420ce44976619d5848e41cd",
+      "bytes": 1501
+    },
+    {
+      "path": "kits/reading-room/font-switch/WORKED-EXAMPLE.md",
+      "sha256": "a0c37510f814babc14f9be356a28cbfbd69929b5b8022664bba10b0afc617df5",
+      "gitBlob": "d413f4ccf8ba56a31d1c50ca0c8e423e2302f9b2",
+      "bytes": 1901
+    },
+    {
+      "path": "kits/reading-room/footnote-viewer/ACCESSIBILITY.md",
+      "sha256": "7d239c3d8e92e34c6c8d8ff414befec1484a78c33b6b16cff72e0c8f931b93e7",
+      "gitBlob": "da93d7e2fb7ea534fd9a880aaf313f7d33da54c2",
+      "bytes": 1568
+    },
+    {
+      "path": "kits/reading-room/footnote-viewer/API-STATE.md",
+      "sha256": "9b3159fab835af811cbe623a6d1088d9fff605d60deb081d42430211655d37ea",
+      "gitBlob": "c597bbe6b56f244aa05353e039567b75ee8d15bd",
+      "bytes": 2007
+    },
+    {
+      "path": "kits/reading-room/footnote-viewer/INSTALLATION.md",
+      "sha256": "51ec2891ea924c084f9b385d1f9ba84f9e07ca07e4afd47b11f88ef013b0549a",
+      "gitBlob": "2f65e22b814633c9afa4c7f63d645d1073b77b94",
+      "bytes": 2069
+    },
+    {
+      "path": "kits/reading-room/footnote-viewer/TROUBLESHOOTING.md",
+      "sha256": "4a1f866492e5bbfc02f7c7f46d22e504977b516866ffa4f8a70823c096188f54",
+      "gitBlob": "382e4018f2ff8a27e12e02b10b08ad0962883004",
+      "bytes": 1510
+    },
+    {
+      "path": "kits/reading-room/footnote-viewer/WORKED-EXAMPLE.md",
+      "sha256": "f282cff994a370577817c25c21f7fde5cedb559c030c231fdc45344041f2e581",
+      "gitBlob": "d070e59bd2377dbf843123ed4ce2795734a73cea",
+      "bytes": 2020
+    },
+    {
+      "path": "kits/reading-room/index-navigator/ACCESSIBILITY.md",
+      "sha256": "455ccf4a85016055e8914caed905cd69088cdef299c6b7bda4123e2cdca638ad",
+      "gitBlob": "ddddcafa71cf24525c02d1062816f9e99cd93ab4",
+      "bytes": 1442
+    },
+    {
+      "path": "kits/reading-room/index-navigator/API-STATE.md",
+      "sha256": "4f295cc189635b6923379a38717055f8a467ae941f29b3c9480e754ae7258493",
+      "gitBlob": "92f314a2b225569ff31655f89aca6aff259dfcad",
+      "bytes": 1859
+    },
+    {
+      "path": "kits/reading-room/index-navigator/INSTALLATION.md",
+      "sha256": "abe01319299f5287be9d9337dde7cf055e8bcee5923e9ec8eaeba8d0914268ef",
+      "gitBlob": "36d14ea92afafc2f1cf0ec783cea4bd634669ed0",
+      "bytes": 1975
+    },
+    {
+      "path": "kits/reading-room/index-navigator/TROUBLESHOOTING.md",
+      "sha256": "c176865ff85e96499f2d9b1b3b08c65a6e52cbac96a19c33321c57d9ea410309",
+      "gitBlob": "9b6466a9b9e79702a1ae37e36e716279231ea343",
+      "bytes": 1468
+    },
+    {
+      "path": "kits/reading-room/index-navigator/WORKED-EXAMPLE.md",
+      "sha256": "7f785134728d7967213426c33d1ee133fea0f569880dce9618a061ec4c02fb74",
+      "gitBlob": "0e01864e89f76fefc4e04fe7c2a2d72d8c55d632",
+      "bytes": 1785
+    },
+    {
+      "path": "kits/reading-room/page-spread/ACCESSIBILITY.md",
+      "sha256": "b841d7afa2cf8f2339d134468f6b3e7a7478368cb3b04dd20f345c4a3ef353af",
+      "gitBlob": "c422a91b2960ab323777dc46e397c6fe5cbeb8d7",
+      "bytes": 1474
+    },
+    {
+      "path": "kits/reading-room/page-spread/API-STATE.md",
+      "sha256": "45734bc86106c5b778587a06d977af837c804c6fb3bc8f289fc04878c43b1aa0",
+      "gitBlob": "3390f5e842ca5b18d7ce364b56a59b8f42dc9bea",
+      "bytes": 1795
+    },
+    {
+      "path": "kits/reading-room/page-spread/INSTALLATION.md",
+      "sha256": "b92c7271f3682ea2792f6c83fa387be52080bcddcfd32acc19f40f56f9742f9c",
+      "gitBlob": "95820dc2973714016f5b74ab2142053d2f55156c",
+      "bytes": 1937
+    },
+    {
+      "path": "kits/reading-room/page-spread/TROUBLESHOOTING.md",
+      "sha256": "81147b0d5d1ccbf0af2f3a8da0cb47f0254bec7ca78ab1277a2c95f079ca5ee1",
+      "gitBlob": "4cdee61368bf93509631833a3ce7f7f65eff8bbb",
+      "bytes": 1508
+    },
+    {
+      "path": "kits/reading-room/page-spread/WORKED-EXAMPLE.md",
+      "sha256": "b564b278628447280a039cf468ec0a12a8b3dc2f847a73d328296429138a8657",
+      "gitBlob": "fb9ada8a549ac9c199c35e407496d522ee8cbe98",
+      "bytes": 1806
+    },
+    {
+      "path": "kits/reading-room/page-zoom/ACCESSIBILITY.md",
+      "sha256": "d0d8fb73a97161bd9ada537c7e837370984f264f42c8947004ebd35f3be108fb",
+      "gitBlob": "515b650bb39d77da9ee3764b8ede5c78e1b52965",
+      "bytes": 1561
+    },
+    {
+      "path": "kits/reading-room/page-zoom/API-STATE.md",
+      "sha256": "ee6794ca1f2a662942431e6a63fc0d54606896e446bce243864fd533a31e67ad",
+      "gitBlob": "078895dfecb988ab229603b17bdabf69a7b08033",
+      "bytes": 1793
+    },
+    {
+      "path": "kits/reading-room/page-zoom/INSTALLATION.md",
+      "sha256": "007178ed9315e246b28e29b67a784cdd711898bf09977f1dbc3819b6c3e22e73",
+      "gitBlob": "a1811713b2c5361eb4758a3154e9bd12d5db4e32",
+      "bytes": 2010
+    },
+    {
+      "path": "kits/reading-room/page-zoom/TROUBLESHOOTING.md",
+      "sha256": "db6e3d450d178e937a8040d95b478f03213a54f82ca4de735e351e2484a34e4b",
+      "gitBlob": "eea9f6e8617fdd88164fd8392cf258f8e537a01a",
+      "bytes": 1440
+    },
+    {
+      "path": "kits/reading-room/page-zoom/WORKED-EXAMPLE.md",
+      "sha256": "d3007ea4e125989b585ee8e3f7212d9a53140dd8c7da287bd35d429d85f0494a",
+      "gitBlob": "03ba42770f5dd9f26ffee5e73bd2e1752b54f34a",
+      "bytes": 1949
+    },
+    {
+      "path": "kits/reading-room/passage-checklist/ACCESSIBILITY.md",
+      "sha256": "dc7069271594808e2e657cd1d3cf70422e42b0b72501eded78d7a239103d91f4",
+      "gitBlob": "99a83c8f2ffdd44ea60f32d4367c613419596cfd",
+      "bytes": 1425
+    },
+    {
+      "path": "kits/reading-room/passage-checklist/API-STATE.md",
+      "sha256": "99798f476cfd15f5350fd99644cbc2a4fd750b40620af8a9cebd869b4d67860d",
+      "gitBlob": "de2b84f48425e478d75e71f6faf07ce246280c45",
+      "bytes": 2097
+    },
+    {
+      "path": "kits/reading-room/passage-checklist/INSTALLATION.md",
+      "sha256": "8bb30ea430ba8cbc65cba2b2fe4178661c1cc0519e8083c6cfa4a092648c2cf8",
+      "gitBlob": "2cc4b92eef8318c408857aec6f6b8659ab137e71",
+      "bytes": 1953
+    },
+    {
+      "path": "kits/reading-room/passage-checklist/TROUBLESHOOTING.md",
+      "sha256": "45be1d10e3f8cd57cac1d76ac988c630d021397128035b400a7e4c819f81fb1a",
+      "gitBlob": "419dcc4fa7783a37d15f91b2e89e6fc5fc773078",
+      "bytes": 1614
+    },
+    {
+      "path": "kits/reading-room/passage-checklist/WORKED-EXAMPLE.md",
+      "sha256": "95f64ff74cb3a91601a1fb2866b68d3cd46888ad436d36d33224bb9709dd7f7e",
+      "gitBlob": "2d80dfb9bde62b2618edbb7104eb7b38f086f513",
+      "bytes": 1949
+    },
+    {
+      "path": "kits/reading-room/quote-card/ACCESSIBILITY.md",
+      "sha256": "a37b56fde8b76c1f12b0b0f169229552b6feacd543330c6077523d587abb4eba",
+      "gitBlob": "2302fb42a17cf8f2def01ff395fd58988f5629b7",
+      "bytes": 1454
+    },
+    {
+      "path": "kits/reading-room/quote-card/API-STATE.md",
+      "sha256": "de4d2967d91d4a11aeedb692939c838b75a39acf2e791d823e623fb2cc7b31ab",
+      "gitBlob": "c3ca23f69d4cbb6ea507eddddeb7ece09904ec66",
+      "bytes": 1893
+    },
+    {
+      "path": "kits/reading-room/quote-card/INSTALLATION.md",
+      "sha256": "8ecaae08fc901f1467ba869c03abd0e6421cc614113d2ba403bc887308a9f587",
+      "gitBlob": "88294f320d1b0d078ddabed17a87c8b8f101c441",
+      "bytes": 1933
+    },
+    {
+      "path": "kits/reading-room/quote-card/TROUBLESHOOTING.md",
+      "sha256": "435c889f5bcf336667c148e4558847a349be1f0775587866c005a8ca5c0c95fd",
+      "gitBlob": "e87dcb07d08f8f84fdd096fe4136f4d38c6ad161",
+      "bytes": 1520
+    },
+    {
+      "path": "kits/reading-room/quote-card/WORKED-EXAMPLE.md",
+      "sha256": "96ab04da85f7a8acd36d4549e01ad6546cf351ae9888141675dbf20546b6b933",
+      "gitBlob": "0ddd24db3c054efb94234308ae54552f79348d08",
+      "bytes": 1881
+    },
+    {
+      "path": "kits/reading-room/reader-settings/ACCESSIBILITY.md",
+      "sha256": "d0585b862717704afaeb4660f5bced006cc655f7d5c3e93b6e167aa63c283a16",
+      "gitBlob": "e5828dcf333bee792ccde4e3a18c5e9b9c5c42f7",
+      "bytes": 1543
+    },
+    {
+      "path": "kits/reading-room/reader-settings/API-STATE.md",
+      "sha256": "602d1c4916882548f66bcff206a7f8d20a901663bb118bf3755c82cd60ebaa7c",
+      "gitBlob": "e65116538dab207cec2e891eb29564798e108e11",
+      "bytes": 2258
+    },
+    {
+      "path": "kits/reading-room/reader-settings/INSTALLATION.md",
+      "sha256": "f6682c25f6e39295b7520dcf86582bcd9b3fdf646d24d275fe2c1e6a18d911f5",
+      "gitBlob": "ba8e6b3cbbdcb5996cc2f629622521c35052deed",
+      "bytes": 2041
+    },
+    {
+      "path": "kits/reading-room/reader-settings/TROUBLESHOOTING.md",
+      "sha256": "f74e7d9f2c1906658dddec5abb00946252b7b30fd6c76d8025d9ea015d7650a6",
+      "gitBlob": "dc4fcd0f07341b72515f5407003c1005704d8baf",
+      "bytes": 1573
+    },
+    {
+      "path": "kits/reading-room/reader-settings/WORKED-EXAMPLE.md",
+      "sha256": "67668c3f835db1cf33eba677ed6d42aee33700f74db47e40127671aa8c2eeb74",
+      "gitBlob": "aba917fa1e1d189fd7a1e84c121044df0620d5bb",
+      "bytes": 1988
+    },
+    {
+      "path": "kits/reading-room/reading-bookmark/ACCESSIBILITY.md",
+      "sha256": "24fe58c9f7235db9ab2131e590bfad5b8672430ffd8eaa99ff75825afb861561",
+      "gitBlob": "38cdc3fb222649eba36c613ef028e39959ed61d1",
+      "bytes": 1639
+    },
+    {
+      "path": "kits/reading-room/reading-bookmark/API-STATE.md",
+      "sha256": "ff29d0aa620685606134417c303a841dd2a3aee6b9b762ebe1deb3109765dbfc",
+      "gitBlob": "ad9d71c44f2bcfe5b142f69b396608e80ea3dddb",
+      "bytes": 2163
+    },
+    {
+      "path": "kits/reading-room/reading-bookmark/INSTALLATION.md",
+      "sha256": "dff2fd6498a36e65fb85462dbcd2f7c93b9b53250c3f1483636e07eac11c78dd",
+      "gitBlob": "25474fb8821ee07723fe857583080522b089ef10",
+      "bytes": 2076
+    },
+    {
+      "path": "kits/reading-room/reading-bookmark/TROUBLESHOOTING.md",
+      "sha256": "2b9dc9ce43d23c97e66ed540ca4396a8d4eaf74e10cb9d1c81fd18ab0dd9bc41",
+      "gitBlob": "202b08c7e954e5524f9359b876041619f5f100cf",
+      "bytes": 1537
+    },
+    {
+      "path": "kits/reading-room/reading-bookmark/WORKED-EXAMPLE.md",
+      "sha256": "9a8812d94338c33591f9edae60d351e053f7be35c00fc4c9b902b51793e3b2e4",
+      "gitBlob": "88e0e543422061948a6d4ce5c1452f18aed87b2d",
+      "bytes": 2101
+    },
+    {
+      "path": "kits/reading-room/reading-drawer/ACCESSIBILITY.md",
+      "sha256": "4eb32fe39dee8ad15851ecc489adeac724872c89551ce12c62bf4d436d45993f",
+      "gitBlob": "a363961b4d0982ec918ae05aeeec736eabcbd3cb",
+      "bytes": 1542
+    },
+    {
+      "path": "kits/reading-room/reading-drawer/API-STATE.md",
+      "sha256": "85b71f1d7cc60573f46d08014e17ec6d5238446b7396965ecaa356f17943069e",
+      "gitBlob": "223b03ed35704ec225b2059f1507935b89a5569b",
+      "bytes": 2064
+    },
+    {
+      "path": "kits/reading-room/reading-drawer/INSTALLATION.md",
+      "sha256": "9d71d2e1a1ccb3dda3cd5095f772e63d27602f2a306f3d1261985b301552a0b6",
+      "gitBlob": "ec7d7bbc0bbf6b22aa0ce0f010a3090a524f36d5",
+      "bytes": 2046
+    },
+    {
+      "path": "kits/reading-room/reading-drawer/TROUBLESHOOTING.md",
+      "sha256": "e1addb4c5ffa037edea59e7230eaea4e8803a5ee7942e859d9b8bd79e65dbaba",
+      "gitBlob": "1ad96cf12a22e10297d0be513e4d25f680184d5f",
+      "bytes": 1530
+    },
+    {
+      "path": "kits/reading-room/reading-drawer/WORKED-EXAMPLE.md",
+      "sha256": "ebf3a4727cdbcb0f322d1bc5461e1330d1fd058a159b7ce102f09e7ee972c859",
+      "gitBlob": "b32788e6703c8bbdbd015bc316db6b48348baaf3",
+      "bytes": 1995
+    },
+    {
+      "path": "kits/reading-room/reading-mode/ACCESSIBILITY.md",
+      "sha256": "a3b2b47fa6586361956768740a49524974b09bcd793b1c10fbc13d36d451afee",
+      "gitBlob": "4b515e04aed4e8bf2f537a9a74c7e9d5253bd342",
+      "bytes": 1502
+    },
+    {
+      "path": "kits/reading-room/reading-mode/API-STATE.md",
+      "sha256": "2f8355846b4cf67bd3d641bac59dbefa61bb86f2a6fe24478b69d5146c80b549",
+      "gitBlob": "e61aada0a5416179aed0796021c7e248d51fd311",
+      "bytes": 2005
+    },
+    {
+      "path": "kits/reading-room/reading-mode/INSTALLATION.md",
+      "sha256": "875e5c4261921495cf96d739c46b5bb6547bddfc0a9c931d0e5a8191b80ba2ad",
+      "gitBlob": "9b5edf5b32d24bc5ea02e7a719282689afc88633",
+      "bytes": 1917
+    },
+    {
+      "path": "kits/reading-room/reading-mode/TROUBLESHOOTING.md",
+      "sha256": "58308c6bfe7e7673bf9fccd8baf99538b925ef44485c3094b6c4ef98a6ec91b3",
+      "gitBlob": "880d074d8cafb8a24490082c4d92209d06f4ce07",
+      "bytes": 1589
+    },
+    {
+      "path": "kits/reading-room/reading-mode/WORKED-EXAMPLE.md",
+      "sha256": "c104337bd14bf3e05403b03de4eefdec8e192a03beb9f8006a690f0d6ac1cdb4",
+      "gitBlob": "42332ac459752a68a0ba2fec69220866f8cfc47e",
+      "bytes": 1946
+    },
+    {
+      "path": "kits/reading-room/reading-progress/ACCESSIBILITY.md",
+      "sha256": "df49c60187e9f5366fd165d85089edde60820b1621f3f5459a97c67b563c1031",
+      "gitBlob": "36f20cb2737a249ce198f12e96d2793b85a8a642",
+      "bytes": 1466
+    },
+    {
+      "path": "kits/reading-room/reading-progress/API-STATE.md",
+      "sha256": "a84051c8283a1fb4e4d856d585442330bb135e4b29deaf29120245d9f1c636e8",
+      "gitBlob": "64d6f8a18afd71d94ac3a0bdfd86bc9295650e12",
+      "bytes": 1768
+    },
+    {
+      "path": "kits/reading-room/reading-progress/INSTALLATION.md",
+      "sha256": "0913e7a52e08f7b22a7d5b02b899bbcd051435ff9934c9d0fa1b8d779b8ba0fe",
+      "gitBlob": "f36de886b767219791541245f284decf06106704",
+      "bytes": 1961
+    },
+    {
+      "path": "kits/reading-room/reading-progress/TROUBLESHOOTING.md",
+      "sha256": "a67957710a10ee13a9aa360d5ba904a49dd93a7c09af5d7449b9e36b2d40c784",
+      "gitBlob": "eeac83e62c3be75e22562ec53b7a600078cfc20d",
+      "bytes": 1506
+    },
+    {
+      "path": "kits/reading-room/reading-progress/WORKED-EXAMPLE.md",
+      "sha256": "930baba4d431ba7bb8cbe5204adc913b747e5d6dd18d45a4b3d84c1efc620afa",
+      "gitBlob": "7c3569f7917e8dfe364f8a7ebd4d723d8d79f158",
+      "bytes": 1881
+    },
+    {
+      "path": "kits/reading-room/reading-ruler/ACCESSIBILITY.md",
+      "sha256": "a1bf44c88889b6cb970c736e509a3e932debb746d96c92c9bf846a21846adaf6",
+      "gitBlob": "761660ac4b4c6efc7350d0c370d31e574fd92d64",
+      "bytes": 1570
+    },
+    {
+      "path": "kits/reading-room/reading-ruler/API-STATE.md",
+      "sha256": "743aeb5ebf6d5cd09673378112faa9dde6125ca4d750cd1d3af83f96425e410f",
+      "gitBlob": "d486555d6a5b7d1b6e828ee8177c216092d1dac0",
+      "bytes": 2057
+    },
+    {
+      "path": "kits/reading-room/reading-ruler/INSTALLATION.md",
+      "sha256": "312e56900f53cd7d3bd159944a5143fb07f5abf5cefc0d76bd3b3e823816277c",
+      "gitBlob": "30d6a265863ab6abbcc3767586a5d3c4aba7e29e",
+      "bytes": 2027
+    },
+    {
+      "path": "kits/reading-room/reading-ruler/TROUBLESHOOTING.md",
+      "sha256": "61b0d9692a9ade340b7891c446f46bc87271bac4b2bdc552ccf363e8e79e5491",
+      "gitBlob": "5c1bfabb40e5c584fca51821d7159256a4c1c4ab",
+      "bytes": 1508
+    },
+    {
+      "path": "kits/reading-room/reading-ruler/WORKED-EXAMPLE.md",
+      "sha256": "b8f3821ada2757b615b7628147bd25e79f27755b8887c6ea4994ba0610dad0ad",
+      "gitBlob": "4c3afabc5489e5c9a66f9323b4fd090d4d58752e",
+      "bytes": 2004
+    },
+    {
+      "path": "kits/reading-room/reading-timer/ACCESSIBILITY.md",
+      "sha256": "1f87534832acc6770097232ef45139a3ab931774f715d9aa84b3df9a4bc89749",
+      "gitBlob": "7c994c7ee960b726595f42f72a2bc333293a9fe7",
+      "bytes": 1580
+    },
+    {
+      "path": "kits/reading-room/reading-timer/API-STATE.md",
+      "sha256": "8c694251d0c8d736b4366ae813140307d71da9e29d061bdcb9ea78ec7f7ff776",
+      "gitBlob": "4bc4290009f9365eaad4f1ee69e7fcdbd0794fa2",
+      "bytes": 2136
+    },
+    {
+      "path": "kits/reading-room/reading-timer/INSTALLATION.md",
+      "sha256": "af9a741573990f9ce11affbf9b0ad9c0fb0e3449dacf92aa9109ca661d4171a8",
+      "gitBlob": "079827ae421304b3d9788688e01da3d38d71462d",
+      "bytes": 2037
+    },
+    {
+      "path": "kits/reading-room/reading-timer/TROUBLESHOOTING.md",
+      "sha256": "fc8990191c629dc639bf9ea24b6263b35f2ba457485f39dbeb84aebd26e58b32",
+      "gitBlob": "4422466c2aa6852d18c1bde7eebf497c8f724439",
+      "bytes": 1589
+    },
+    {
+      "path": "kits/reading-room/reading-timer/WORKED-EXAMPLE.md",
+      "sha256": "9240c098c07d1beea34273c6acb913fbbf48250ea63c023ce877aeb6d35eb5eb",
+      "gitBlob": "076ec186d657c13ceb04ae0eb030b83d746e550f",
+      "bytes": 2052
+    },
+    {
+      "path": "kits/reading-room/shelf-arrangement/ACCESSIBILITY.md",
+      "sha256": "2ff75491d36ca26b619a9520173e0a0761a329cf89c41e376ef6fce64fdf1101",
+      "gitBlob": "86517d7b706dc04658545341d8d264408a0bb9b4",
+      "bytes": 1446
+    },
+    {
+      "path": "kits/reading-room/shelf-arrangement/API-STATE.md",
+      "sha256": "dd110497ba0a3909ce5bbdc79f53ad8117b5f2dd1743db9258aeab1d61b677a9",
+      "gitBlob": "2afa4abf06705121b61c5f6eb1b6971678431e5f",
+      "bytes": 2210
+    },
+    {
+      "path": "kits/reading-room/shelf-arrangement/INSTALLATION.md",
+      "sha256": "7d1a48b990080181112c8c33a0a4dcabdd3f09c5d37860ba0743843b55dccfea",
+      "gitBlob": "6b4398974e13768dd9510a63c2d40d96bf9676af",
+      "bytes": 1964
+    },
+    {
+      "path": "kits/reading-room/shelf-arrangement/TROUBLESHOOTING.md",
+      "sha256": "f0a872a93feb29989b6465fa6f2d5e66344f6be86b5b97213166b8f1d631d400",
+      "gitBlob": "ee7c0cf4a81ef6614cc95654a3019c83b8d72e7e",
+      "bytes": 1609
+    },
+    {
+      "path": "kits/reading-room/shelf-arrangement/WORKED-EXAMPLE.md",
+      "sha256": "2a47e577815aff9641075ddcc95cc1d431b65c0fd71658e5313e11beb6de3fe7",
+      "gitBlob": "d0c1eb85999ed85149a02a4ce9d144ec4487cf51",
+      "bytes": 1955
+    },
+    {
+      "path": "kits/reading-room/text-preview-truncation/ACCESSIBILITY.md",
+      "sha256": "8b2484a366e8ec86987b0ecac05ffa8208a1a2619188f2d820b01152f79899a3",
+      "gitBlob": "c8ac00677850b82033af45199b465dfa32f67b24",
+      "bytes": 1484
+    },
+    {
+      "path": "kits/reading-room/text-preview-truncation/API-STATE.md",
+      "sha256": "d184f2083cc350161a9c7dfb33bc60b8658521dade405cc5086e322374870116",
+      "gitBlob": "15d389255e70af53c0417f0d8719fcceb7a5c078",
+      "bytes": 1907
+    },
+    {
+      "path": "kits/reading-room/text-preview-truncation/INSTALLATION.md",
+      "sha256": "d7647b7f4b8b17db5ead07e28408e8aa64cd87b5e05f5ceb5632a8e352eb8e49",
+      "gitBlob": "1c230ef104689c234c019dd34e339b09675eba85",
+      "bytes": 2045
+    },
+    {
+      "path": "kits/reading-room/text-preview-truncation/TROUBLESHOOTING.md",
+      "sha256": "70283f5fb60c6a86fe4b7f57ac2ea24885dc943189e9b14fd25f087c0547e23e",
+      "gitBlob": "5de572ee7c165f26fa9c51ec95ca1f891fbd5941",
+      "bytes": 1564
+    },
+    {
+      "path": "kits/reading-room/text-preview-truncation/WORKED-EXAMPLE.md",
+      "sha256": "06086a26d649b6a97736de99052939912514a6c22c7f58a2948e12570d6ec8ed",
+      "gitBlob": "5bd6c38aecab2096d4941dfb22cb9ac0540d3a2d",
+      "bytes": 1874
+    }
+  ]
+}
