@@ -23,4 +23,4 @@ Check all three required fields, independent instance validity, literal preview 
 
 ## Installation
 
-Planned code-only package: `npm install @brajesh31-dev/wla-address-block --registry=https://npm.pkg.github.com`. Until publication is verified, use source. License: original code MIT only.
+Public [GitHub code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-address-block): `npm install @brajesh31-dev/wla-address-block@0.1.0 --registry=https://npm.pkg.github.com`. Actual hosted browser fixture, exact package inventory, and registry publication passed in [Actions 51754011874](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51754011874). Deployed JS and demo match the hosted-tested source byte-for-byte in the [twenty-seven-control gallery](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/?v=3850b5d). License: original code MIT only.
