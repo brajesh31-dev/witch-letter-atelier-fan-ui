@@ -4,7 +4,7 @@ Compare two local parcel records with volumes and signed B-minus-A differences.
 
 ## Install and use
 
-Planned code-only package: `npm install @brajesh31-dev/wla-parcel-compare --registry=https://npm.pkg.github.com`. Until publication is verified, use source.
+[Public code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-parcel-compare): `npm install @brajesh31-dev/wla-parcel-compare@0.1.0 --registry=https://npm.pkg.github.com`. Publication and unauthenticated package listing confirmed. [Hosted package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51765469260); [live Pages verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51765442000).
 
 ```html
 <script type="module" src="./index.js"></script>
