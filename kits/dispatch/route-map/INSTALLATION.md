@@ -4,7 +4,7 @@
 
 Inspect direct relationships among supplied fictional route nodes. Selecting a node highlights only edges immediately incident to that node; this is a graph explorer, not shortest-path navigation or travel directions.
 
-The code-only component `@brajesh31-dev/wla-route-map@0.1.0` is among the 72 verified individual packages in the [successful registry workflow](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51772661865). The combined edition also offers a separately versioned umbrella. These source guides and standalone test/demos are outside the public component archive.
+The current code-only component `@brajesh31-dev/wla-route-map@0.1.1` has a verified public listing and exact archive SHA-512 integrity in the [successful registry workflow](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51778003461). The original `0.1.0` remains unchanged as a historical version from the [72-control registry workflow](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51772661865). Prefer `0.1.1` for the responsive correction in narrow containers; see [troubleshooting](TROUBLESHOOTING.md). The combined edition also offers a separately versioned umbrella. These source guides and standalone test/demos are outside the public component archive.
 
 ## Registry setup and installation
 
@@ -15,7 +15,7 @@ Configure your authorized GitHub npm environment for the scope, never commit an 
 ```
 
 ```sh
-npm install @brajesh31-dev/wla-route-map@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/wla-route-map@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
 Use an authorized read:packages credential if your registry configuration requires it. This is GitHub Packages, not npmjs.
