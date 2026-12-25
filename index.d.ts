@@ -58,3 +58,6 @@ export * from './kits/planning/deadline-sorter/index.js';
 export * from './kits/correspondence/reply-thread/index.js';
 export * from './kits/botanical/pattern-tile-picker/index.js';
 export * from './kits/planning/workload-gauge/index.js';
+export * from './kits/dispatch/route-legend/index.js';
+export * from './kits/botanical/paper-gauge/index.js';
+export * from './kits/reading-room/text-preview-truncation/index.js';
