@@ -4,7 +4,7 @@ An independent, unofficial web-component collection inspired by the gentle fanta
 
 ## Project status
 
-This is an incremental preview, not the finished 97-component library. The target is **97 independent components** from a single random draw. Twelve original reusable components now have passing hosted browser fixtures and separate packages; each is deployed in the public gallery. The first nine were checked through direct public interactions, and the latest three public JS and demo assets are byte-identical to the hosted browser-tested originals. All twelve component packages are publicly listed at v0.1.0; the umbrella package is public v0.4.0.
+This is an incremental preview, not the finished 97-component library. The target is **97 independent components** from a single random draw. Twelve original reusable components now have passing hosted browser fixtures and separate packages; each is deployed in the public gallery. All twelve were checked through direct public interactions, and the latest three public JS and demo assets are byte-identical to the hosted browser-tested originals. The last batch directly verified Select All (4/4 while the companion remained 0/4), inventory quantity updates (total 26 while the companion remained 21), and keyboard timer start/pause with independent elapsed state. All twelve component packages are publicly listed at v0.1.0; the umbrella package is public v0.4.0.
 
 [Open the GitHub Pages preview](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/) · [Browser contract verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51747334697) · [Public Seal Press v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-seal-press).
 
