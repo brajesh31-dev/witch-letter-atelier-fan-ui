@@ -6,7 +6,7 @@ If zero filters shows more results, that's the defined all-category state. Inval
 
 ## Reproduce with the public contract
 
-`items` cloned max300 unique IDs, titles and nonempty categories. Readonly `categories` distinct labels; `filters` only existing labels, no filters means all; readonly `matches` cloned OR union. `disabled`; composed `wla-shelves-change` {previous,filters,matchedIds}; setters silent.
+`items` cloned max300 unique IDs, titles and nonempty categories. Readonly `categories` distinct labels; `filters` only existing labels, no filters means all; readonly `matchedItems` cloned OR union. `disabled`; composed `wla-shelves-change` {previous,filters,matchedIds}; setters silent.
 
 Open the smallest local demo and verify the [worked fixture](WORKED-EXAMPLE.md). Confirm that the exact `wla-archive-shelves` element is registered and imports the correct version, then check the normalized public state and native user interaction in isolation. A property change and a user action can have different event behavior; the [typed contract](API-STATE.md) gives the supported fields.
 
