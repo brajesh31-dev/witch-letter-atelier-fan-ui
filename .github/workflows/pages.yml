@@ -78,6 +78,12 @@ jobs:
           cp kits/reading-room/reader-settings/{index.js,demo.html} _site/kits/reading-room/reader-settings/
           mkdir -p _site/kits/planning/atelier-budget
           cp kits/planning/atelier-budget/{index.js,demo.html} _site/kits/planning/atelier-budget/
+          mkdir -p _site/kits/correspondence/fold-layout
+          cp kits/correspondence/fold-layout/{index.js,demo.html} _site/kits/correspondence/fold-layout/
+          mkdir -p _site/kits/dispatch/pickup-queue
+          cp kits/dispatch/pickup-queue/{index.js,demo.html} _site/kits/dispatch/pickup-queue/
+          mkdir -p _site/kits/reading-room/reading-ruler
+          cp kits/reading-room/reading-ruler/{index.js,demo.html} _site/kits/reading-room/reading-ruler/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
