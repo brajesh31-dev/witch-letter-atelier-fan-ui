@@ -11,6 +11,10 @@ Select a graph node and highlight its genuine direct relationship edges.
 <wla-route-map><span slot="title">Route Map</span></wla-route-map>
 ```
 
+## Responsive patch v0.1.1
+
+The v0.1.1 source correction sets an explicit available width and zero minimum sizing on the host and map, preserving full graph geometry, keyboard-visible controls and the equivalent native button list. This prevents the aspect ratio and minimum height from expanding a narrow parent grid. The hosted narrow-viewport regression checks actual rendered geometry; the package version is not a claim of registry availability before the publication gate passes. v0.1.0 remains the unchanged historical package.
+
 ## Public contract
 
 Up to 20 unique nodes, positions 10–90% each axis, and up to 190 unique undirected non-self edges. Map nodes and full-name list synchronize; selected direct neighbors are emitted, without actual travel or navigation. User selection emits wla-route-node-change with previous, selected and neighbors.
