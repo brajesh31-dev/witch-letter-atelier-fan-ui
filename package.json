@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.9.0",
-  "description": "Incremental original native web component preview: twenty-seven verified stationery controls",
+  "version": "0.10.0",
+  "description": "Incremental original native web component preview: thirty verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -117,6 +117,18 @@
     "./stage-history": {
       "types": "./kits/planning/stage-history/index.d.ts",
       "import": "./kits/planning/stage-history/index.js"
+    },
+    "./letter-pagination": {
+      "types": "./kits/correspondence/letter-pagination/index.d.ts",
+      "import": "./kits/correspondence/letter-pagination/index.js"
+    },
+    "./specimen-sort": {
+      "types": "./kits/botanical/specimen-sort/index.d.ts",
+      "import": "./kits/botanical/specimen-sort/index.js"
+    },
+    "./parcel-dimensions": {
+      "types": "./kits/dispatch/parcel-dimensions/index.d.ts",
+      "import": "./kits/dispatch/parcel-dimensions/index.js"
     }
   },
   "files": [
@@ -177,7 +189,13 @@
     "kits/botanical/herbarium-matrix/index.js",
     "kits/botanical/herbarium-matrix/index.d.ts",
     "kits/planning/stage-history/index.js",
-    "kits/planning/stage-history/index.d.ts"
+    "kits/planning/stage-history/index.d.ts",
+    "kits/correspondence/letter-pagination/index.js",
+    "kits/correspondence/letter-pagination/index.d.ts",
+    "kits/botanical/specimen-sort/index.js",
+    "kits/botanical/specimen-sort/index.d.ts",
+    "kits/dispatch/parcel-dimensions/index.js",
+    "kits/dispatch/parcel-dimensions/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
