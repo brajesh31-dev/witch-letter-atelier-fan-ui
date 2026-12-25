@@ -6,7 +6,7 @@ Token duplicates are ignored; check normalized strings and AND rather than OR se
 
 ## Reproduce with the public contract
 
-items accepts up to 500 unique records with title and ≤30 tags; tokens at most 12 unique nonempty NFKC-normalized case-insensitive terms. matches is read-only AND intersection across title/tag substrings. User add/remove/clear emits wla-search-tokens-change with previous,tokens,matching IDs,action.
+items accepts up to 500 unique records with title and ≤30 tags; tokens at most 12 unique nonempty NFKC-normalized case-insensitive terms. matchedItems is read-only AND intersection across title/tag substrings. User add/remove/clear emits wla-search-tokens-change with previous,tokens,matching IDs,action.
 
 Open the smallest local demo and verify the [worked fixture](WORKED-EXAMPLE.md). Confirm that the exact `wla-archive-search-tokens` element is registered and imports the correct version, then check the normalized public state and native user interaction in isolation. A property change and a user action can have different event behavior; the [typed contract](API-STATE.md) gives the supported fields.
 
