@@ -1,6 +1,6 @@
 # Component roadmap: 97 genuinely distinct controls
 
-This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Twenty-seven currently satisfy those requirements; every other row is a design proposal, not an implemented component.
+This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Thirty currently satisfy those requirements; every other row is a design proposal, not an implemented component.
 
 Each control owns native browser interactions where possible, supports keyboard and touch, writes only text into dynamic text nodes, avoids unnecessary data access, and suppresses nonessential movement when reduced motion is requested. All decoration is original and fictional. Controls involving correspondence are local UI abstractions, not actual messages, reservations, deliveries or payments.
 
@@ -13,7 +13,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Letter Composer | Local draft editor with grapheme count and explicit reset | Verified live |
 | Address Block | Structured fictional recipient/address editor with field-level validation | Verified live |
 | Envelope Sizer | Choose an envelope geometry based on document dimensions | Verified live |
-| Letter Pagination | Navigate locally supplied multi-page letter content | Planned |
+| Letter Pagination | Navigate locally supplied multi-page letter content | Verified live |
 | Script Size | Adjustable reading typography using an input range | Planned |
 | Ink Swatch | Choose a text-contrast-aware ink color from supplied swatches | Planned |
 | Stationery Grid | Select multiple paper cards, with clear and select-all operations | Verified live |
@@ -36,7 +36,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Archive Index | Search stationery motifs and select an item by stable ID | Verified live |
 | Pressed Leaf Accordion | Expand catalog entries one at a time, preserving keyboard focus | Planned |
 | Herbarium Tag Builder | Create and remove decorative text labels with duplicate handling | Verified live |
-| Specimen Sort | Sort catalog rows by caller-defined fields and explicit direction | Planned |
+| Specimen Sort | Sort catalog rows by caller-defined fields and explicit direction | Verified live |
 | Palette Compare | Compare two hex color swatches with calculated text contrast ratio | Verified live |
 | Paper Texture Slider | Adjust decorative texture opacity in a bounded range | Planned |
 | Pattern Tile Picker | Select one non-canonical geometric tile pattern in a grid | Planned |
@@ -67,7 +67,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Slot Capacity Meter | Show occupied and remaining capacity with numeric labels | Planned |
 | Dispatch Filter | Filter local package records by multiple status checkboxes | Planned |
 | Sortable Dispatch Table | Sort local entries by column and maintain row IDs | Planned |
-| Parcel Dimensions | Edit length/width/height with computed volume and unit conversions | Planned |
+| Parcel Dimensions | Edit length/width/height with computed volume and unit conversions | Verified live |
 | Weight Bands | Classify numeric fictional weight into caller-defined bands | Planned |
 | Timeline Range | Adjust start/end bounds together with two accessible range inputs | Verified live |
 | Batch Selector | Select a subset of local parcels, including explicit all/none | Planned |
@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 27. Unimplemented: 70. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 30. Unimplemented: 67. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
