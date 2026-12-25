@@ -79,3 +79,6 @@ export * from './kits/planning/weekly-goal/index.js';
 export * from './kits/correspondence/ribbon-toggle/index.js';
 export * from './kits/reading-room/book-spine-picker/index.js';
 export * from './kits/dispatch/delivery-milestones/index.js';
+export * from './kits/botanical/paper-texture-slider/index.js';
+export * from './kits/botanical/specimen-drawer/index.js';
+export * from './kits/dispatch/sortable-dispatch-table/index.js';
