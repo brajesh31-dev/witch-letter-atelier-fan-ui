@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Herbarium Matrix contract</title>
+<wla-herbarium-matrix id="a"></wla-herbarium-matrix><wla-herbarium-matrix id="b"></wla-herbarium-matrix><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),cell=(row,col)=>[...a.shadowRoot.querySelectorAll('button')].find(x=>x.dataset.row===row&&x.dataset.col===col);let events=[];const assert=(p,m)=>{if(!p)throw Error(m)};
+try{document.addEventListener('wla-matrix-change',e=>events.push(e.detail));assert(a.shadowRoot.querySelectorAll('button').length===6,'axis intersection count');
+cell('f','c').click();assert(a.selection.row==='f'&&a.selection.column==='c'&&b.selection===null&&events[0].selection.column==='c','genuine isolated coordinate selection');
+a.blocked=[{row:'f',column:'c'}];assert(a.selection===null&&cell('f','c').disabled&&events.length===1,'new blocked square removes effective selection silently');
+cell('f','c').click();assert(events.length===1,'blocked interaction');
+a.rows=[{id:'x',label:'<img>'}];assert(!a.shadowRoot.querySelector('img')&&a.shadowRoot.querySelectorAll('button').length===3,'safe configurable axis');
+a.disabled=true;cell('x','p').click();assert(a.selection===null&&cell('x','p').disabled,'disabled');a.disabled=false;
+a.remove();document.body.append(a);cell('x','s').click();assert(events.length===2&&a.selection.column==='s','reconnect');
+result.value='PASS: herbarium matrix';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
