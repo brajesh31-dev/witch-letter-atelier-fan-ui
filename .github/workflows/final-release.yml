@@ -60,6 +60,12 @@ jobs:
           PY
           python3 tools/build-pages.py
           python3 tools/verify-final-docs.py
+          python3 tools/verify-types.py
+          if command -v tsc >/dev/null 2>&1; then
+            tsc --noEmit --strict --target ES2022 --module NodeNext --moduleResolution NodeNext --lib ES2022,DOM index.d.ts
+          else
+            echo 'Existing TypeScript compiler unavailable; static export gate only'
+          fi
       - name: Build original-only final archives and verify registry integrity
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
