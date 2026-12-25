@@ -4,7 +4,7 @@ An independent, unofficial web-component collection inspired by the gentle fanta
 
 ## Project status
 
-This is an incremental preview, not the finished 97-component library. The target is **97 independent components** from a single random draw. Eighty-one original reusable controls are now verified live, with 82 distinct public code-only package names including umbrella v0.27.0. All individual packages are v0.1.0 except Route Map, corrected and verified at v0.1.1 without modifying historic v0.1.0. All 81 independent hosted browser contracts, aggregate constructor registration and exact public artifact passed. Strict matrix checked 930, 390, and 320 widths with each motion preference, actual trusted keyboard/touch isolation, and all 81 standalone demos at 390 reduced motion with zero page/external errors. Independent direct public interaction checks confirmed Ribbon pointer bound/Space unbound with companion unchanged; Book Letter desk pointer and Archive notes keyboard selection, disabled Index cards and clear restoring none with companion unchanged; Delivery Packed pointer and In transit keyboard expansion, Packed close only, original status counts unchanged and companion no notes, zero site-origin console errors. Actual public gallery81, catalog81, sitemap82, exact new three original runtime bytes and demo SEO metadata verified. Exact archive SHA512 registry integrity and all public listings confirmed; the preceding CodeQL alert was fixed through structured CDP arguments, not dismissed.
+This is an incremental preview, not the finished 97-component library. The target is **97 independent components** from a single random draw. Eighty-four original reusable controls are now verified live, with 85 distinct public code-only package names including umbrella v0.28.0. Every individual package is v0.1.0 except Route Map verified at v0.1.1; historical v0.1.0 remains unchanged. All 84 independent hosted browser contracts and aggregate registration passed, plus strict Pages gallery 930/390/320 with both motion preferences, actual trusted keyboard/touch isolated state, and 84 standalone demos at 390 reduced motion with zero site/external errors. Independent direct public review confirmed Paper Texture keyboard30→35→100, actual grain CSS .3/.35/1 and settled cream mask opacity .7→0, pointer reset30 with companion30; Specimen Fern pointer retrieval and exact Return focus, keyboard return restoring Fern, Rose keyboard retrieval and pointer return exact Rose focus with companion three stored; native dispatch numeric asc2/3/3 and desc3/3/2 stable Garden/Paper tie, date ascending/descending stable ties and only active aria-sort, companion unchanged. Zero site-origin errors. Public gallery84, catalog84, sitemap85, new three exact JS runtime bytes and canonical/social metadata verified. Exact archive SHA512 registry checks and actual public package listings passed. The prior CodeQL alert was fixed through actual structured CDP args; exact latest 84 gallery source scan also passed.
 
 [Open the GitHub Pages preview](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/) · [Browser contract verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51773690494) · [Public Seal Press v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-seal-press).
 
@@ -126,10 +126,13 @@ Mouse interaction must have equivalent keyboard controls. Native controls are pr
 | [Ribbon Toggle](kits/correspondence/ribbon-toggle/README.md) | Correspondence | Native switch toggles fictional bundle binding | Passed |
 | [Book Spine Picker](kits/reading-room/book-spine-picker/README.md) | Reading room | Select available book spine with actual cover contrast | Passed |
 | [Delivery Milestones](kits/dispatch/delivery-milestones/README.md) | Dispatch | Expand independent milestone notes without changing status | Passed |
+| [Paper Texture Slider](kits/botanical/paper-texture-slider/README.md) | Botanical archive | Bounded visual local grain intensity with reset | Passed |
+| [Specimen Drawer](kits/botanical/specimen-drawer/README.md) | Botanical archive | Retrieve one fictional specimen and return with exact focus | Passed |
+| [Sortable Dispatch Table](kits/dispatch/sortable-dispatch-table/README.md) | Dispatch | Native stable destination/date/count table sorting | Passed |
 
 Each implementation controls a different real interaction. An envelope seal is not a stylized equivalent of a time selection, and neither is equivalent to searching and choosing a stationery motif. No decorative variants are counted as additional controls.
 
-[97-component roadmap and honest progress](docs/COMPONENT-ROADMAP.md) · [Eighty-one-component deployment](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51779400538) · [Eighty-one-component package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51779791921).
+[97-component roadmap and honest progress](docs/COMPONENT-ROADMAP.md) · [Eighty-four-component deployment](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51780636388) · [Eighty-four-component package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51781019427).
 
 ## Integration guide
 
@@ -150,7 +153,7 @@ GitHub Pages hosts the incremental gallery from GitHub Actions. The initial live
 npm install @brajesh31-dev/wla-seal-press@0.1.0 --registry=https://npm.pkg.github.com
 ```
 
-The initial three-component, six-component, nine-component, twelve-component, fifteen-component, eighteen-component, twenty-one-component, twenty-four-component, twenty-seven-component, thirty-component, thirty-three-component, thirty-six-component, thirty-nine-component, forty-two-component, forty-five-component, forty-eight-component, fifty-one-component, fifty-four-component, fifty-seven-component, sixty-component, sixty-three-component, sixty-six-component, sixty-nine-component, seventy-two-component, seventy-five-component, seventy-eight-component and eighty-one-component batches were published after browser contract verification covering each component and aggregate registration, plus exact code-only artifact checks. Each registry listing and public visibility was separately confirmed.
+The initial three-component, six-component, nine-component, twelve-component, fifteen-component, eighteen-component, twenty-one-component, twenty-four-component, twenty-seven-component, thirty-component, thirty-three-component, thirty-six-component, thirty-nine-component, forty-two-component, forty-five-component, forty-eight-component, fifty-one-component, fifty-four-component, fifty-seven-component, sixty-component, sixty-three-component, sixty-six-component, sixty-nine-component, seventy-two-component, seventy-five-component, seventy-eight-component, eighty-one-component and eighty-four-component batches were published after browser contract verification covering each component and aggregate registration, plus exact code-only artifact checks. Each registry listing and public visibility was separately confirmed.
 
 | GitHub Package | Version | Install |
 |---|---|---|
@@ -235,9 +238,12 @@ The initial three-component, six-component, nine-component, twelve-component, fi
 | [Ribbon Toggle](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-ribbon-toggle) | 0.1.0 | `npm install @brajesh31-dev/wla-ribbon-toggle@0.1.0 --registry=https://npm.pkg.github.com` |
 | [Book Spine Picker](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-book-spine-picker) | 0.1.0 | `npm install @brajesh31-dev/wla-book-spine-picker@0.1.0 --registry=https://npm.pkg.github.com` |
 | [Delivery Milestones](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-delivery-milestones) | 0.1.0 | `npm install @brajesh31-dev/wla-delivery-milestones@0.1.0 --registry=https://npm.pkg.github.com` |
-| [Umbrella package](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/witch-letter-atelier-ui) | 0.27.0 | `npm install @brajesh31-dev/witch-letter-atelier-ui@0.27.0 --registry=https://npm.pkg.github.com` |
+| [Paper Texture Slider](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-paper-texture-slider) | 0.1.0 | `npm install @brajesh31-dev/wla-paper-texture-slider@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Specimen Drawer](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-specimen-drawer) | 0.1.0 | `npm install @brajesh31-dev/wla-specimen-drawer@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Sortable Dispatch Table](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-sortable-dispatch-table) | 0.1.0 | `npm install @brajesh31-dev/wla-sortable-dispatch-table@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Umbrella package](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/witch-letter-atelier-ui) | 0.28.0 | `npm install @brajesh31-dev/witch-letter-atelier-ui@0.28.0 --registry=https://npm.pkg.github.com` |
 
-[GitHub source prerelease v0.1.0-preview](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v0.1.0-preview) is explicitly non-production. [Publication checks](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51779791921) verified original-code package contents and actual browser instantiation. The v0.27.0 umbrella preview is not a claim that all planned 97 components are complete.
+[GitHub source prerelease v0.1.0-preview](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v0.1.0-preview) is explicitly non-production. [Publication checks](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51781019427) verified original-code package contents and actual browser instantiation. The v0.28.0 umbrella preview is not a claim that all planned 97 components are complete.
 
 ## Quality gates
 
@@ -249,10 +255,12 @@ The initial three-component, six-component, nine-component, twelve-component, fi
 
 ## Quality and security records
 
-- [Strict responsive Pages verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51779400538): 81 components, 6 viewport/motion combinations, actual keyboard/touch, 81 direct demos, zero page/external request errors.
-- [Exact registry integrity](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51779791921): new immutable archives; historical previous versions preserved.
+- [Strict responsive Pages verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51780636388): 84 components, 6 viewport/motion combinations, actual keyboard/touch, 84 direct demos, zero page/external request errors.
+- [Exact registry integrity](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51781019427): new immutable archives; historical previous versions preserved.
 - [CodeQL alert fixed](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/security/code-scanning/1) via actual source correction and analysis, not dismissal.
 - [Changelog](CHANGELOG.md) and [final quality gates](docs/FINAL-QUALITY-GATES.md) distinguish the preview from the target edition.
+
+Latest exact source [CodeQL run 51780636439](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51780636439) completed successfully on the 84 gallery commit. An exact final source scan and actual open-alert check remain mandatory before the 97-control release.
 
 ## Rights and attribution
 
