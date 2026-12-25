@@ -20,3 +20,7 @@ Programmatic assignments are silent; interactive controls emit bubbling composed
 ## Verification
 
 The hosted browser fixture exercises actual component behavior, safe state handling, reconnect, and isolated companion components. A dual-instance demo is available at [Pages](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/kits/dispatch/dispatch-filter/demo.html). MIT covers original source only.
+
+## Native DOM API compatibility correction (v0.2.0)
+
+v0.2.0 uses `matchedRecords` for matched records, restoring native `Element.matches(selector)`. Existing event payload fields and selection/filter semantics are unchanged. The older v0.1.0 archive is retained unchanged and has the historic getter collision. The new code-only install coordinate is `npm install @brajesh31-dev/wla-dispatch-filter@0.2.0 --registry=https://npm.pkg.github.com`; use it only after actual registry publication and integrity verification. The browser contract now asserts actual native DOM method behavior in addition to all previous component interactions.
