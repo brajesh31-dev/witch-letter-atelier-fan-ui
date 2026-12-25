@@ -31,3 +31,6 @@ export * from './kits/dispatch/parcel-dimensions/index.js';
 export * from './kits/botanical/border-insets/index.js';
 export * from './kits/reading-room/reading-drawer/index.js';
 export * from './kits/dispatch/weight-bands/index.js';
+export * from './kits/correspondence/signature-field/index.js';
+export * from './kits/reading-room/chapter-outline/index.js';
+export * from './kits/dispatch/label-format/index.js';
