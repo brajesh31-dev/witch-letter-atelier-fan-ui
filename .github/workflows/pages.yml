@@ -150,6 +150,12 @@ jobs:
           cp kits/reading-room/index-navigator/{index.js,demo.html} _site/kits/reading-room/index-navigator/
           mkdir -p _site/kits/planning/deadline-sorter
           cp kits/planning/deadline-sorter/{index.js,demo.html} _site/kits/planning/deadline-sorter/
+          mkdir -p _site/kits/correspondence/reply-thread
+          cp kits/correspondence/reply-thread/{index.js,demo.html} _site/kits/correspondence/reply-thread/
+          mkdir -p _site/kits/botanical/pattern-tile-picker
+          cp kits/botanical/pattern-tile-picker/{index.js,demo.html} _site/kits/botanical/pattern-tile-picker/
+          mkdir -p _site/kits/planning/workload-gauge
+          cp kits/planning/workload-gauge/{index.js,demo.html} _site/kits/planning/workload-gauge/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
