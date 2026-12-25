@@ -6,7 +6,7 @@ This document separates source work from confirmed public artifacts. A preview i
 
 - All 97 original verified preview controls and 98 public names remain available. Complete 485 source-only guide set is present and matches the reviewed Git blob catalog. Final hosted content checks rerun exact SHA256/Git blob/UTF-8/relative links before any production archive is published.
 - Source umbrella version1.0.0 is the production candidate, not yet a public version or GitHub release. The verified public umbrella remains v0.32.0 until actual release success is recorded.
-- The final production job will require exact successful final-source Pages and CodeQL, current zero open code-scanning alerts, matching separately audited strict TypeScript fixture, and exact registry archive integrity before making immutable release assets public.
+- The final production job will require exact successful final-source Pages and CodeQL, current zero open code-scanning alerts, matching separately audited strict TypeScript fixture, and exact registry archive integrity before making immutable release assets public. The first [final workflow attempt 51790288141](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51790288141) passed prerequisite verification but stopped when npm misinterpreted a relative verified local tarball path as a Git repository shorthand. No final release/tag or umbrella1.0.0 was created. The candidate now resolves the validated existing `.tgz` to an absolute path; fresh final-source checks are required before a new release attempt. Historical archives and the previous failed run remain unchanged.
 
 ## Verified public preview v0.32.0 — all 97 components live
 
