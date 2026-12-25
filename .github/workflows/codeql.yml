@@ -2,7 +2,7 @@ name: CodeQL original component analysis
 on:
   push:
     branches: [main]
-    paths: ['kits/**/*.js', 'kits/**/*.d.ts', 'tools/*.mjs', 'gallery-search.js', 'index.js', '.github/workflows/codeql.yml']
+    paths: ['kits/**/*.js', 'kits/**/*.d.ts', 'kits/**/*.html', 'tools/*.mjs', 'gallery-search.js', 'index.js', 'index.d.ts', 'index.html', '.github/workflows/codeql.yml']
   pull_request:
     branches: [main]
   workflow_dispatch:
