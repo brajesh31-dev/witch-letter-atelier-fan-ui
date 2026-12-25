@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Archive Index Contract</title>
+<wla-archive-index id="a"></wla-archive-index><wla-archive-index id="b" value="fern"></wla-archive-index><output id="result">Pending</output>
+<script type="module">
+import './index.js';
+const a=document.getElementById('a'),b=document.getElementById('b'),result=document.getElementById('result'),check=(p,l)=>{if(!p)throw Error(l)},radios=el=>[...el.shadowRoot.querySelectorAll('input[type=radio]')];let events=[];
+try{
+ document.addEventListener('wla-archive-change',e=>events.push(e.detail));
+ check(radios(a).length===4&&b.value==='fern','initial data');
+ const filter=a.shadowRoot.querySelector('input[type=search]');filter.value='rose';filter.dispatchEvent(new Event('input'));
+ check(radios(a).length===1&&radios(b).length===4,'independent filtering');
+ radios(a)[0].click();check(a.value==='rose'&&b.value==='fern'&&events.length===1,'independent selection');
+ check(events[0].item.name==='Rose border'&&events[0].previous==='','composed payload');
+ a.query='not present';check(radios(a).length===0&&a.value==='rose','selection preserved through filter');
+ a.query='';a.disabled=true;radios(a)[0].click();check(a.value==='rose'&&filter.disabled&&events.length===1,'disabled controls');
+ a.disabled=false;a.remove();document.body.append(a);a.items=[{id:'custom',name:'<img src=x>',description:'text',color:'url(something)'}];check(!a.shadowRoot.querySelector('img')&&a.items[0].color==='#9a8d6b','safe text and color normalization');
+ radios(a)[0].click();check(a.value==='custom'&&events.length===2,'reconnect and replacement');
+ result.value='PASS: archive index contract';document.documentElement.dataset.result='pass';
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
