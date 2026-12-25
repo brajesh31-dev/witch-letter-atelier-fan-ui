@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Annotation List contract</title>
+<wla-annotation-list id="a"></wla-annotation-list><wla-annotation-list id="b"></wla-annotation-list><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),input=a.shadowRoot.querySelector('textarea'),form=a.shadowRoot.querySelector('form');let events=[];const assert=(p,m)=>{if(!p)throw Error(m)},submit=text=>{input.value=text;form.dispatchEvent(new Event('submit',{cancelable:true}))};
+try{document.addEventListener('wla-annotation-change',e=>events.push(e.detail));submit('  First note  ');assert(a.notes[0].text==='First note'&&b.notes.length===0,'trim and isolated creation');
+const id=a.notes[0].id;a.shadowRoot.querySelector('li [data-action=edit]').click();assert(input.value==='First note','edit prefill');submit('<img>');assert(a.notes[0].id===id&&a.notes[0].text==='<img>'&&!a.shadowRoot.querySelector('img')&&events[1].action==='edit','same id and safe literal text');
+a.shadowRoot.querySelector('li [data-action=remove]').click();assert(!a.notes.length&&events[2].action==='remove','delete');
+a.disabled=true;submit('blocked');assert(!a.notes.length&&input.disabled,'disabled');a.disabled=false;
+a.notes=[{id:'note-1',text:'Existing'}];submit('New');assert(a.notes.length===2&&a.notes[0].id!==a.notes[1].id,'stable generated ID avoids collision');a.remove();document.body.append(a);submit('Reconnected');assert(a.notes.length===3&&events.length===5,'single listener after reconnect');
+result.value='PASS: annotation list';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
