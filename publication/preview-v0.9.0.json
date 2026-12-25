@@ -1,0 +1,29 @@
+{
+  "format": "witch-letter-preview-publication-manifest/1",
+  "status": "requested; publication outcome recorded by GitHub Actions",
+  "gallerySource": "3850b5dfdb12b8d030b12a4f0c2868b9b4920bd2",
+  "individualBrowserContractRun": 51753544613,
+  "aggregateBrowserRun": 51753911104,
+  "packages": [
+    {
+      "name": "@brajesh31-dev/wla-address-block",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-herbarium-matrix",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-stage-history",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/witch-letter-atelier-ui",
+      "version": "0.9.0"
+    }
+  ],
+  "registry": "https://npm.pkg.github.com",
+  "licenseScope": "original code only",
+  "knownComponents": 27,
+  "finalTarget": 97
+}
