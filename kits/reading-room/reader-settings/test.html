@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Reader Settings contract</title>
+<wla-reader-settings id="a"></wla-reader-settings><wla-reader-settings id="b"></wla-reader-settings><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),field=n=>a.shadowRoot.querySelector('[data-setting='+n+']');let events=[];const assert=(p,m)=>{if(!p)throw Error(m)},change=(n,v)=>{const f=field(n);f.value=String(v);f.dispatchEvent(new Event(f.tagName==='SELECT'?'change':'input'))};
+try{document.addEventListener('wla-reader-settings-change',e=>events.push(e.detail));change('fontSize',22);assert(a.settings.fontSize===22&&b.settings.fontSize===16&&events[0].field==='fontSize','size isolated event');
+change('spacing',1.25);assert(a.settings.spacing===1.25&&a.shadowRoot.querySelector('.paper').style.getPropertyValue('--tracking')==='1.25px','fraction spacing applied');
+change('face','mono');assert(a.settings.face==='mono','typeface selection');
+a.settings={fontSize:999,lineHeight:100,face:'invalid'};assert(a.settings.fontSize===28&&a.settings.lineHeight===120&&a.settings.face==='serif'&&events.length===3,'bounds and silent programmatic changes');
+a.disabled=true;change('fontSize',18);assert(a.settings.fontSize===28&&events.length===3,'disabled');a.disabled=false;
+a.shadowRoot.querySelector('button').click();assert(a.settings.fontSize===16&&a.settings.spacing===0&&events[3].field==='reset','reset');
+a.remove();document.body.append(a);change('lineHeight',180);assert(a.settings.lineHeight===180&&events.length===5,'reconnect');
+result.value='PASS: reader settings';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
