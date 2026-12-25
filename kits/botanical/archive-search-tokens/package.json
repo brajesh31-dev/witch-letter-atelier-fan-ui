@@ -1,6 +1,6 @@
 {
   "name": "@brajesh31-dev/wla-archive-search-tokens",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Combine multiple normalized search terms and show actual matching records.",
   "type": "module",
   "main": "./index.js",
