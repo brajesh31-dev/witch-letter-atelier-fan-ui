@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Letter Seal — Witch Letter Atelier</title>
+<style>
+body{margin:0;background:#e7dcc8;color:#332c27;font:1rem Georgia,serif}main{max-width:960px;margin:auto;padding:clamp(1rem,4vw,3rem)}h1{font-size:clamp(2rem,6vw,4rem);line-height:1;margin:0 0 1rem}
+.demos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2rem}
+header{border-bottom:2px double;padding-bottom:1.5rem;margin-bottom:2rem}
+.eyebrow{font:700 .75rem system-ui;letter-spacing:.15em;text-transform:uppercase;color:#7b3c43}
+</style>
+<main><header><p class="eyebrow">Witch Letter Atelier • Correspondence</p><h1>Close the flap.<br>Press the seal.</h1>
+<p>Two independent letters drawn in original botanical ink. Each stamp travels across its own envelope.</p></header>
+<div class="demos">
+<wla-seal-press recipient="Garden keeper"><span slot="title">Morning letter</span>Choose a seal when this note is ready to leave the writing desk.</wla-seal-press>
+<wla-seal-press sealed recipient="Archivist" style="--wla-seal:#4a6858"><span slot="title">Archive letter</span>Re-open this envelope independently without touching the morning letter.</wla-seal-press>
+</div><p><a href="../../../README.md">Project scope</a></p></main>
+<script type="module" src="./index.js"></script>
+</html>
