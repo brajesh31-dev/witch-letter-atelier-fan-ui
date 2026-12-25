@@ -20,3 +20,7 @@ Programmatic assignments are silent; user events bubble and are composed. Disabl
 ## Verification
 
 The hosted browser fixture exercises actual interactions, safe state handling, disabled behavior, reconnect, and isolated companion components. A dual-instance demo is available at [Pages](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/kits/correspondence/contact-picker/demo.html). MIT covers original source only.
+
+## Native DOM API compatibility correction (v0.2.0)
+
+v0.2.0 uses `matchedContacts` for matched records, restoring native `Element.matches(selector)`. Existing event payload fields and selection/filter semantics are unchanged. The older v0.1.0 archive is retained unchanged and has the historic getter collision. The new code-only install coordinate is `npm install @brajesh31-dev/wla-contact-picker@0.2.0 --registry=https://npm.pkg.github.com`; use it only after actual registry publication and integrity verification. The browser contract now asserts actual native DOM method behavior in addition to all previous component interactions.
