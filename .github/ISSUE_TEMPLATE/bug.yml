@@ -1,0 +1,31 @@
+name: Component behavior bug
+description: Report a reproducible defect in an existing control
+title: "[Bug]: "
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Component name and revision
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction with non-sensitive sample data
+      description: Include browser/version and keyboard or pointer steps.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected versus observed behavior
+      description: Describe what changed in visible state or event payload.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Safety and duplication
+      options:
+        - label: I checked prior issues and omitted credentials and private data.
+          required: true
