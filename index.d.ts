@@ -40,3 +40,6 @@ export * from './kits/planning/resource-assignment/index.js';
 export * from './kits/botanical/color-harmony/index.js';
 export * from './kits/correspondence/postmark-clock/index.js';
 export * from './kits/planning/overlap-checker/index.js';
+export * from './kits/botanical/bookplate-editor/index.js';
+export * from './kits/dispatch/delivery-calendar/index.js';
+export * from './kits/reading-room/footnote-viewer/index.js';
