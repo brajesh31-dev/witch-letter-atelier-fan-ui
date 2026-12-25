@@ -1,0 +1,29 @@
+{
+  "format": "witch-letter-preview-publication-manifest/1",
+  "status": "requested; publication outcome recorded by GitHub Actions",
+  "gallerySource": "13c4418d6bea8b61e6846074a8f262bb8263389e",
+  "individualBrowserContractRun": 51772274813,
+  "aggregateBrowserRun": 51772413625,
+  "packages": [
+    {
+      "name": "@brajesh31-dev/wla-letter-stack",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-flower-calendar",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-task-priority",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/witch-letter-atelier-ui",
+      "version": "0.24.0"
+    }
+  ],
+  "registry": "https://npm.pkg.github.com",
+  "licenseScope": "original code only",
+  "knownComponents": 72,
+  "finalTarget": 97
+}
