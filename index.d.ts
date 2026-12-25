@@ -28,3 +28,6 @@ export * from './kits/planning/stage-history/index.js';
 export * from './kits/correspondence/letter-pagination/index.js';
 export * from './kits/botanical/specimen-sort/index.js';
 export * from './kits/dispatch/parcel-dimensions/index.js';
+export * from './kits/botanical/border-insets/index.js';
+export * from './kits/reading-room/reading-drawer/index.js';
+export * from './kits/dispatch/weight-bands/index.js';
