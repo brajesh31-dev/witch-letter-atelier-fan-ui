@@ -23,4 +23,4 @@ Verify exact 0.10 + 0.20 equals 30 integer cents, precision rejection, removal, 
 
 ## Installation
 
-Planned code-only package: `npm install @brajesh31-dev/wla-atelier-budget --registry=https://npm.pkg.github.com`. Until publication is verified, use source. License: original code MIT only.
+Public [GitHub code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-atelier-budget): `npm install @brajesh31-dev/wla-atelier-budget@0.1.0 --registry=https://npm.pkg.github.com`. Exact code-only inventory, actual hosted browser fixture and package publication passed in [Actions 51751756957](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51751756957). Public deployed JS and standalone demo matched hosted browser-tested source byte-for-byte in the [twenty-one-control gallery](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/?v=d2e2810). License: original code MIT only.
