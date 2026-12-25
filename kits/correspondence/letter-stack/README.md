@@ -4,7 +4,7 @@ Reorder caller-supplied fictional draft records with pointer drag and accessible
 
 ## Install and use
 
-Planned code-only package: `npm install @brajesh31-dev/wla-letter-stack --registry=https://npm.pkg.github.com`. Until publication is verified, use source.
+[Public code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-letter-stack): `npm install @brajesh31-dev/wla-letter-stack@0.1.0 --registry=https://npm.pkg.github.com`. Publication and unauthenticated package listing confirmed. [Hosted package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51772661865); [live Pages verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51772623497).
 
 ```html
 <script type="module" src="./index.js"></script>
