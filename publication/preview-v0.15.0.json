@@ -1,0 +1,29 @@
+{
+  "format": "witch-letter-preview-publication-manifest/1",
+  "status": "requested; publication outcome recorded by GitHub Actions",
+  "gallerySource": "b55beb476076734138f925a612690225d2408714",
+  "individualBrowserContractRun": 51761586855,
+  "aggregateBrowserRun": 51761750080,
+  "packages": [
+    {
+      "name": "@brajesh31-dev/wla-bookplate-editor",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-delivery-calendar",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-footnote-viewer",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/witch-letter-atelier-ui",
+      "version": "0.15.0"
+    }
+  ],
+  "registry": "https://npm.pkg.github.com",
+  "licenseScope": "original code only",
+  "knownComponents": 45,
+  "finalTarget": 97
+}
