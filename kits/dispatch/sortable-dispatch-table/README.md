@@ -4,7 +4,7 @@ Sort a native fictional dispatch register by destination, scheduled date or parc
 
 ## Installation and usage
 
-Planned code-only package: `npm install @brajesh31-dev/wla-sortable-dispatch-table --registry=https://npm.pkg.github.com`. Use source until publication is verified.
+[Public code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-sortable-dispatch-table): `npm install @brajesh31-dev/wla-sortable-dispatch-table@0.1.0 --registry=https://npm.pkg.github.com`. Exact archive SHA512 and independent public listing verified via [hosted registry run](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51781019427) and [strict Pages verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51780636388).
 
 ```html
 <script type="module" src="./index.js"></script>
