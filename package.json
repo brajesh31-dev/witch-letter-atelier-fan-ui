@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.16.0",
-  "description": "Incremental original native web component preview: forty-eight verified stationery controls",
+  "version": "0.17.0",
+  "description": "Incremental original native web component preview: fifty-one verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -201,6 +201,18 @@
     "./page-zoom": {
       "types": "./kits/reading-room/page-zoom/index.d.ts",
       "import": "./kits/reading-room/page-zoom/index.js"
+    },
+    "./stamp-composer": {
+      "types": "./kits/correspondence/stamp-composer/index.d.ts",
+      "import": "./kits/correspondence/stamp-composer/index.js"
+    },
+    "./archive-search-tokens": {
+      "types": "./kits/botanical/archive-search-tokens/index.d.ts",
+      "import": "./kits/botanical/archive-search-tokens/index.js"
+    },
+    "./compartment-selector": {
+      "types": "./kits/dispatch/compartment-selector/index.d.ts",
+      "import": "./kits/dispatch/compartment-selector/index.js"
     }
   },
   "files": [
@@ -303,7 +315,13 @@
     "kits/botanical/catalog-breadcrumbs/index.js",
     "kits/botanical/catalog-breadcrumbs/index.d.ts",
     "kits/reading-room/page-zoom/index.js",
-    "kits/reading-room/page-zoom/index.d.ts"
+    "kits/reading-room/page-zoom/index.d.ts",
+    "kits/correspondence/stamp-composer/index.js",
+    "kits/correspondence/stamp-composer/index.d.ts",
+    "kits/botanical/archive-search-tokens/index.js",
+    "kits/botanical/archive-search-tokens/index.d.ts",
+    "kits/dispatch/compartment-selector/index.js",
+    "kits/dispatch/compartment-selector/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
