@@ -49,6 +49,14 @@ jobs:
           assert not any(p.endswith(('.js','.mjs','.ts','.html')) or p=='.github/workflows/codeql.yml' for p in code_changes), code_changes
           alerts=json.loads(subprocess.check_output(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/code-scanning/alerts?state=open&ref=refs%2Fheads%2Fmain&per_page=100"],text=True))
           assert isinstance(alerts,list) and not alerts, 'Open CodeQL alerts block final publication'
+          type_id=m['verifiedTypecheckRun']
+          type_sha=m['verifiedTypecheckSource']
+          assert isinstance(type_id,int) and type_id>0
+          assert len(type_sha)==40 and all(c in '0123456789abcdef' for c in type_sha)
+          t=json.loads(subprocess.check_output(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{type_id}"],text=True))
+          assert t['head_sha']==type_sha and t['conclusion']=='success' and t['name']=='Isolated pinned TypeScript declaration consumer'
+          type_changes=subprocess.check_output(['git','diff','--name-only',type_sha,sha],text=True).splitlines()
+          assert not any(p.endswith('.d.ts') or p.startswith('tools/typecheck/') or p=='.github/workflows/typecheck.yml' for p in type_changes), type_changes
           changed=subprocess.check_output(['git','diff','--name-only',sha,'HEAD'],text=True).splitlines()
           guides={'API-STATE.md','ACCESSIBILITY.md','INSTALLATION.md','TROUBLESHOOTING.md','WORKED-EXAMPLE.md'}
           assert all(p=='publication/final-v1.0.0.json' or p.startswith('docs/') or (p.startswith('kits/') and len(Path(p).parts)==4 and Path(p).name in guides) for p in changed), changed
@@ -61,11 +69,6 @@ jobs:
           python3 tools/build-pages.py
           python3 tools/verify-final-docs.py
           python3 tools/verify-types.py
-          if command -v tsc >/dev/null 2>&1; then
-            tsc --noEmit --strict --target ES2022 --module NodeNext --moduleResolution NodeNext --lib ES2022,DOM index.d.ts
-          else
-            echo 'Existing TypeScript compiler unavailable; static export gate only'
-          fi
       - name: Build original-only final archives and verify registry integrity
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
