@@ -67,3 +67,6 @@ export * from './kits/planning/appointment-choice/index.js';
 export * from './kits/correspondence/message-status/index.js';
 export * from './kits/botanical/stencil-mirror/index.js';
 export * from './kits/planning/progress-compare/index.js';
+export * from './kits/correspondence/letter-stack/index.js';
+export * from './kits/botanical/flower-calendar/index.js';
+export * from './kits/planning/task-priority/index.js';
