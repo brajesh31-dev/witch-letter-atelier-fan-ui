@@ -1,0 +1,24 @@
+name: Component enhancement
+description: Propose distinct useful behavior or a new component contract
+title: "[Enhancement]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User need and current limitation
+    validations:
+      required: true
+  - type: textarea
+    id: contract
+    attributes:
+      label: Proposed control, properties, state and events
+      description: Explain what makes this distinct from existing controls.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Testable acceptance criteria
+      description: Include keyboard access and responsive/reduced-motion expectations.
+    validations:
+      required: true
