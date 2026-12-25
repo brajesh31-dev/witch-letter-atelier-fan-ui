@@ -16,3 +16,6 @@ export * from './kits/dispatch/timeline-range/index.js';
 export * from './kits/reading-room/annotation-list/index.js';
 export * from './kits/botanical/archive-shelves/index.js';
 export * from './kits/planning/day-schedule/index.js';
+export * from './kits/correspondence/envelope-sizer/index.js';
+export * from './kits/reading-room/reader-settings/index.js';
+export * from './kits/planning/atelier-budget/index.js';
