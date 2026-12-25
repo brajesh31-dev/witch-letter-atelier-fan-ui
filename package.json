@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.13.0",
-  "description": "Incremental original native web component preview: thirty-nine verified stationery controls",
+  "version": "0.14.0",
+  "description": "Incremental original native web component preview: forty-two verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -165,6 +165,18 @@
     "./resource-assignment": {
       "types": "./kits/planning/resource-assignment/index.d.ts",
       "import": "./kits/planning/resource-assignment/index.js"
+    },
+    "./color-harmony": {
+      "types": "./kits/botanical/color-harmony/index.d.ts",
+      "import": "./kits/botanical/color-harmony/index.js"
+    },
+    "./postmark-clock": {
+      "types": "./kits/correspondence/postmark-clock/index.d.ts",
+      "import": "./kits/correspondence/postmark-clock/index.js"
+    },
+    "./overlap-checker": {
+      "types": "./kits/planning/overlap-checker/index.d.ts",
+      "import": "./kits/planning/overlap-checker/index.js"
     }
   },
   "files": [
@@ -249,7 +261,13 @@
     "kits/dispatch/route-map/index.js",
     "kits/dispatch/route-map/index.d.ts",
     "kits/planning/resource-assignment/index.js",
-    "kits/planning/resource-assignment/index.d.ts"
+    "kits/planning/resource-assignment/index.d.ts",
+    "kits/botanical/color-harmony/index.js",
+    "kits/botanical/color-harmony/index.d.ts",
+    "kits/correspondence/postmark-clock/index.js",
+    "kits/correspondence/postmark-clock/index.d.ts",
+    "kits/planning/overlap-checker/index.js",
+    "kits/planning/overlap-checker/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
