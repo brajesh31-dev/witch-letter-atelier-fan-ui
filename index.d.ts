@@ -19,3 +19,6 @@ export * from './kits/planning/day-schedule/index.js';
 export * from './kits/correspondence/envelope-sizer/index.js';
 export * from './kits/reading-room/reader-settings/index.js';
 export * from './kits/planning/atelier-budget/index.js';
+export * from './kits/correspondence/fold-layout/index.js';
+export * from './kits/dispatch/pickup-queue/index.js';
+export * from './kits/reading-room/reading-ruler/index.js';
