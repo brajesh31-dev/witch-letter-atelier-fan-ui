@@ -2,7 +2,7 @@ name: Deploy verified atelier preview
 on:
   push:
     branches: [main]
-    paths: ['index.html', 'gallery.css', 'robots.txt', 'sitemap.xml', '.github/workflows/pages.yml']
+    paths: ['index.html', 'gallery.css']
   workflow_dispatch:
 concurrency:
   group: pages
@@ -28,7 +28,7 @@ jobs:
           curl --fail --silent http://127.0.0.1:8767/gallery.css >/dev/null
           browser="$(command -v google-chrome || command -v chromium || true)"
           test -x "$browser"
-          for fixture in $(find kits -name test.html); do
+          for fixture in $(find kits -name '*test.html'); do
             "$browser" --headless --disable-gpu --dump-dom --virtual-time-budget=3000 "http://127.0.0.1:8767/$fixture" > /tmp/wla-contract.html
             grep -q 'data-result="pass"' /tmp/wla-contract.html
           done
@@ -42,6 +42,12 @@ jobs:
           mkdir -p _site/kits/dispatch/dispatch-window _site/kits/botanical/archive-index
           cp kits/dispatch/dispatch-window/{index.js,demo.html} _site/kits/dispatch/dispatch-window/
           cp kits/botanical/archive-index/{index.js,demo.html} _site/kits/botanical/archive-index/
+          mkdir -p _site/kits/correspondence/letter-composer
+          cp kits/correspondence/letter-composer/{index.js,demo.html} _site/kits/correspondence/letter-composer/
+          mkdir -p _site/kits/dispatch/route-sequence
+          cp kits/dispatch/route-sequence/{index.js,demo.html} _site/kits/dispatch/route-sequence/
+          mkdir -p _site/kits/botanical/palette-compare
+          cp kits/botanical/palette-compare/{index.js,demo.html} _site/kits/botanical/palette-compare/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
