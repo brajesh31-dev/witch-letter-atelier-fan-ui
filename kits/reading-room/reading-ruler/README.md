@@ -23,4 +23,4 @@ Verify initial bounds, next/range actions, current line aria semantics, companio
 
 ## Installation
 
-Planned code-only package: `npm install @brajesh31-dev/wla-reading-ruler --registry=https://npm.pkg.github.com`. Until publication is verified, use source. License: original code MIT only.
+Public [GitHub code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-reading-ruler): `npm install @brajesh31-dev/wla-reading-ruler@0.1.0 --registry=https://npm.pkg.github.com`. Hosted browser contract, exact inventory and registry publication passed in [Actions 51752902256](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51752902256). Public deployed JS and standalone demo match the tested source byte-for-byte in the [twenty-four-control gallery](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/?v=89522b7). License: original code MIT only.
