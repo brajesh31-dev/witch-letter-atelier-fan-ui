@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.2.0",
-  "description": "Incremental original native web component preview: six verified stationery controls",
+  "version": "0.3.0",
+  "description": "Incremental original native web component preview: nine verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -33,6 +33,18 @@
     "./palette-compare": {
       "types": "./kits/botanical/palette-compare/index.d.ts",
       "import": "./kits/botanical/palette-compare/index.js"
+    },
+    "./reading-bookmark": {
+      "types": "./kits/reading-room/reading-bookmark/index.d.ts",
+      "import": "./kits/reading-room/reading-bookmark/index.js"
+    },
+    "./date-range": {
+      "types": "./kits/planning/date-range/index.d.ts",
+      "import": "./kits/planning/date-range/index.js"
+    },
+    "./workroom-board": {
+      "types": "./kits/planning/workroom-board/index.d.ts",
+      "import": "./kits/planning/workroom-board/index.js"
     }
   },
   "files": [
@@ -51,7 +63,13 @@
     "kits/dispatch/route-sequence/index.js",
     "kits/dispatch/route-sequence/index.d.ts",
     "kits/botanical/palette-compare/index.js",
-    "kits/botanical/palette-compare/index.d.ts"
+    "kits/botanical/palette-compare/index.d.ts",
+    "kits/reading-room/reading-bookmark/index.js",
+    "kits/reading-room/reading-bookmark/index.d.ts",
+    "kits/planning/date-range/index.js",
+    "kits/planning/date-range/index.d.ts",
+    "kits/planning/workroom-board/index.js",
+    "kits/planning/workroom-board/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
