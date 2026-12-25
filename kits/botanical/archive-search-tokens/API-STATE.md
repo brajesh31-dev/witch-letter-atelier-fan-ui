@@ -4,7 +4,11 @@
 
 Build a local archive filter with independently removable terms; useful for searchable herbarium labels without a remote search backend.
 
-items accepts up to 500 unique records with title and ≤30 tags; tokens at most 12 unique nonempty NFKC-normalized case-insensitive terms. matches is read-only AND intersection across title/tag substrings. User add/remove/clear emits wla-search-tokens-change with previous,tokens,matching IDs,action.
+items accepts up to 500 unique records with title and ≤30 tags; tokens at most 12 unique nonempty NFKC-normalized case-insensitive terms. matchedItems is read-only AND intersection across title/tag substrings. User add/remove/clear emits wla-search-tokens-change with previous,tokens,matching IDs,action.
+
+## Native API compatibility
+
+Corrected v0.2.0 replaces the historical v0.1.0 result getter `matches` with `matchedItems`, restoring native DOM `Element.matches(selector)`. The component event payload and selection/filter semantics are unchanged. Historical v0.1.0 remains immutable; update public getter usage for the corrected version. The event detail field `matches` remains a list of matching IDs; only the host getter changes.
 
 ## Exact typed surface
 
@@ -12,7 +16,7 @@ The module registers `wla-archive-search-tokens`. The typed declarations in the 
 
 ```ts
 export interface TokenArchiveItem {id:string;title:string;tags:string[]}
-export declare class WlaArchiveSearchTokens extends HTMLElement { items:TokenArchiveItem[]; tokens:string[]; readonly matches:TokenArchiveItem[]; disabled:boolean; }
+export declare class WlaArchiveSearchTokens extends HTMLElement { items:TokenArchiveItem[]; tokens:string[]; readonly matchedItems:TokenArchiveItem[]; disabled:boolean; }
 declare global { interface HTMLElementTagNameMap { "wla-archive-search-tokens": WlaArchiveSearchTokens } }
 ```
 
