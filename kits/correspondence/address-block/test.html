@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Address Block contract</title>
+<wla-address-block id="a"></wla-address-block><wla-address-block id="b"></wla-address-block><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),field=n=>a.shadowRoot.querySelector('[data-field='+n+']');let events=[];const assert=(p,m)=>{if(!p)throw Error(m)},edit=(n,v)=>{field(n).value=v;field(n).dispatchEvent(new Event('input'))};
+try{document.addEventListener('wla-address-change',e=>events.push(e.detail));assert(a.missing.length===3&&!a.valid,'initial required fields');
+edit('recipient','Fictional courier');edit('street','Garden desk');edit('city','Booktown');assert(a.valid&&!b.valid&&events[2].valid&&a.missing.length===0,'required field validation isolated');
+a.address={recipient:'<img>',postal:'X1'};assert(!a.shadowRoot.querySelector('img')&&a.shadowRoot.querySelector('.address').textContent.includes('<img>')&&events.length===3,'literal safe preview and silent assignment');
+a.disabled=true;edit('street','Blocked');assert(a.address.street==='Garden desk'&&field('street').disabled,'disabled');a.disabled=false;
+a.shadowRoot.querySelector('button').click();assert(!a.valid&&events[3].field==='clear','clear returns validation');
+a.remove();document.body.append(a);edit('recipient','Local reader');assert(events.length===5&&a.address.recipient==='Local reader','reconnect');
+result.value='PASS: address block';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
