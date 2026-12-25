@@ -1,0 +1,33 @@
+name: Isolated pinned TypeScript declaration consumer
+on:
+  push:
+    branches: [main]
+    paths: ['index.d.ts', 'kits/**/*.d.ts', 'tools/typecheck/**', '.github/workflows/typecheck.yml']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: typecheck-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  typecheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install exactly reviewed compiler without lifecycle scripts
+        working-directory: tools/typecheck
+        run: npm ci --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.org
+      - name: Audit only isolated locked compiler dependencies
+        working-directory: tools/typecheck
+        run: npm audit --package-lock-only --ignore-scripts --audit-level=low --registry=https://registry.npmjs.org --json
+      - name: Compile real aggregate TypeScript consumer and declarations with no emission
+        working-directory: tools/typecheck
+        run: |
+          set -euo pipefail
+          node node_modules/typescript/bin/tsc --version
+          node node_modules/typescript/bin/tsc -p tsconfig.json
