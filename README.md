@@ -4,7 +4,7 @@ An independent, unofficial web-component collection inspired by the gentle fanta
 
 ## Project status
 
-This is an incremental preview, not the finished 97-component library. The target is **97 independent components** from a single random draw. Three original reusable components now have passing hosted browser fixtures; the gallery now deploys all three of them, and all three controls and the umbrella package are individually confirmed public in GitHub Packages v0.1.0.
+This is an incremental preview, not the finished 97-component library. The target is **97 independent components** from a single random draw. Six original reusable components now have passing hosted browser fixtures, separate packages, and direct public gallery interaction checks. All six component packages are public v0.1.0; the umbrella package is public v0.2.0.
 
 [Open the GitHub Pages preview](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/) · [Browser contract verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51742733651) · [Public Seal Press v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-seal-press).
 
@@ -44,6 +44,12 @@ Mouse interaction must have equivalent keyboard controls. Native controls are pr
 
 Each implementation controls a different real interaction. An envelope seal is not a stylized equivalent of a time selection, and neither is equivalent to searching and choosing a stationery motif. No decorative variants are counted as additional controls.
 
+| [Letter Composer](kits/correspondence/letter-composer/README.md) | Correspondence | Grapheme-aware local draft editor, reactive limit, clear event | Passed |
+| [Route Sequence](kits/dispatch/route-sequence/README.md) | Dispatch | Move stops and restore focus with composed order event | Passed |
+| [Palette Compare](kits/botanical/palette-compare/README.md) | Botanical | Relative luminance contrast calculation and color swap | Passed |
+
+[97-component roadmap and honest progress](docs/COMPONENT-ROADMAP.md) · [Six-component deployment](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51744973238) · [Six-component package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51745059620).
+
 ## Integration guide
 
 Use native module imports in a document or bundler targeting browsers with Custom Elements v1 and DOM support. Each module registers one unique custom-element name. The modules do not require global styles, a framework, or dependencies. Import only what your application uses. For example:
@@ -70,7 +76,10 @@ The two independent controls and the umbrella package were published after a sec
 | [Seal Press](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-seal-press) | 0.1.0 | `npm install @brajesh31-dev/wla-seal-press@0.1.0 --registry=https://npm.pkg.github.com` |
 | [Dispatch Window](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-dispatch-window) | 0.1.0 | `npm install @brajesh31-dev/wla-dispatch-window@0.1.0 --registry=https://npm.pkg.github.com` |
 | [Archive Index](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-archive-index) | 0.1.0 | `npm install @brajesh31-dev/wla-archive-index@0.1.0 --registry=https://npm.pkg.github.com` |
-| [Umbrella package](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/witch-letter-atelier-ui) | 0.1.0 | `npm install @brajesh31-dev/witch-letter-atelier-ui@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Letter Composer](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-letter-composer) | 0.1.0 | `npm install @brajesh31-dev/wla-letter-composer@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Route Sequence](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-route-sequence) | 0.1.0 | `npm install @brajesh31-dev/wla-route-sequence@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Palette Compare](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-palette-compare) | 0.1.0 | `npm install @brajesh31-dev/wla-palette-compare@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Umbrella package](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/witch-letter-atelier-ui) | 0.2.0 | `npm install @brajesh31-dev/witch-letter-atelier-ui@0.2.0 --registry=https://npm.pkg.github.com` |
 
 [GitHub source prerelease v0.1.0-preview](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v0.1.0-preview) is explicitly non-production. [Publication checks](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51743584416) verified original-code package contents and actual browser instantiation. Package v0.1.0 is not a claim that all planned 97 components are complete.
 
