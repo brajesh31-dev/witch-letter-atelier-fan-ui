@@ -126,6 +126,12 @@ jobs:
           cp kits/dispatch/delivery-calendar/{index.js,demo.html} _site/kits/dispatch/delivery-calendar/
           mkdir -p _site/kits/reading-room/footnote-viewer
           cp kits/reading-room/footnote-viewer/{index.js,demo.html} _site/kits/reading-room/footnote-viewer/
+          mkdir -p _site/kits/correspondence/correspondence-tabs
+          cp kits/correspondence/correspondence-tabs/{index.js,demo.html} _site/kits/correspondence/correspondence-tabs/
+          mkdir -p _site/kits/botanical/catalog-breadcrumbs
+          cp kits/botanical/catalog-breadcrumbs/{index.js,demo.html} _site/kits/botanical/catalog-breadcrumbs/
+          mkdir -p _site/kits/reading-room/page-zoom
+          cp kits/reading-room/page-zoom/{index.js,demo.html} _site/kits/reading-room/page-zoom/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
