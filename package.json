@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.7.0",
-  "description": "Incremental original native web component preview: twenty-one verified stationery controls",
+  "version": "0.8.0",
+  "description": "Incremental original native web component preview: twenty-four verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -93,6 +93,18 @@
     "./atelier-budget": {
       "types": "./kits/planning/atelier-budget/index.d.ts",
       "import": "./kits/planning/atelier-budget/index.js"
+    },
+    "./fold-layout": {
+      "types": "./kits/correspondence/fold-layout/index.d.ts",
+      "import": "./kits/correspondence/fold-layout/index.js"
+    },
+    "./pickup-queue": {
+      "types": "./kits/dispatch/pickup-queue/index.d.ts",
+      "import": "./kits/dispatch/pickup-queue/index.js"
+    },
+    "./reading-ruler": {
+      "types": "./kits/reading-room/reading-ruler/index.d.ts",
+      "import": "./kits/reading-room/reading-ruler/index.js"
     }
   },
   "files": [
@@ -141,7 +153,13 @@
     "kits/reading-room/reader-settings/index.js",
     "kits/reading-room/reader-settings/index.d.ts",
     "kits/planning/atelier-budget/index.js",
-    "kits/planning/atelier-budget/index.d.ts"
+    "kits/planning/atelier-budget/index.d.ts",
+    "kits/correspondence/fold-layout/index.js",
+    "kits/correspondence/fold-layout/index.d.ts",
+    "kits/dispatch/pickup-queue/index.js",
+    "kits/dispatch/pickup-queue/index.d.ts",
+    "kits/reading-room/reading-ruler/index.js",
+    "kits/reading-room/reading-ruler/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
