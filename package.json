@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.5.0",
-  "description": "Incremental original native web component preview: fifteen verified stationery controls",
+  "version": "0.6.0",
+  "description": "Incremental original native web component preview: eighteen verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -69,6 +69,18 @@
     "./timeline-range": {
       "types": "./kits/dispatch/timeline-range/index.d.ts",
       "import": "./kits/dispatch/timeline-range/index.js"
+    },
+    "./annotation-list": {
+      "types": "./kits/reading-room/annotation-list/index.d.ts",
+      "import": "./kits/reading-room/annotation-list/index.js"
+    },
+    "./archive-shelves": {
+      "types": "./kits/botanical/archive-shelves/index.d.ts",
+      "import": "./kits/botanical/archive-shelves/index.js"
+    },
+    "./day-schedule": {
+      "types": "./kits/planning/day-schedule/index.d.ts",
+      "import": "./kits/planning/day-schedule/index.js"
     }
   },
   "files": [
@@ -105,7 +117,13 @@
     "kits/botanical/herbarium-tag-builder/index.js",
     "kits/botanical/herbarium-tag-builder/index.d.ts",
     "kits/dispatch/timeline-range/index.js",
-    "kits/dispatch/timeline-range/index.d.ts"
+    "kits/dispatch/timeline-range/index.d.ts",
+    "kits/reading-room/annotation-list/index.js",
+    "kits/reading-room/annotation-list/index.d.ts",
+    "kits/botanical/archive-shelves/index.js",
+    "kits/botanical/archive-shelves/index.d.ts",
+    "kits/planning/day-schedule/index.js",
+    "kits/planning/day-schedule/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
