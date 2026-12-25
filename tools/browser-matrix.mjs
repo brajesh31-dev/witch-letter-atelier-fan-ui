@@ -55,6 +55,7 @@ try{
   for(const width of [930,390,320])for(const reduced of [false,true]){
     await viewport(width,reduced);
     const result=await navigate('index.html',tags);
+    assert(result.width===width,'actual gallery viewport width '+result.width+' expected '+width);
     assert(result.reduce===reduced,'motion preference not applied');
     // Host gallery search must narrow actual section visibility and reset accurately.
     const search=await evaluate(`(()=>{const f=document.querySelector('#catalog-filter'),q=f?.querySelector('input');if(!q)return null;q.value='zzzz-unmatched-phrase';q.dispatchEvent(new Event('input'));const empty=[...document.querySelectorAll('section.gallery')].every(s=>s.hidden);q.value='';q.dispatchEvent(new Event('input'));return {empty,all:[...document.querySelectorAll('section.gallery')].every(s=>!s.hidden)}})()`);
@@ -62,7 +63,7 @@ try{
     console.log('Gallery',width,reduced?'reduce':'motion',tags.length,'dual instances');
   }
   await viewport(390,true);
-  for(const c of catalog.components){const result=await navigate(c.demo,[c.tag]);assert(result.reduce,'demo reduced motion');console.log('Standalone',c.tag,result.width,'dual instances')}
+  for(const c of catalog.components){const result=await navigate(c.demo,[c.tag]);assert(result.reduce&&result.width===390,'actual demo viewport/motion mismatch '+c.tag+' '+result.width);console.log('Standalone',c.tag,result.width,'dual instances')}
   assert(errors.length===0,'browser errors: '+errors.join('\n'));
   assert(external.length===0,'unexpected external requests: '+external.join('\n'));
   assert(httpErrors.length===0,'HTTP errors: '+httpErrors.join('\n'));
