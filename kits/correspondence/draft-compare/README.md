@@ -23,4 +23,4 @@ Check an inserted/replaced line, exact unchanged sequence, edits, safe literal t
 
 ## Installation
 
-Planned code-only package: `npm install @brajesh31-dev/wla-draft-compare --registry=https://npm.pkg.github.com`. Until publication is verified, use source. License: original code MIT only.
+Public [GitHub code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-draft-compare): `npm install @brajesh31-dev/wla-draft-compare@0.1.0 --registry=https://npm.pkg.github.com`. Exact package inventory, browser fixture and registry publication passed in [Actions 51748697611](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51748697611). Public deployed JS and demo matched browser-tested source; direct interaction was verified on the [fifteen-control gallery](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/?v=fbc43a6). License: original code MIT only.
