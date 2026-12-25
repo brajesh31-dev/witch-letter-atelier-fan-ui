@@ -162,6 +162,12 @@ jobs:
           cp kits/botanical/paper-gauge/{index.js,demo.html} _site/kits/botanical/paper-gauge/
           mkdir -p _site/kits/reading-room/text-preview-truncation
           cp kits/reading-room/text-preview-truncation/{index.js,demo.html} _site/kits/reading-room/text-preview-truncation/
+          mkdir -p _site/kits/correspondence/contact-picker
+          cp kits/correspondence/contact-picker/{index.js,demo.html} _site/kits/correspondence/contact-picker/
+          mkdir -p _site/kits/reading-room/page-spread
+          cp kits/reading-room/page-spread/{index.js,demo.html} _site/kits/reading-room/page-spread/
+          mkdir -p _site/kits/planning/appointment-choice
+          cp kits/planning/appointment-choice/{index.js,demo.html} _site/kits/planning/appointment-choice/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
