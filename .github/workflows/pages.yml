@@ -108,6 +108,12 @@ jobs:
           cp kits/reading-room/chapter-outline/{index.js,demo.html} _site/kits/reading-room/chapter-outline/
           mkdir -p _site/kits/dispatch/label-format
           cp kits/dispatch/label-format/{index.js,demo.html} _site/kits/dispatch/label-format/
+          mkdir -p _site/kits/correspondence/envelope-insert
+          cp kits/correspondence/envelope-insert/{index.js,demo.html} _site/kits/correspondence/envelope-insert/
+          mkdir -p _site/kits/dispatch/route-map
+          cp kits/dispatch/route-map/{index.js,demo.html} _site/kits/dispatch/route-map/
+          mkdir -p _site/kits/planning/resource-assignment
+          cp kits/planning/resource-assignment/{index.js,demo.html} _site/kits/planning/resource-assignment/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
