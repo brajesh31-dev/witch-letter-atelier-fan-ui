@@ -2,6 +2,7 @@ name: Deploy verified atelier preview
 on:
   push:
     branches: [main]
+    paths: ['index.html', 'gallery.css', 'robots.txt', 'sitemap.xml', '.github/workflows/pages.yml']
   workflow_dispatch:
 concurrency:
   group: pages
@@ -38,6 +39,9 @@ jobs:
           cp index.html gallery.css robots.txt sitemap.xml _site/
           mkdir -p _site/kits/correspondence/seal-press
           cp kits/correspondence/seal-press/{index.js,demo.html} _site/kits/correspondence/seal-press/
+          mkdir -p _site/kits/dispatch/dispatch-window _site/kits/botanical/archive-index
+          cp kits/dispatch/dispatch-window/{index.js,demo.html} _site/kits/dispatch/dispatch-window/
+          cp kits/botanical/archive-index/{index.js,demo.html} _site/kits/botanical/archive-index/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
