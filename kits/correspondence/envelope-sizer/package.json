@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/wla-envelope-sizer",
+  "version": "0.1.0",
+  "description": "Evaluate a flat document rectangle against standard envelope sizes, testing straight and rotated fits with clearance.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui.git",
+    "directory": "kits/correspondence/envelope-sizer"
+  }
+}
