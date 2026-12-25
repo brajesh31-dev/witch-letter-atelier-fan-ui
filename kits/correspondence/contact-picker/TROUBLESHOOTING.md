@@ -6,7 +6,7 @@ A missing selected item in filtered matches does not necessarily mean deselectio
 
 ## Reproduce with the public contract
 
-contacts ≤500 unique IDs/name/role; query NFKC case-insensitive literal name or role match; selected ID/null; contact and matches read-only. Selection persists when hidden by filter; clear resets selection/focus. User choose/clear emits wla-contact-change previous,selected,contact.
+contacts ≤500 unique IDs/name/role; query NFKC case-insensitive literal name or role match; selected ID/null; contact and matchedContacts read-only. Selection persists when hidden by filter; clear resets selection/focus. User choose/clear emits wla-contact-change previous,selected,contact.
 
 Open the smallest local demo and verify the [worked fixture](WORKED-EXAMPLE.md). Confirm that the exact `wla-contact-picker` element is registered and imports the correct version, then check the normalized public state and native user interaction in isolation. A property change and a user action can have different event behavior; the [typed contract](API-STATE.md) gives the supported fields.
 
