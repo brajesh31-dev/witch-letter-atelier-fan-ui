@@ -30,7 +30,12 @@ jobs:
           curl --retry 5 --retry-connrefused --fail --silent http://127.0.0.1:8767/ >/dev/null
           browser="$(command -v google-chrome || command -v chromium || true)"
           test -x "$browser"
-          for fixture in $(find kits -name '*test.html'); do
+          for fixture in $(find kits -name '*test.html' | sort); do
+            echo "Testing $fixture"
             "$browser" --headless --disable-gpu --dump-dom --virtual-time-budget=3000 "http://127.0.0.1:8767/$fixture" > /tmp/wla-contract.html
-            grep -q 'data-result="pass"' /tmp/wla-contract.html
+            if ! grep -q 'data-result="pass"' /tmp/wla-contract.html; then
+              echo "Browser contract failed: $fixture"
+              sed -n '1,30p' /tmp/wla-contract.html
+              exit 1
+            fi
           done
