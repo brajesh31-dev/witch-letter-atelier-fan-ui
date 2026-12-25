@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.19.0",
-  "description": "Incremental original native web component preview: fifty-seven verified stationery controls",
+  "version": "0.20.0",
+  "description": "Incremental original native web component preview: sixty verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -237,6 +237,18 @@
     "./deadline-sorter": {
       "types": "./kits/planning/deadline-sorter/index.d.ts",
       "import": "./kits/planning/deadline-sorter/index.js"
+    },
+    "./reply-thread": {
+      "types": "./kits/correspondence/reply-thread/index.d.ts",
+      "import": "./kits/correspondence/reply-thread/index.js"
+    },
+    "./pattern-tile-picker": {
+      "types": "./kits/botanical/pattern-tile-picker/index.d.ts",
+      "import": "./kits/botanical/pattern-tile-picker/index.js"
+    },
+    "./workload-gauge": {
+      "types": "./kits/planning/workload-gauge/index.d.ts",
+      "import": "./kits/planning/workload-gauge/index.js"
     }
   },
   "files": [
@@ -357,7 +369,13 @@
     "kits/reading-room/index-navigator/index.js",
     "kits/reading-room/index-navigator/index.d.ts",
     "kits/planning/deadline-sorter/index.js",
-    "kits/planning/deadline-sorter/index.d.ts"
+    "kits/planning/deadline-sorter/index.d.ts",
+    "kits/correspondence/reply-thread/index.js",
+    "kits/correspondence/reply-thread/index.d.ts",
+    "kits/botanical/pattern-tile-picker/index.js",
+    "kits/botanical/pattern-tile-picker/index.d.ts",
+    "kits/planning/workload-gauge/index.js",
+    "kits/planning/workload-gauge/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
