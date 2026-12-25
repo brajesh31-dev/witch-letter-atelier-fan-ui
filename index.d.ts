@@ -25,3 +25,6 @@ export * from './kits/reading-room/reading-ruler/index.js';
 export * from './kits/correspondence/address-block/index.js';
 export * from './kits/botanical/herbarium-matrix/index.js';
 export * from './kits/planning/stage-history/index.js';
+export * from './kits/correspondence/letter-pagination/index.js';
+export * from './kits/botanical/specimen-sort/index.js';
+export * from './kits/dispatch/parcel-dimensions/index.js';
