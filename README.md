@@ -4,7 +4,7 @@ An independent, unofficial web-component collection inspired by the gentle fanta
 
 ## Project status
 
-This is an incremental preview, not the finished 97-component library. The target is **97 independent components** from a single random draw. Eighty-four original reusable controls are now verified live, with 85 distinct public code-only package names including umbrella v0.28.0. Every individual package is v0.1.0 except Route Map verified at v0.1.1; historical v0.1.0 remains unchanged. All 84 independent hosted browser contracts and aggregate registration passed, plus strict Pages gallery 930/390/320 with both motion preferences, actual trusted keyboard/touch isolated state, and 84 standalone demos at 390 reduced motion with zero site/external errors. Independent direct public review confirmed Paper Texture keyboard30→35→100, actual grain CSS .3/.35/1 and settled cream mask opacity .7→0, pointer reset30 with companion30; Specimen Fern pointer retrieval and exact Return focus, keyboard return restoring Fern, Rose keyboard retrieval and pointer return exact Rose focus with companion three stored; native dispatch numeric asc2/3/3 and desc3/3/2 stable Garden/Paper tie, date ascending/descending stable ties and only active aria-sort, companion unchanged. Zero site-origin errors. Public gallery84, catalog84, sitemap85, new three exact JS runtime bytes and canonical/social metadata verified. Exact archive SHA512 registry checks and actual public package listings passed. The prior CodeQL alert was fixed through actual structured CDP args; exact latest 84 gallery source scan also passed.
+This is an incremental preview, not the finished 97-component library. The target is **97 independent components** from a single random draw. Eighty-seven original reusable controls are verified live, with 88 distinct public code-only package names including umbrella v0.29.0. The 87 standalone public names are v0.1.0 except Route Map verified at v0.1.1; historical editions remain immutable. All 87 independent fixtures, aggregate constructors, deterministic export uniqueness (204 distinct declaration names), strict Pages gallery six viewport/motion combinations and 87 standalone demos passed. Actual public gallery87/catalog87/sitemap88, exact new runtime bytes and canonical/social metadata verified. Independent direct QA confirmed Destination valid pointer/keyboard pairs, incompatible disabled and companion none; Reading End120/120, total20 clamps20/20, reset0/20 companion30/120; task-scoped separate drafts and literal markup-looking note content, remove Fold note while Archive persists, exact focus, isolated companion. Zero site-origin console errors. Exact preview archive SHA512 and actual public listings confirmed. **Known preview type limitation:** a dedicated pinned TypeScript5.9.3 consumer compilation exposed historical native Element `matches`, `before`, `after` getter conflicts in five published packages. The isolated compiler audit found zero vulnerabilities, but the compile is not yet passing. Source compatibility corrections are underway and will receive new immutable standalone versions; no production release before actual corrected compiler/browser/package gates pass. Umbrella v0.29.0 fixes the previous v0.28.0 aggregate duplicate `Specimen` type through explicit `DrawerSpecimen` alias; the historical v0.28.0 archive remains unchanged.
 
 [Open the GitHub Pages preview](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/) · [Browser contract verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51773690494) · [Public Seal Press v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-seal-press).
 
@@ -129,10 +129,13 @@ Mouse interaction must have equivalent keyboard controls. Native controls are pr
 | [Paper Texture Slider](kits/botanical/paper-texture-slider/README.md) | Botanical archive | Bounded visual local grain intensity with reset | Passed |
 | [Specimen Drawer](kits/botanical/specimen-drawer/README.md) | Botanical archive | Retrieve one fictional specimen and return with exact focus | Passed |
 | [Sortable Dispatch Table](kits/dispatch/sortable-dispatch-table/README.md) | Dispatch | Native stable destination/date/count table sorting | Passed |
+| [Destination Matrix](kits/dispatch/destination-matrix/README.md) | Dispatch | Choose only permitted fictional destination-route pairs | Passed |
+| [Reading Progress](kits/reading-room/reading-progress/README.md) | Reading room | Actual bounded completed page counts and ratio | Passed |
+| [Task Notes](kits/planning/task-notes/README.md) | Atelier planning | Task-local notes and independently preserved drafts | Passed |
 
 Each implementation controls a different real interaction. An envelope seal is not a stylized equivalent of a time selection, and neither is equivalent to searching and choosing a stationery motif. No decorative variants are counted as additional controls.
 
-[97-component roadmap and honest progress](docs/COMPONENT-ROADMAP.md) · [Eighty-four-component deployment](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51780636388) · [Eighty-four-component package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51781019427).
+[97-component roadmap and honest progress](docs/COMPONENT-ROADMAP.md) · [Eighty-seven-component deployment](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51782597036) · [Eighty-seven-component package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51783003235).
 
 ## Integration guide
 
@@ -153,7 +156,7 @@ GitHub Pages hosts the incremental gallery from GitHub Actions. The initial live
 npm install @brajesh31-dev/wla-seal-press@0.1.0 --registry=https://npm.pkg.github.com
 ```
 
-The initial three-component, six-component, nine-component, twelve-component, fifteen-component, eighteen-component, twenty-one-component, twenty-four-component, twenty-seven-component, thirty-component, thirty-three-component, thirty-six-component, thirty-nine-component, forty-two-component, forty-five-component, forty-eight-component, fifty-one-component, fifty-four-component, fifty-seven-component, sixty-component, sixty-three-component, sixty-six-component, sixty-nine-component, seventy-two-component, seventy-five-component, seventy-eight-component, eighty-one-component and eighty-four-component batches were published after browser contract verification covering each component and aggregate registration, plus exact code-only artifact checks. Each registry listing and public visibility was separately confirmed.
+The initial three-component, six-component, nine-component, twelve-component, fifteen-component, eighteen-component, twenty-one-component, twenty-four-component, twenty-seven-component, thirty-component, thirty-three-component, thirty-six-component, thirty-nine-component, forty-two-component, forty-five-component, forty-eight-component, fifty-one-component, fifty-four-component, fifty-seven-component, sixty-component, sixty-three-component, sixty-six-component, sixty-nine-component, seventy-two-component, seventy-five-component, seventy-eight-component, eighty-one-component, eighty-four-component and eighty-seven-component batches were published after browser contract verification covering each component and aggregate registration, plus exact code-only artifact checks. Each registry listing and public visibility was separately confirmed.
 
 | GitHub Package | Version | Install |
 |---|---|---|
@@ -241,9 +244,12 @@ The initial three-component, six-component, nine-component, twelve-component, fi
 | [Paper Texture Slider](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-paper-texture-slider) | 0.1.0 | `npm install @brajesh31-dev/wla-paper-texture-slider@0.1.0 --registry=https://npm.pkg.github.com` |
 | [Specimen Drawer](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-specimen-drawer) | 0.1.0 | `npm install @brajesh31-dev/wla-specimen-drawer@0.1.0 --registry=https://npm.pkg.github.com` |
 | [Sortable Dispatch Table](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-sortable-dispatch-table) | 0.1.0 | `npm install @brajesh31-dev/wla-sortable-dispatch-table@0.1.0 --registry=https://npm.pkg.github.com` |
-| [Umbrella package](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/witch-letter-atelier-ui) | 0.28.0 | `npm install @brajesh31-dev/witch-letter-atelier-ui@0.28.0 --registry=https://npm.pkg.github.com` |
+| [Destination Matrix](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-destination-matrix) | 0.1.0 | `npm install @brajesh31-dev/wla-destination-matrix@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Reading Progress](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-reading-progress) | 0.1.0 | `npm install @brajesh31-dev/wla-reading-progress@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Task Notes](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-task-notes) | 0.1.0 | `npm install @brajesh31-dev/wla-task-notes@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Umbrella package](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/witch-letter-atelier-ui) | 0.29.0 | `npm install @brajesh31-dev/witch-letter-atelier-ui@0.29.0 --registry=https://npm.pkg.github.com` |
 
-[GitHub source prerelease v0.1.0-preview](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v0.1.0-preview) is explicitly non-production. [Publication checks](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51781019427) verified original-code package contents and actual browser instantiation. The v0.28.0 umbrella preview is not a claim that all planned 97 components are complete.
+[GitHub source prerelease v0.1.0-preview](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v0.1.0-preview) is explicitly non-production. [Publication checks](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51783003235) verified original-code package contents and actual browser instantiation. The v0.29.0 umbrella preview is not a claim that all planned 97 components are complete.
 
 ## Quality gates
 
@@ -255,12 +261,12 @@ The initial three-component, six-component, nine-component, twelve-component, fi
 
 ## Quality and security records
 
-- [Strict responsive Pages verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51780636388): 84 components, 6 viewport/motion combinations, actual keyboard/touch, 84 direct demos, zero page/external request errors.
-- [Exact registry integrity](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51781019427): new immutable archives; historical previous versions preserved.
+- [Strict responsive Pages verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51782597036): 87 components, 6 viewport/motion combinations, actual keyboard/touch, 87 direct demos, zero page/external request errors.
+- [Exact registry integrity](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51783003235): new immutable archives; historical previous versions preserved.
 - [CodeQL alert fixed](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/security/code-scanning/1) via actual source correction and analysis, not dismissal.
 - [Changelog](CHANGELOG.md) and [final quality gates](docs/FINAL-QUALITY-GATES.md) distinguish the preview from the target edition.
 
-Latest exact source [CodeQL run 51780636439](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51780636439) completed successfully on the 84 gallery commit. An exact final source scan and actual open-alert check remain mandatory before the 97-control release.
+Latest exact source [CodeQL run 51782597042](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51782597042) succeeded on the 87 gallery commit. [Isolated TypeScript baseline](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51783085767) audit passed zero vulnerabilities; strict noEmit identified the native method collisions described above. An exact final source scan and actual open-alert check remain mandatory before the 97-control release.
 
 ## Rights and attribution
 
