@@ -13,7 +13,11 @@ PATH = re.compile(r"kits/([a-z]+(?:-[a-z]+)*)/([a-z]+(?:-[a-z]+)*)/index\.js")
 SLUG = re.compile(r"wla-[a-z]+(?:-[a-z]+)*")
 
 def metadata(source: str, title: str, url: str, description: str) -> str:
-    # Source demos keep their content. Insert only missing page-specific metadata.
+    # Original demo content remains unchanged; a one-column gallery grid must use
+    # a zero-minimum flexible track so intrinsic controls cannot stretch the viewport.
+    source = source.replace("main{display:grid;gap:1rem}",
+                            "main{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}")
+    # Insert only missing page-specific metadata.
     additions = []
     if not re.search(r'<meta\s+[^>]*name=["\']viewport["\']', source, re.I):
         additions.append('<meta name="viewport" content="width=device-width,initial-scale=1">')
