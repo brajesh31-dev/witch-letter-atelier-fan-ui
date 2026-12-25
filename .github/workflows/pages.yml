@@ -2,7 +2,7 @@ name: Deploy verified atelier preview
 on:
   push:
     branches: [main]
-    paths: ['index.html', 'gallery.css']
+    paths: ['index.html', 'gallery.css', 'gallery-search.js', 'robots.txt']
   workflow_dispatch:
 concurrency:
   group: pages
@@ -12,7 +12,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Verify browser contracts before deployment
@@ -32,160 +32,19 @@ jobs:
             "$browser" --headless --disable-gpu --dump-dom --virtual-time-budget=3000 "http://127.0.0.1:8767/$fixture" > /tmp/wla-contract.html
             grep -q 'data-result="pass"' /tmp/wla-contract.html
           done
-      - name: Assemble public preview without package metadata or test fixtures
+      - name: Generate exact public catalog, sitemap and canonical demo metadata
+        run: python3 tools/build-pages.py
+      - name: Verify public artifact across desktop, mobile and reduced motion
         shell: bash
         run: |
-          mkdir -p _site
-          cp index.html gallery.css robots.txt sitemap.xml _site/
-          mkdir -p _site/kits/correspondence/seal-press
-          cp kits/correspondence/seal-press/{index.js,demo.html} _site/kits/correspondence/seal-press/
-          mkdir -p _site/kits/dispatch/dispatch-window _site/kits/botanical/archive-index
-          cp kits/dispatch/dispatch-window/{index.js,demo.html} _site/kits/dispatch/dispatch-window/
-          cp kits/botanical/archive-index/{index.js,demo.html} _site/kits/botanical/archive-index/
-          mkdir -p _site/kits/correspondence/letter-composer
-          cp kits/correspondence/letter-composer/{index.js,demo.html} _site/kits/correspondence/letter-composer/
-          mkdir -p _site/kits/dispatch/route-sequence
-          cp kits/dispatch/route-sequence/{index.js,demo.html} _site/kits/dispatch/route-sequence/
-          mkdir -p _site/kits/botanical/palette-compare
-          cp kits/botanical/palette-compare/{index.js,demo.html} _site/kits/botanical/palette-compare/
-          mkdir -p _site/kits/reading-room/reading-bookmark
-          cp kits/reading-room/reading-bookmark/{index.js,demo.html} _site/kits/reading-room/reading-bookmark/
-          mkdir -p _site/kits/planning/date-range
-          cp kits/planning/date-range/{index.js,demo.html} _site/kits/planning/date-range/
-          mkdir -p _site/kits/planning/workroom-board
-          cp kits/planning/workroom-board/{index.js,demo.html} _site/kits/planning/workroom-board/
-          mkdir -p _site/kits/correspondence/stationery-grid
-          cp kits/correspondence/stationery-grid/{index.js,demo.html} _site/kits/correspondence/stationery-grid/
-          mkdir -p _site/kits/reading-room/reading-timer
-          cp kits/reading-room/reading-timer/{index.js,demo.html} _site/kits/reading-room/reading-timer/
-          mkdir -p _site/kits/planning/inventory-editor
-          cp kits/planning/inventory-editor/{index.js,demo.html} _site/kits/planning/inventory-editor/
-          mkdir -p _site/kits/correspondence/draft-compare
-          cp kits/correspondence/draft-compare/{index.js,demo.html} _site/kits/correspondence/draft-compare/
-          mkdir -p _site/kits/botanical/herbarium-tag-builder
-          cp kits/botanical/herbarium-tag-builder/{index.js,demo.html} _site/kits/botanical/herbarium-tag-builder/
-          mkdir -p _site/kits/dispatch/timeline-range
-          cp kits/dispatch/timeline-range/{index.js,demo.html} _site/kits/dispatch/timeline-range/
-          mkdir -p _site/kits/reading-room/annotation-list
-          cp kits/reading-room/annotation-list/{index.js,demo.html} _site/kits/reading-room/annotation-list/
-          mkdir -p _site/kits/botanical/archive-shelves
-          cp kits/botanical/archive-shelves/{index.js,demo.html} _site/kits/botanical/archive-shelves/
-          mkdir -p _site/kits/planning/day-schedule
-          cp kits/planning/day-schedule/{index.js,demo.html} _site/kits/planning/day-schedule/
-          mkdir -p _site/kits/correspondence/envelope-sizer
-          cp kits/correspondence/envelope-sizer/{index.js,demo.html} _site/kits/correspondence/envelope-sizer/
-          mkdir -p _site/kits/reading-room/reader-settings
-          cp kits/reading-room/reader-settings/{index.js,demo.html} _site/kits/reading-room/reader-settings/
-          mkdir -p _site/kits/planning/atelier-budget
-          cp kits/planning/atelier-budget/{index.js,demo.html} _site/kits/planning/atelier-budget/
-          mkdir -p _site/kits/correspondence/fold-layout
-          cp kits/correspondence/fold-layout/{index.js,demo.html} _site/kits/correspondence/fold-layout/
-          mkdir -p _site/kits/dispatch/pickup-queue
-          cp kits/dispatch/pickup-queue/{index.js,demo.html} _site/kits/dispatch/pickup-queue/
-          mkdir -p _site/kits/reading-room/reading-ruler
-          cp kits/reading-room/reading-ruler/{index.js,demo.html} _site/kits/reading-room/reading-ruler/
-          mkdir -p _site/kits/correspondence/address-block
-          cp kits/correspondence/address-block/{index.js,demo.html} _site/kits/correspondence/address-block/
-          mkdir -p _site/kits/botanical/herbarium-matrix
-          cp kits/botanical/herbarium-matrix/{index.js,demo.html} _site/kits/botanical/herbarium-matrix/
-          mkdir -p _site/kits/planning/stage-history
-          cp kits/planning/stage-history/{index.js,demo.html} _site/kits/planning/stage-history/
-          mkdir -p _site/kits/correspondence/letter-pagination
-          cp kits/correspondence/letter-pagination/{index.js,demo.html} _site/kits/correspondence/letter-pagination/
-          mkdir -p _site/kits/botanical/specimen-sort
-          cp kits/botanical/specimen-sort/{index.js,demo.html} _site/kits/botanical/specimen-sort/
-          mkdir -p _site/kits/dispatch/parcel-dimensions
-          cp kits/dispatch/parcel-dimensions/{index.js,demo.html} _site/kits/dispatch/parcel-dimensions/
-          mkdir -p _site/kits/botanical/border-insets
-          cp kits/botanical/border-insets/{index.js,demo.html} _site/kits/botanical/border-insets/
-          mkdir -p _site/kits/reading-room/reading-drawer
-          cp kits/reading-room/reading-drawer/{index.js,demo.html} _site/kits/reading-room/reading-drawer/
-          mkdir -p _site/kits/dispatch/weight-bands
-          cp kits/dispatch/weight-bands/{index.js,demo.html} _site/kits/dispatch/weight-bands/
-          mkdir -p _site/kits/correspondence/signature-field
-          cp kits/correspondence/signature-field/{index.js,demo.html} _site/kits/correspondence/signature-field/
-          mkdir -p _site/kits/reading-room/chapter-outline
-          cp kits/reading-room/chapter-outline/{index.js,demo.html} _site/kits/reading-room/chapter-outline/
-          mkdir -p _site/kits/dispatch/label-format
-          cp kits/dispatch/label-format/{index.js,demo.html} _site/kits/dispatch/label-format/
-          mkdir -p _site/kits/correspondence/envelope-insert
-          cp kits/correspondence/envelope-insert/{index.js,demo.html} _site/kits/correspondence/envelope-insert/
-          mkdir -p _site/kits/dispatch/route-map
-          cp kits/dispatch/route-map/{index.js,demo.html} _site/kits/dispatch/route-map/
-          mkdir -p _site/kits/planning/resource-assignment
-          cp kits/planning/resource-assignment/{index.js,demo.html} _site/kits/planning/resource-assignment/
-          mkdir -p _site/kits/botanical/color-harmony
-          cp kits/botanical/color-harmony/{index.js,demo.html} _site/kits/botanical/color-harmony/
-          mkdir -p _site/kits/correspondence/postmark-clock
-          cp kits/correspondence/postmark-clock/{index.js,demo.html} _site/kits/correspondence/postmark-clock/
-          mkdir -p _site/kits/planning/overlap-checker
-          cp kits/planning/overlap-checker/{index.js,demo.html} _site/kits/planning/overlap-checker/
-          mkdir -p _site/kits/botanical/bookplate-editor
-          cp kits/botanical/bookplate-editor/{index.js,demo.html} _site/kits/botanical/bookplate-editor/
-          mkdir -p _site/kits/dispatch/delivery-calendar
-          cp kits/dispatch/delivery-calendar/{index.js,demo.html} _site/kits/dispatch/delivery-calendar/
-          mkdir -p _site/kits/reading-room/footnote-viewer
-          cp kits/reading-room/footnote-viewer/{index.js,demo.html} _site/kits/reading-room/footnote-viewer/
-          mkdir -p _site/kits/correspondence/correspondence-tabs
-          cp kits/correspondence/correspondence-tabs/{index.js,demo.html} _site/kits/correspondence/correspondence-tabs/
-          mkdir -p _site/kits/botanical/catalog-breadcrumbs
-          cp kits/botanical/catalog-breadcrumbs/{index.js,demo.html} _site/kits/botanical/catalog-breadcrumbs/
-          mkdir -p _site/kits/reading-room/page-zoom
-          cp kits/reading-room/page-zoom/{index.js,demo.html} _site/kits/reading-room/page-zoom/
-          mkdir -p _site/kits/correspondence/stamp-composer
-          cp kits/correspondence/stamp-composer/{index.js,demo.html} _site/kits/correspondence/stamp-composer/
-          mkdir -p _site/kits/botanical/archive-search-tokens
-          cp kits/botanical/archive-search-tokens/{index.js,demo.html} _site/kits/botanical/archive-search-tokens/
-          mkdir -p _site/kits/dispatch/compartment-selector
-          cp kits/dispatch/compartment-selector/{index.js,demo.html} _site/kits/dispatch/compartment-selector/
-          mkdir -p _site/kits/correspondence/ink-swatch
-          cp kits/correspondence/ink-swatch/{index.js,demo.html} _site/kits/correspondence/ink-swatch/
-          mkdir -p _site/kits/dispatch/parcel-compare
-          cp kits/dispatch/parcel-compare/{index.js,demo.html} _site/kits/dispatch/parcel-compare/
-          mkdir -p _site/kits/planning/planning-summary
-          cp kits/planning/planning-summary/{index.js,demo.html} _site/kits/planning/planning-summary/
-          mkdir -p _site/kits/dispatch/label-duplex
-          cp kits/dispatch/label-duplex/{index.js,demo.html} _site/kits/dispatch/label-duplex/
-          mkdir -p _site/kits/reading-room/index-navigator
-          cp kits/reading-room/index-navigator/{index.js,demo.html} _site/kits/reading-room/index-navigator/
-          mkdir -p _site/kits/planning/deadline-sorter
-          cp kits/planning/deadline-sorter/{index.js,demo.html} _site/kits/planning/deadline-sorter/
-          mkdir -p _site/kits/correspondence/reply-thread
-          cp kits/correspondence/reply-thread/{index.js,demo.html} _site/kits/correspondence/reply-thread/
-          mkdir -p _site/kits/botanical/pattern-tile-picker
-          cp kits/botanical/pattern-tile-picker/{index.js,demo.html} _site/kits/botanical/pattern-tile-picker/
-          mkdir -p _site/kits/planning/workload-gauge
-          cp kits/planning/workload-gauge/{index.js,demo.html} _site/kits/planning/workload-gauge/
-          mkdir -p _site/kits/dispatch/route-legend
-          cp kits/dispatch/route-legend/{index.js,demo.html} _site/kits/dispatch/route-legend/
-          mkdir -p _site/kits/botanical/paper-gauge
-          cp kits/botanical/paper-gauge/{index.js,demo.html} _site/kits/botanical/paper-gauge/
-          mkdir -p _site/kits/reading-room/text-preview-truncation
-          cp kits/reading-room/text-preview-truncation/{index.js,demo.html} _site/kits/reading-room/text-preview-truncation/
-          mkdir -p _site/kits/correspondence/contact-picker
-          cp kits/correspondence/contact-picker/{index.js,demo.html} _site/kits/correspondence/contact-picker/
-          mkdir -p _site/kits/reading-room/page-spread
-          cp kits/reading-room/page-spread/{index.js,demo.html} _site/kits/reading-room/page-spread/
-          mkdir -p _site/kits/planning/appointment-choice
-          cp kits/planning/appointment-choice/{index.js,demo.html} _site/kits/planning/appointment-choice/
-          mkdir -p _site/kits/correspondence/message-status
-          cp kits/correspondence/message-status/{index.js,demo.html} _site/kits/correspondence/message-status/
-          mkdir -p _site/kits/botanical/stencil-mirror
-          cp kits/botanical/stencil-mirror/{index.js,demo.html} _site/kits/botanical/stencil-mirror/
-          mkdir -p _site/kits/planning/progress-compare
-          cp kits/planning/progress-compare/{index.js,demo.html} _site/kits/planning/progress-compare/
-          mkdir -p _site/kits/correspondence/letter-stack
-          cp kits/correspondence/letter-stack/{index.js,demo.html} _site/kits/correspondence/letter-stack/
-          mkdir -p _site/kits/botanical/flower-calendar
-          cp kits/botanical/flower-calendar/{index.js,demo.html} _site/kits/botanical/flower-calendar/
-          mkdir -p _site/kits/planning/task-priority
-          cp kits/planning/task-priority/{index.js,demo.html} _site/kits/planning/task-priority/
-          mkdir -p _site/kits/botanical/pressed-leaf-accordion
-          cp kits/botanical/pressed-leaf-accordion/{index.js,demo.html} _site/kits/botanical/pressed-leaf-accordion/
-          mkdir -p _site/kits/dispatch/parcel-counter
-          cp kits/dispatch/parcel-counter/{index.js,demo.html} _site/kits/dispatch/parcel-counter/
-          mkdir -p _site/kits/reading-room/quote-card
-          cp kits/reading-room/quote-card/{index.js,demo.html} _site/kits/reading-room/quote-card/
+          set -euo pipefail
+          python3 -m http.server 8767 --bind 127.0.0.1 --directory _site >/tmp/wla-artifact.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          curl --retry 5 --retry-connrefused --fail --silent http://127.0.0.1:8767/catalog.json >/dev/null
+          export BROWSER="$(command -v google-chrome || command -v chromium || true)"
+          test -x "$BROWSER"
+          node tools/browser-matrix.mjs _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
