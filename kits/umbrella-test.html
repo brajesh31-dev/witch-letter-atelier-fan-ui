@@ -5,14 +5,15 @@
 <wla-stationery-grid></wla-stationery-grid><wla-reading-timer></wla-reading-timer><wla-inventory-editor></wla-inventory-editor>
 <wla-draft-compare></wla-draft-compare><wla-herbarium-tag-builder></wla-herbarium-tag-builder><wla-timeline-range></wla-timeline-range>
 <wla-annotation-list></wla-annotation-list><wla-archive-shelves></wla-archive-shelves><wla-day-schedule></wla-day-schedule>
+<wla-envelope-sizer></wla-envelope-sizer><wla-reader-settings></wla-reader-settings><wla-atelier-budget></wla-atelier-budget>
 <output id="result">Pending</output>
 <script type="module">
-import {WlaSealPress,WlaDispatchWindow,WlaArchiveIndex,WlaLetterComposer,WlaRouteSequence,WlaPaletteCompare,WlaReadingBookmark,WlaDateRange,WlaWorkroomBoard,WlaStationeryGrid,WlaReadingTimer,WlaInventoryEditor,WlaDraftCompare,WlaHerbariumTagBuilder,WlaTimelineRange,WlaAnnotationList,WlaArchiveShelves,WlaDaySchedule} from '../index.js';
+import {WlaSealPress,WlaDispatchWindow,WlaArchiveIndex,WlaLetterComposer,WlaRouteSequence,WlaPaletteCompare,WlaReadingBookmark,WlaDateRange,WlaWorkroomBoard,WlaStationeryGrid,WlaReadingTimer,WlaInventoryEditor,WlaDraftCompare,WlaHerbariumTagBuilder,WlaTimelineRange,WlaAnnotationList,WlaArchiveShelves,WlaDaySchedule,WlaEnvelopeSizer,WlaReaderSettings,WlaAtelierBudget} from '../index.js';
 const result=document.querySelector('#result');
 try{
- for(const [name,ctor] of [['wla-seal-press',WlaSealPress],['wla-dispatch-window',WlaDispatchWindow],['wla-archive-index',WlaArchiveIndex],['wla-letter-composer',WlaLetterComposer],['wla-route-sequence',WlaRouteSequence],['wla-palette-compare',WlaPaletteCompare],['wla-reading-bookmark',WlaReadingBookmark],['wla-date-range',WlaDateRange],['wla-workroom-board',WlaWorkroomBoard],['wla-stationery-grid',WlaStationeryGrid],['wla-reading-timer',WlaReadingTimer],['wla-inventory-editor',WlaInventoryEditor],['wla-draft-compare',WlaDraftCompare],['wla-herbarium-tag-builder',WlaHerbariumTagBuilder],['wla-timeline-range',WlaTimelineRange],['wla-annotation-list',WlaAnnotationList],['wla-archive-shelves',WlaArchiveShelves],['wla-day-schedule',WlaDaySchedule]]){
+ for(const [name,ctor] of [['wla-seal-press',WlaSealPress],['wla-dispatch-window',WlaDispatchWindow],['wla-archive-index',WlaArchiveIndex],['wla-letter-composer',WlaLetterComposer],['wla-route-sequence',WlaRouteSequence],['wla-palette-compare',WlaPaletteCompare],['wla-reading-bookmark',WlaReadingBookmark],['wla-date-range',WlaDateRange],['wla-workroom-board',WlaWorkroomBoard],['wla-stationery-grid',WlaStationeryGrid],['wla-reading-timer',WlaReadingTimer],['wla-inventory-editor',WlaInventoryEditor],['wla-draft-compare',WlaDraftCompare],['wla-herbarium-tag-builder',WlaHerbariumTagBuilder],['wla-timeline-range',WlaTimelineRange],['wla-annotation-list',WlaAnnotationList],['wla-archive-shelves',WlaArchiveShelves],['wla-day-schedule',WlaDaySchedule],['wla-envelope-sizer',WlaEnvelopeSizer],['wla-reader-settings',WlaReaderSettings],['wla-atelier-budget',WlaAtelierBudget]]){
   if(customElements.get(name)!==ctor||!(document.querySelector(name) instanceof ctor))throw Error('Registration failed: '+name);
  }
- result.value='PASS: all eighteen independent custom-element constructors loaded from umbrella import';document.documentElement.dataset.result='pass';
+ result.value='PASS: all twenty-one independent custom-element constructors loaded from umbrella import';document.documentElement.dataset.result='pass';
 }catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
 </script></html>
