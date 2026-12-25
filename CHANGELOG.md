@@ -2,6 +2,13 @@
 
 This document separates source work from confirmed public artifacts. A preview is not a production release; no number in an unpublished source tree is a claim of public availability. Individual package versions remain immutable. An independently verified correction receives a new patch version rather than altering an existing archive.
 
+## Verified public preview v0.29.0
+
+- 87 original standalone controls live with 88 public package names including umbrella v0.29.0, Destination Matrix, Reading Progress and Task Notes v0.1.0. Direct public QA confirmed valid/incompatible pairs, actual dependent progress clamp, independent task note drafts and literal text/no markup, exact focus, zero site-origin errors.
+- [Strict Pages run 51782597036](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51782597036) and [same-source CodeQL 51782597042](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51782597042) successful. Exact [registry run 51783003235](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51783003235) confirmed SHA512 integrity and public listings.
+- Aggregate v0.29.0 restores a unique declaration surface (87 component classes, 204 unique declaration names) by exporting the drawer shape as DrawerSpecimen alongside the independent Specimen sort shape. Prior v0.28.0 had a duplicate type re-export and remains historical; no archive was overwritten.
+- Known remaining preview limitation: [actual isolated TypeScript5.9.3 baseline](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51783085767) installed the exact locked compiler and audited zero vulnerabilities but failed strict noEmit at historical getters overriding native Element.matches/before/after in five components. Corrected pre1.0 breaking API versions are in development and must pass compiler, browser, Pages and registry gates before being recommended. Old archives stay immutable.
+
 ## Verified public preview v0.28.0
 
 - 84 original standalone controls verified deployed and publicly packaged, plus umbrella v0.28.0 (85 distinct public names). Paper Texture Slider, Specimen Drawer and Sortable Dispatch Table are public v0.1.0.
@@ -35,7 +42,7 @@ This document separates source work from confirmed public artifacts. A preview i
 
 ## In development before the final edition
 
-- Destination Matrix, Reading Progress and Task Notes source committed; hosted verification and public publication remain pending.
+- Next original motif, chapter search and font switch controls are staged, along with native DOM API compatibility correction source. Public availability pending verification.
 - Expanded public artifact generation derives exact catalog entries and sitemap from the gallery, adds per-demo canonical and social metadata, and rejects unrelated public paths.
 - A stricter browser matrix checks desktop, mobile, reduced motion and independent observable state. The stricter matrix identified and verified responsive corrections documented in v0.26.0 above.
 - Source-only component API, state, accessibility, worked examples and troubleshooting guides are being added separately without modifying historical package archives.
