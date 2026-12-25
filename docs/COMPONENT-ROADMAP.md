@@ -1,6 +1,6 @@
 # Component roadmap: 97 genuinely distinct controls
 
-This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Seventy-two currently satisfy those requirements; every other row is a design proposal, not an implemented component.
+This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Seventy-five currently satisfy those requirements; every other row is a design proposal, not an implemented component.
 
 Each control owns native browser interactions where possible, supports keyboard and touch, writes only text into dynamic text nodes, avoids unnecessary data access, and suppresses nonessential movement when reduced motion is requested. All decoration is original and fictional. Controls involving correspondence are local UI abstractions, not actual messages, reservations, deliveries or payments.
 
@@ -34,7 +34,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Component | Distinct user operation | Status |
 |---|---|---|
 | Archive Index | Search stationery motifs and select an item by stable ID | Verified live |
-| Pressed Leaf Accordion | Expand catalog entries one at a time, preserving keyboard focus | Planned |
+| Pressed Leaf Accordion | Expand catalog entries one at a time, preserving keyboard focus | Verified live |
 | Herbarium Tag Builder | Create and remove decorative text labels with duplicate handling | Verified live |
 | Specimen Sort | Sort catalog rows by caller-defined fields and explicit direction | Verified live |
 | Palette Compare | Compare two hex color swatches with calculated text contrast ratio | Verified live |
@@ -61,7 +61,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Dispatch Window | Select an available fictional departure time | Verified live |
 | Route Sequence | Rearrange three or more fictional stop names using move controls | Verified live |
 | Label Duplex | Switch between front and reverse views of a printable local label | Verified live |
-| Parcel Counter | Adjust the number of fictional parcels with numeric constraints | Planned |
+| Parcel Counter | Adjust the number of fictional parcels with numeric constraints | Verified live |
 | Delivery Calendar | Choose one available date in a month view | Verified live |
 | Route Map | Select an accessible route node from caller-supplied graph data | Verified live |
 | Slot Capacity Meter | Show occupied and remaining capacity with numeric labels | Planned |
@@ -88,7 +88,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Reading Progress | Visualize numeric progress with explicit unit and bounds | Planned |
 | Reading Timer | Start, pause, resume and reset a local elapsed-time counter | Verified live |
 | Annotation List | Add, edit and remove local text annotations with stable IDs | Verified live |
-| Quote Card | Select a caller-provided text excerpt for a local display | Planned |
+| Quote Card | Select a caller-provided text excerpt for a local display | Verified live |
 | Page Zoom | Adjust local preview scale while preserving readable labels | Verified live |
 | Font Switch | Choose among installed system font styles | Planned |
 | Chapter Outline | Expand nested headings and emit selection without global navigation | Verified live |
@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 72. Unimplemented: 25. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 75. Unimplemented: 22. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
