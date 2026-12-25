@@ -144,6 +144,12 @@ jobs:
           cp kits/dispatch/parcel-compare/{index.js,demo.html} _site/kits/dispatch/parcel-compare/
           mkdir -p _site/kits/planning/planning-summary
           cp kits/planning/planning-summary/{index.js,demo.html} _site/kits/planning/planning-summary/
+          mkdir -p _site/kits/dispatch/label-duplex
+          cp kits/dispatch/label-duplex/{index.js,demo.html} _site/kits/dispatch/label-duplex/
+          mkdir -p _site/kits/reading-room/index-navigator
+          cp kits/reading-room/index-navigator/{index.js,demo.html} _site/kits/reading-room/index-navigator/
+          mkdir -p _site/kits/planning/deadline-sorter
+          cp kits/planning/deadline-sorter/{index.js,demo.html} _site/kits/planning/deadline-sorter/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
