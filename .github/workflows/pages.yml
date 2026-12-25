@@ -96,6 +96,12 @@ jobs:
           cp kits/botanical/specimen-sort/{index.js,demo.html} _site/kits/botanical/specimen-sort/
           mkdir -p _site/kits/dispatch/parcel-dimensions
           cp kits/dispatch/parcel-dimensions/{index.js,demo.html} _site/kits/dispatch/parcel-dimensions/
+          mkdir -p _site/kits/botanical/border-insets
+          cp kits/botanical/border-insets/{index.js,demo.html} _site/kits/botanical/border-insets/
+          mkdir -p _site/kits/reading-room/reading-drawer
+          cp kits/reading-room/reading-drawer/{index.js,demo.html} _site/kits/reading-room/reading-drawer/
+          mkdir -p _site/kits/dispatch/weight-bands
+          cp kits/dispatch/weight-bands/{index.js,demo.html} _site/kits/dispatch/weight-bands/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
