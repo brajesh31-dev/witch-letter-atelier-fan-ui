@@ -99,5 +99,5 @@ try{
   assert(httpErrors.length===0,'HTTP errors: '+httpErrors.join('\n'));
   console.log('PASS: hosted browser matrix, 6 gallery viewport/motion combinations and '+catalog.count+' standalone demos, zero page errors/external requests.');
 } finally {
-  ws?.close();browser.kill('SIGTERM');await new Promise(r=>{if(browser.exitCode!==null)r();else{browser.once('exit',r);setTimeout(r,2000)}});await rm(profile,{recursive:true,force:true});
+  ws?.close();browser.kill('SIGTERM');await new Promise(r=>{if(browser.exitCode!==null)r();else{browser.once('exit',r);setTimeout(r,2000)}});await sleep(300);await rm(profile,{recursive:true,force:true,maxRetries:15,retryDelay:120});
 }
