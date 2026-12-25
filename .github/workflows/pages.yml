@@ -54,6 +54,12 @@ jobs:
           cp kits/planning/date-range/{index.js,demo.html} _site/kits/planning/date-range/
           mkdir -p _site/kits/planning/workroom-board
           cp kits/planning/workroom-board/{index.js,demo.html} _site/kits/planning/workroom-board/
+          mkdir -p _site/kits/correspondence/stationery-grid
+          cp kits/correspondence/stationery-grid/{index.js,demo.html} _site/kits/correspondence/stationery-grid/
+          mkdir -p _site/kits/reading-room/reading-timer
+          cp kits/reading-room/reading-timer/{index.js,demo.html} _site/kits/reading-room/reading-timer/
+          mkdir -p _site/kits/planning/inventory-editor
+          cp kits/planning/inventory-editor/{index.js,demo.html} _site/kits/planning/inventory-editor/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
