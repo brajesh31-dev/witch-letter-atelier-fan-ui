@@ -61,3 +61,6 @@ export * from './kits/planning/workload-gauge/index.js';
 export * from './kits/dispatch/route-legend/index.js';
 export * from './kits/botanical/paper-gauge/index.js';
 export * from './kits/reading-room/text-preview-truncation/index.js';
+export * from './kits/correspondence/contact-picker/index.js';
+export * from './kits/reading-room/page-spread/index.js';
+export * from './kits/planning/appointment-choice/index.js';
