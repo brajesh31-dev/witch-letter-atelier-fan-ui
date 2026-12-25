@@ -1,0 +1,35 @@
+# Changelog
+
+This document separates source work from confirmed public artifacts. A preview is not a production release; no number in an unpublished source tree is a claim of public availability. Individual package versions remain immutable. An independently verified correction receives a new patch version rather than altering an existing archive.
+
+## Verified public preview v0.25.0
+
+- 75 individually deployed and independently tested controls, each publicly listed at v0.1.0, and the v0.25.0 umbrella.
+- Pressed Leaf Accordion: one native disclosure at a time, actual keyboard arrow navigation and isolated companion state.
+- Parcel Counter: bounded quantity with accurate visible count, capped decorative marks, explicit remainder and independent instance.
+- Quote Card: local caller-provided excerpts displayed literally, with original fictional sample prose.
+- Hosted Pages [deployment 51773925334](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51773925334) and [registry verification 51773953904](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51773953904).
+- The source roadmap documents individual controls, links to installations, and their verified status.
+
+## In development before the final edition
+
+- Script Size, Dispatch Filter and Weekly Goal implemented and subjected to actual browser contracts; strict responsive gallery verification is required before marking their public edition complete.
+- Expanded public artifact generation derives exact catalog entries and sitemap from the gallery, adds per-demo canonical and social metadata, and rejects unrelated public paths.
+- A stricter browser matrix checks desktop, mobile, reduced motion and independent observable state. A viewport defect found in Route Map is repaired in source, with a planned immutable v0.1.1 patch. The previously published v0.1.0 artifact remains historical; no patch is claimed published yet.
+- Source-only component API, state, accessibility, worked examples and troubleshooting guides are being added separately without modifying historical package archives.
+- Final release tooling remains gated on the exact successful 97-component public artifact plus registry archive integrity.
+
+## Initial preview series
+
+The historical [v0.1.0-preview GitHub release](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v0.1.0-preview) is explicitly nonproduction and contains the original pilot. Subsequent previews added three independent controls per installment, from 6 through 72 controls. Each published preview is traceable in the repository's [Actions history](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions) and public package listings. The preview release tag and individual past package versions are not reissued.
+
+## Compatibility and migration policy
+
+Substantive breaking contract changes require a version increment reflecting the change; a correction to a current component keeps the previous registry artifact intact. Changing the source-only docs is not a reason to republish code. Every standalone package has a separately inspectable type declaration, package contract, demo and browser fixture. Applications should pin their chosen exact version and explicitly migrate when needed. Do not rely on example state as real postal, financial, botanical or other operational data.
+
+## Verification records
+
+- [Component roadmap](docs/COMPONENT-ROADMAP.md)
+- [Final quality gates](docs/FINAL-QUALITY-GATES.md)
+- [Security reporting](SECURITY.md)
+- [Original scope and notices](NOTICE.md)
