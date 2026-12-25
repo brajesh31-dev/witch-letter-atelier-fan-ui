@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Envelope Sizer contract</title>
+<wla-envelope-sizer id="a"></wla-envelope-sizer><wla-envelope-sizer id="b"></wla-envelope-sizer><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),field=n=>a.shadowRoot.querySelector('[data-name='+n+']');let events=[];const assert=(p,m)=>{if(!p)throw Error(m)},change=(n,v)=>{field(n).value=String(v);field(n).dispatchEvent(new Event('change'))};
+try{document.addEventListener('wla-envelope-fit-change',e=>events.push(e.detail));assert(a.fit.fits&&a.fit.orientation==='straight','default fit');
+a.width=150;a.height=100;assert(a.fit.fits&&a.fit.orientation==='rotated'&&b.width===100,'rotation and isolation');a.clearance=8;assert(!a.fit.fits&&events.length===0,'clearance and silent updates');
+change('size','c5');assert(a.fit.fits&&events.length===1&&events[0].size==='c5','real change and larger fit');
+a.disabled=true;change('height',200);assert(a.height===100&&events.length===1&&field('height').disabled,'disabled');a.disabled=false;
+a.width=999;assert(a.width===500&&!a.fit.fits,'bounded numeric input');
+a.remove();document.body.append(a);change('width',100);assert(events.length===2&&a.fit.fits,'reconnect');
+result.value='PASS: envelope sizing';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
