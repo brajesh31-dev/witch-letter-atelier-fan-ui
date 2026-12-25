@@ -34,3 +34,6 @@ export * from './kits/dispatch/weight-bands/index.js';
 export * from './kits/correspondence/signature-field/index.js';
 export * from './kits/reading-room/chapter-outline/index.js';
 export * from './kits/dispatch/label-format/index.js';
+export * from './kits/correspondence/envelope-insert/index.js';
+export * from './kits/dispatch/route-map/index.js';
+export * from './kits/planning/resource-assignment/index.js';
