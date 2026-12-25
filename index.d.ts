@@ -52,3 +52,6 @@ export * from './kits/dispatch/compartment-selector/index.js';
 export * from './kits/correspondence/ink-swatch/index.js';
 export * from './kits/dispatch/parcel-compare/index.js';
 export * from './kits/planning/planning-summary/index.js';
+export * from './kits/dispatch/label-duplex/index.js';
+export * from './kits/reading-room/index-navigator/index.js';
+export * from './kits/planning/deadline-sorter/index.js';
