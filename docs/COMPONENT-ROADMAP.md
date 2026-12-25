@@ -1,6 +1,6 @@
 # Component roadmap: 97 genuinely distinct controls
 
-This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Fifty-one currently satisfy those requirements; every other row is a design proposal, not an implemented component.
+This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Fifty-four currently satisfy those requirements; every other row is a design proposal, not an implemented component.
 
 Each control owns native browser interactions where possible, supports keyboard and touch, writes only text into dynamic text nodes, avoids unnecessary data access, and suppresses nonessential movement when reduced motion is requested. All decoration is original and fictional. Controls involving correspondence are local UI abstractions, not actual messages, reservations, deliveries or payments.
 
@@ -15,7 +15,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Envelope Sizer | Choose an envelope geometry based on document dimensions | Verified live |
 | Letter Pagination | Navigate locally supplied multi-page letter content | Verified live |
 | Script Size | Adjustable reading typography using an input range | Planned |
-| Ink Swatch | Choose a text-contrast-aware ink color from supplied swatches | Planned |
+| Ink Swatch | Choose a text-contrast-aware ink color from supplied swatches | Verified live |
 | Stationery Grid | Select multiple paper cards, with clear and select-all operations | Verified live |
 | Stamp Composer | Arrange a word/initial monogram into a preview seal without HTML insertion | Verified live |
 | Signature Field | Draw and clear a local symbolic flourish using pointer and keyboard alternatives | Verified live |
@@ -76,7 +76,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Compartment Selector | Select one available compartment from a locker-like grid | Verified live |
 | Label Format | Choose among caller-defined paper label templates with aspect preview | Verified live |
 | Route Legend | Toggle route layers in a local static diagram | Planned |
-| Parcel Compare | Compare two caller-provided box records in a semantic table | Planned |
+| Parcel Compare | Compare two caller-provided box records in a semantic table | Verified live |
 | Destination Matrix | Select accessible destination/route combinations and reject invalid pairs | Planned |
 
 ## 04 — Reading room (20)
@@ -124,8 +124,8 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Workroom Checklist | Toggle local checklist entries and report remaining items | Planned |
 | Appointment Choice | Select at most one from overlapping fictional time options | Planned |
 | Stage History | Undo/redo local workflow changes with branch-free history | Verified live |
-| Planning Summary | Aggregate caller-supplied task status counts with no editing side effects | Planned |
+| Planning Summary | Aggregate caller-supplied task status counts with no editing side effects | Verified live |
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 51. Unimplemented: 46. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 54. Unimplemented: 43. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
