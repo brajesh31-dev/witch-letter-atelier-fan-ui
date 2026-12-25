@@ -4,7 +4,7 @@
 
 Use a category-filtered local folio shelf for a fictional archive. It presents a true union of selected categories rather than requiring records to have every selected category.
 
-The code-only component `@brajesh31-dev/wla-archive-shelves@0.1.0` is among the 72 verified individual packages in the [successful registry workflow](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51772661865). The combined edition also offers a separately versioned umbrella. These source guides and standalone test/demos are outside the public component archive.
+The corrected source declares code-only package coordinate `@brajesh31-dev/wla-archive-shelves@0.2.0` for the native DOM API compatibility fix. Use this coordinate only after its actual public registry listing and integrity are verified. The code-only component `@brajesh31-dev/wla-archive-shelves@0.1.0` is among the 72 verified individual packages in the [successful registry workflow](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51772661865). This v0.1.0 archive remains immutable and historical; do not use its conflicting property in new integrations. The combined edition also offers a separately versioned umbrella. These source guides and standalone test/demos are outside the component archive.
 
 ## Registry setup and installation
 
@@ -15,7 +15,7 @@ Configure your authorized GitHub npm environment for the scope, never commit an 
 ```
 
 ```sh
-npm install @brajesh31-dev/wla-archive-shelves@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/wla-archive-shelves@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
 Use an authorized read:packages credential if your registry configuration requires it. This is GitHub Packages, not npmjs.
