@@ -60,6 +60,12 @@ jobs:
           cp kits/reading-room/reading-timer/{index.js,demo.html} _site/kits/reading-room/reading-timer/
           mkdir -p _site/kits/planning/inventory-editor
           cp kits/planning/inventory-editor/{index.js,demo.html} _site/kits/planning/inventory-editor/
+          mkdir -p _site/kits/correspondence/draft-compare
+          cp kits/correspondence/draft-compare/{index.js,demo.html} _site/kits/correspondence/draft-compare/
+          mkdir -p _site/kits/botanical/herbarium-tag-builder
+          cp kits/botanical/herbarium-tag-builder/{index.js,demo.html} _site/kits/botanical/herbarium-tag-builder/
+          mkdir -p _site/kits/dispatch/timeline-range
+          cp kits/dispatch/timeline-range/{index.js,demo.html} _site/kits/dispatch/timeline-range/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
