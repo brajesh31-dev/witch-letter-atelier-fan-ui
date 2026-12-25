@@ -1,12 +1,12 @@
 {
   "format": "wla-final-release-request/1",
-  "status": "authorized production publication request after verified candidate evidence; release outcome pending",
+  "status": "authorized corrected production publication request; prior local path parsing attempt blocked and left no v1.0.0 registry/release/tag; actual outcome pending",
   "version": "1.0.0",
   "components": 97,
-  "verifiedSource": "c5ed08ee1e08f721144c8e1ae111bfed1cb07eb2",
-  "verifiedPagesRun": 51789903983,
-  "verifiedCodeQLRun": 51789903964,
-  "verifiedCodeQLSource": "c5ed08ee1e08f721144c8e1ae111bfed1cb07eb2",
+  "verifiedSource": "cad9fd498dd1f8ca2156e1b762f1236c6b52123f",
+  "verifiedPagesRun": 51790895452,
+  "verifiedCodeQLRun": 51790895429,
+  "verifiedCodeQLSource": "cad9fd498dd1f8ca2156e1b762f1236c6b52123f",
   "verifiedTypecheckRun": 51788160572,
   "verifiedTypecheckSource": "be5f4ee3996729f505287afe9a11591d92cd421a",
   "verifiedPreviewRegistryRun": 51788834099,
@@ -17,5 +17,8 @@
   "expectedReleaseAssets": 100,
   "registry": "https://npm.pkg.github.com",
   "licenseScope": "original code only",
-  "historicalArchivePolicy": "Do not republish or overwrite individual or prior umbrella versions or prior preview release assets."
+  "historicalArchivePolicy": "Do not republish or overwrite individual or prior umbrella versions or prior preview release assets.",
+  "previousBlockedReleaseRun": 51790288141,
+  "approvedLocalTarPathCorrection": "3606b4e0a169beb78b86880a48768bcb7ca20863",
+  "prePublicationAbsence": "public v1.0.0 registry version absent, release/tag API404 immediately before this marker; v0.32.0 preview remains public"
 }
