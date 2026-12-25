@@ -2,7 +2,7 @@ name: Verify draft components
 on:
   push:
     branches: [main]
-    paths: ['kits/**/*.js', 'kits/**/*test.html', 'kits/**/package.json', 'index.js', 'package.json', '.github/workflows/verify.yml']
+    paths: ['kits/**/*.js', 'kits/**/*test.html', 'kits/**/package.json', 'index.js', 'index.d.ts', 'package.json', 'tools/verify-types.py', '.github/workflows/verify.yml']
   workflow_dispatch:
 concurrency:
   group: verify-${{ github.ref }}
@@ -23,6 +23,18 @@ jobs:
           for manifest in $(find kits -name package.json); do
             (cd "$(dirname "$manifest")" && npm pack --offline --dry-run --json)
           done
+      - name: Verify exact unique aggregate declarations and available compiler
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 tools/verify-types.py
+          if command -v tsc >/dev/null 2>&1; then
+            tsc --version
+            tsc --noEmit --strict --target ES2022 --module NodeNext --moduleResolution NodeNext --lib ES2022,DOM index.d.ts
+            echo "PASS: existing hosted TypeScript compiler noEmit"
+          else
+            echo "TypeScript compiler unavailable; static declaration export gate only; no compilation claimed"
+          fi
       - name: Test real browser entry point
         shell: bash
         run: |
