@@ -1,6 +1,6 @@
 {
   "name": "@brajesh31-dev/wla-draft-compare",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Compare local text revisions using bounded true line-level LCS differences.",
   "type": "module",
   "main": "./index.js",
