@@ -25,4 +25,4 @@ See `test.html` for a runnable browser contract and `demo.html` for a two-instan
 
 ## Installation
 
-Planned code-only package: `npm install @brajesh31-dev/wla-route-sequence --registry=https://npm.pkg.github.com`. This command is not yet confirmed in the registry. Use source until publication succeeds. License: original code MIT only.
+Public [GitHub code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-route-sequence): `npm install @brajesh31-dev/wla-route-sequence@0.1.0 --registry=https://npm.pkg.github.com`. Publication, browser contracts, and exact code-only inventory passed via [GitHub Actions 51745059620](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51745059620). The component is deployed and directly tested in the [six-control Pages gallery](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/?v=031dbaa). License: original code MIT only.
