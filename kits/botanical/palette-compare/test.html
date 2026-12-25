@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Palette contrast contract</title>
+<wla-palette-compare id="a" foreground="#000000" background="#ffffff"></wla-palette-compare><wla-palette-compare id="b"></wla-palette-compare><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),swap=a.shadowRoot.querySelector('button');let events=[];
+const assert=(p,m)=>{if(!p)throw Error(m)};
+try{
+ document.addEventListener('wla-palette-change',e=>events.push(e.detail));
+ assert(a.ratio===21,'black and white 21:1 contrast');
+ swap.click();assert(a.foreground==='#ffffff'&&a.background==='#000000'&&b.foreground==='#332c27','swap isolated');
+ assert(events.length===1&&events[0].ratio===21,'composed event');
+ a.disabled=true;swap.click();assert(events.length===1,'disabled');a.disabled=false;
+ a.foreground='url(fake)';assert(a.foreground==='#332c27','invalid color normalized');
+ a.foreground='#888888';a.background='#888888';assert(a.ratio===1&&events.length===1,'equal color ratio and silent programmatic changes');
+ a.remove();document.body.append(a);const picker=a.shadowRoot.querySelector('input');picker.value='#ffffff';picker.dispatchEvent(new Event('input'));assert(events.length===2&&a.foreground==='#ffffff','reconnected control input');
+ result.value='PASS: palette contrast';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
