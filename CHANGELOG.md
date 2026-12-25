@@ -2,6 +2,12 @@
 
 This document separates source work from confirmed public artifacts. A preview is not a production release; no number in an unpublished source tree is a claim of public availability. Individual package versions remain immutable. An independently verified correction receives a new patch version rather than altering an existing archive.
 
+## Candidate v1.0.0 — final publication pending
+
+- All 97 original verified preview controls and 98 public names remain available. Complete 485 source-only guide set is present and matches the reviewed Git blob catalog. Final hosted content checks rerun exact SHA256/Git blob/UTF-8/relative links before any production archive is published.
+- Source umbrella version1.0.0 is the production candidate, not yet a public version or GitHub release. The verified public umbrella remains v0.32.0 until actual release success is recorded.
+- The final production job will require exact successful final-source Pages and CodeQL, current zero open code-scanning alerts, matching separately audited strict TypeScript fixture, and exact registry archive integrity before making immutable release assets public.
+
 ## Verified public preview v0.32.0 — all 97 components live
 
 - All 97 original reusable controls actually deployed and all 98 distinct public package names verified (97 individual plus umbrella v0.32.0). Slot Capacity Meter, Batch Selector, Passage Checklist and Workroom Checklist public v0.1.0. Corrected package versions and historical archives unchanged. Final production v1.0.0 not yet released.
