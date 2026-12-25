@@ -4,7 +4,7 @@ Retrieve a single fictional archival specimen into a study tray and return it, w
 
 ## Installation and usage
 
-Planned code-only package: `npm install @brajesh31-dev/wla-specimen-drawer --registry=https://npm.pkg.github.com`. Use source until publication is verified.
+[Public code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-specimen-drawer): `npm install @brajesh31-dev/wla-specimen-drawer@0.1.0 --registry=https://npm.pkg.github.com`. Exact archive SHA512 and independent public listing verified via [hosted registry run](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51781019427) and [strict Pages verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51780636388).
 
 ```html
 <script type="module" src="./index.js"></script>
