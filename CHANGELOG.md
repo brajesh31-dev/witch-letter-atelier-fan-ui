@@ -2,6 +2,14 @@
 
 This document separates source work from confirmed public artifacts. A preview is not a production release; no number in an unpublished source tree is a claim of public availability. Individual package versions remain immutable. An independently verified correction receives a new patch version rather than altering an existing archive.
 
+## Verified public preview v0.26.0
+
+- 78 independent live controls and 79 distinct public package names. Script Size, Dispatch Filter and Weekly Goal added at v0.1.0. Umbrella v0.26.0.
+- Route Map patch v0.1.1 fixes actual intrinsic width overflow found by stricter hosted 390px standalone/gallery tests; previous v0.1.0 remains immutable. The gallery hero also received a host-only 320px responsive correction.
+- Full [strict Pages verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51777647065) passed 930/390/320 widths with both motion settings, actual keyboard and touch isolation, every one of 78 direct demos, zero site runtime/external request errors. Actual catalog and sitemap verified.
+- [Registry verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51778003461) published the exact tar archives of three new controls, patched Route Map and umbrella, verifying SHA512 integrity and public listings.
+- [CodeQL alert #1](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/security/code-scanning/1) closed as fixed by actual source correction 04e1e229, with zero current open alerts at independent verification.
+
 ## Verified public preview v0.25.0
 
 - 75 individually deployed and independently tested controls, each publicly listed at v0.1.0, and the v0.25.0 umbrella.
@@ -13,9 +21,9 @@ This document separates source work from confirmed public artifacts. A preview i
 
 ## In development before the final edition
 
-- Script Size, Dispatch Filter and Weekly Goal implemented and subjected to actual browser contracts; strict responsive gallery verification is required before marking their public edition complete.
+- Ribbon Toggle, Book Spine Picker and Delivery Milestones source committed; hosted checks and publication remain pending.
 - Expanded public artifact generation derives exact catalog entries and sitemap from the gallery, adds per-demo canonical and social metadata, and rejects unrelated public paths.
-- A stricter browser matrix checks desktop, mobile, reduced motion and independent observable state. A viewport defect found in Route Map is repaired in source, with a planned immutable v0.1.1 patch. The previously published v0.1.0 artifact remains historical; no patch is claimed published yet.
+- A stricter browser matrix checks desktop, mobile, reduced motion and independent observable state. The stricter matrix identified and verified responsive corrections documented in v0.26.0 above.
 - Source-only component API, state, accessibility, worked examples and troubleshooting guides are being added separately without modifying historical package archives.
 - Final release tooling remains gated on the exact successful 97-component public artifact plus registry archive integrity.
 
