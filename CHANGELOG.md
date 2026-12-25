@@ -2,6 +2,14 @@
 
 This document separates source work from confirmed public artifacts. A preview is not a production release; no number in an unpublished source tree is a claim of public availability. Individual package versions remain immutable. An independently verified correction receives a new patch version rather than altering an existing archive.
 
+## Verified public preview v0.30.0
+
+- 90 original components actually live and 91 distinct public package names, umbrella v0.30.0. New Motif Favorites, Chapter Search and Font Switch were published v0.1.0 after hosted/browser/type/registry gates.
+- Five separately versioned native DOM compatibility corrections v0.2.0: Archive Shelves and Archive Search Tokens now expose matchedItems; Contact Picker matchedContacts; Dispatch Filter matchedRecords; Draft Compare beforeText/afterText. Native Element.matches/before/after restored. Event detail fields and existing draft HTML attributes remain unchanged. Prior v0.1.0 packages and umbrella preview archives remain immutable. Unpublished Chapter Search used native-safe matchedChapters before its first v0.1.0 release.
+- [Baseline TypeScript5.9.3 compile](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51783085767) exposed the actual historical inheritance conflicts; [same exact compiler and isolated one-dependency audit](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51784884979) passed strict noEmit after actual correction, zero advisory vulnerabilities. No skipLibCheck or suppressed diagnostics.
+- [Strict Pages run 51785306649](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51785306649), same-source CodeQL and independent direct public interaction passed. Exact eight changed JS bytes and 90 catalog/91 sitemap verified.
+- [Exact registry publication 51785735583](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51785735583) verified all nine archive SHA512 integrities and independent public listings. The five corrected versions do not increase distinct package-name count.
+
 ## Verified public preview v0.29.0
 
 - 87 original standalone controls live with 88 public package names including umbrella v0.29.0, Destination Matrix, Reading Progress and Task Notes v0.1.0. Direct public QA confirmed valid/incompatible pairs, actual dependent progress clamp, independent task note drafts and literal text/no markup, exact focus, zero site-origin errors.
@@ -42,7 +50,7 @@ This document separates source work from confirmed public artifacts. A preview i
 
 ## In development before the final edition
 
-- Next original motif, chapter search and font switch controls are staged, along with native DOM API compatibility correction source. Public availability pending verification.
+- Leaf Count Stepper, Reading Mode and Shelf Arrangement source committed; hosted/public stages pending.
 - Expanded public artifact generation derives exact catalog entries and sitemap from the gallery, adds per-demo canonical and social metadata, and rejects unrelated public paths.
 - A stricter browser matrix checks desktop, mobile, reduced motion and independent observable state. The stricter matrix identified and verified responsive corrections documented in v0.26.0 above.
 - Source-only component API, state, accessibility, worked examples and troubleshooting guides are being added separately without modifying historical package archives.
