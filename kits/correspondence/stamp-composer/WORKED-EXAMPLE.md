@@ -1,0 +1,21 @@
+# Stamp Composer — worked local interaction fixture
+
+## Scenario
+
+Compose a fictional decorative monogram and seal geometry for a stationery preview, not an identity credential.
+
+## Expected fixture behavior
+
+Fixture: ab<cd> becomes ABCD, choose oval, other instance stays WLA; assign 123456789→123456 silently; invalid shape preserves old state, reset WLA, reconnect then fern→FERN.
+
+This describes expected behavior from the reviewed source and its existing fixture. It does not assert an independent additional browser test or external service result.
+
+## Run and compare
+
+1. Start from a fresh mounted element; use the [exact installation](INSTALLATION.md) and [public API](API-STATE.md).
+2. Apply the actions from the fixture in their stated order. Compare the actual textual output and public property values at each step.
+3. Repeat the relevant accessible action: Labeled native input/select and reset button provide keyboard operation; actual text and geometry update the seal. Disabled blocks user change. Title slot and panel/status parts enable surrounding context without changing logic.
+4. Exercise the documented boundary: A punctuation-only or oversized monogram will be filtered/truncated; don't use for legal signatures. Read value after normalization, handle row validation upstream. No service or image upload; literal text only.
+5. Keep a second independent element mounted, and confirm only the intended element changes. If the source checkout is available, serve and load [test.html](test.html) to inspect the existing browser fixtures. The GitHub Packages archive omits source fixtures and HTML demos.
+
+[Source guide](README.md) · [Types](index.d.ts) · [Local browser fixture](test.html) · [Live standalone demo](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/kits/correspondence/stamp-composer/demo.html)
