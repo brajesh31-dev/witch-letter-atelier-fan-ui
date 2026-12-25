@@ -4,7 +4,11 @@
 
 Pick from caller-supplied fictional names and roles using literal search without accessing real contacts.
 
-contacts ≤500 unique IDs/name/role; query NFKC case-insensitive literal name or role match; selected ID/null; contact and matches read-only. Selection persists when hidden by filter; clear resets selection/focus. User choose/clear emits wla-contact-change previous,selected,contact.
+contacts ≤500 unique IDs/name/role; query NFKC case-insensitive literal name or role match; selected ID/null; contact and matchedContacts read-only. Selection persists when hidden by filter; clear resets selection/focus. User choose/clear emits wla-contact-change previous,selected,contact.
+
+## Native API compatibility
+
+Corrected v0.2.0 replaces the historical v0.1.0 result getter `matches` with `matchedContacts`, restoring native DOM `Element.matches(selector)`. The component event payload and selection/filter semantics are unchanged. Historical v0.1.0 remains immutable; update public getter usage for the corrected version.
 
 ## Exact typed surface
 
@@ -12,7 +16,7 @@ The module registers `wla-contact-picker`. The typed declarations in the reviewe
 
 ```ts
 export interface FictionalContact {id:string;name:string;role:string}
-export declare class WlaContactPicker extends HTMLElement { contacts:FictionalContact[]; query:string; selected:string|null; readonly contact:FictionalContact|null; readonly matches:FictionalContact[]; disabled:boolean; }
+export declare class WlaContactPicker extends HTMLElement { contacts:FictionalContact[]; query:string; selected:string|null; readonly contact:FictionalContact|null; readonly matchedContacts:FictionalContact[]; disabled:boolean; }
 declare global { interface HTMLElementTagNameMap { "wla-contact-picker": WlaContactPicker } }
 ```
 
