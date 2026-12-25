@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/wla-leaf-count-stepper",
+  "version": "0.1.0",
+  "description": "Increase or decrease an original decorative botanical motif with exactly the chosen number of vector leaves.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui.git",
+    "directory": "kits/botanical/leaf-count-stepper"
+  }
+}
