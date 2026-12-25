@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Day Schedule contract</title>
+<wla-day-schedule id="a"></wla-day-schedule><wla-day-schedule id="b"></wla-day-schedule><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),form=a.shadowRoot.querySelector('form'),field=n=>form.querySelector('[name='+n+']');let events=[];const assert=(p,m)=>{if(!p)throw Error(m)},add=(title,start,end)=>{field('title').value=title;field('start').value=start;field('end').value=end;form.dispatchEvent(new Event('submit',{cancelable:true}))};
+try{document.addEventListener('wla-schedule-change',e=>events.push(e.detail));add('Letter work','09:00','10:00');assert(a.totalMinutes===60&&b.totalMinutes===0,'actual minutes and independent state');
+add('Second','09:30','10:30');assert(a.totalMinutes===120&&a.overlapPairs===1&&events[1].overlapPairs===1,'overlap math');
+add('Bad','12:00','11:00');assert(a.blocks.length===2&&events.length===2,'invalid range rejected');
+a.shadowRoot.querySelector('li button').click();assert(a.overlapPairs===0&&a.totalMinutes===60&&events[2].action==='remove','remove recomputes');
+a.blocks=[{id:'x',title:'<img>',start:'08:00',end:'08:30'}];assert(!a.shadowRoot.querySelector('img')&&a.totalMinutes===30,'safe caller data');
+a.disabled=true;add('Blocked','10:00','11:00');assert(events.length===3&&field('title').disabled,'disabled');a.disabled=false;
+a.remove();document.body.append(a);add('Next','11:00','12:00');assert(events.length===4&&a.totalMinutes===90,'reconnect');
+result.value='PASS: day schedule';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
