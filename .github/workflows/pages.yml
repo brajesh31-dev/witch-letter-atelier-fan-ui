@@ -90,6 +90,12 @@ jobs:
           cp kits/botanical/herbarium-matrix/{index.js,demo.html} _site/kits/botanical/herbarium-matrix/
           mkdir -p _site/kits/planning/stage-history
           cp kits/planning/stage-history/{index.js,demo.html} _site/kits/planning/stage-history/
+          mkdir -p _site/kits/correspondence/letter-pagination
+          cp kits/correspondence/letter-pagination/{index.js,demo.html} _site/kits/correspondence/letter-pagination/
+          mkdir -p _site/kits/botanical/specimen-sort
+          cp kits/botanical/specimen-sort/{index.js,demo.html} _site/kits/botanical/specimen-sort/
+          mkdir -p _site/kits/dispatch/parcel-dimensions
+          cp kits/dispatch/parcel-dimensions/{index.js,demo.html} _site/kits/dispatch/parcel-dimensions/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
