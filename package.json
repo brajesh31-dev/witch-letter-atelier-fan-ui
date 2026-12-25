@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.4.0",
-  "description": "Incremental original native web component preview: twelve verified stationery controls",
+  "version": "0.5.0",
+  "description": "Incremental original native web component preview: fifteen verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -57,6 +57,18 @@
     "./inventory-editor": {
       "types": "./kits/planning/inventory-editor/index.d.ts",
       "import": "./kits/planning/inventory-editor/index.js"
+    },
+    "./draft-compare": {
+      "types": "./kits/correspondence/draft-compare/index.d.ts",
+      "import": "./kits/correspondence/draft-compare/index.js"
+    },
+    "./herbarium-tag-builder": {
+      "types": "./kits/botanical/herbarium-tag-builder/index.d.ts",
+      "import": "./kits/botanical/herbarium-tag-builder/index.js"
+    },
+    "./timeline-range": {
+      "types": "./kits/dispatch/timeline-range/index.d.ts",
+      "import": "./kits/dispatch/timeline-range/index.js"
     }
   },
   "files": [
@@ -87,7 +99,13 @@
     "kits/reading-room/reading-timer/index.js",
     "kits/reading-room/reading-timer/index.d.ts",
     "kits/planning/inventory-editor/index.js",
-    "kits/planning/inventory-editor/index.d.ts"
+    "kits/planning/inventory-editor/index.d.ts",
+    "kits/correspondence/draft-compare/index.js",
+    "kits/correspondence/draft-compare/index.d.ts",
+    "kits/botanical/herbarium-tag-builder/index.js",
+    "kits/botanical/herbarium-tag-builder/index.d.ts",
+    "kits/dispatch/timeline-range/index.js",
+    "kits/dispatch/timeline-range/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
