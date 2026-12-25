@@ -1,6 +1,6 @@
 # Component roadmap: 97 genuinely distinct controls
 
-This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Thirty-six currently satisfy those requirements; every other row is a design proposal, not an implemented component.
+This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Thirty-nine currently satisfy those requirements; every other row is a design proposal, not an implemented component.
 
 Each control owns native browser interactions where possible, supports keyboard and touch, writes only text into dynamic text nodes, avoids unnecessary data access, and suppresses nonessential movement when reduced motion is requested. All decoration is original and fictional. Controls involving correspondence are local UI abstractions, not actual messages, reservations, deliveries or payments.
 
@@ -23,7 +23,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Letter Stack | Reorder drafts by accessible move up/down controls and preserve stable IDs | Planned |
 | Draft Compare | Compare two local text revisions with visible textual diffs | Verified live |
 | Reply Thread | Expand and collapse nested local correspondence entries | Planned |
-| Envelope Insert | Add/remove fictional letter inserts constrained by displayed capacity | Planned |
+| Envelope Insert | Add/remove fictional letter inserts constrained by displayed capacity | Verified live |
 | Ribbon Toggle | Independently toggle a local binding-state indicator | Planned |
 | Postmark Clock | Pick a local date and time with a stamped preview | Planned |
 | Contact Picker | Search and select an entry from caller-supplied fictional contacts | Planned |
@@ -63,7 +63,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Label Duplex | Switch between front and reverse views of a printable local label | Planned |
 | Parcel Counter | Adjust the number of fictional parcels with numeric constraints | Planned |
 | Delivery Calendar | Choose one available date in a month view | Planned |
-| Route Map | Select an accessible route node from caller-supplied graph data | Planned |
+| Route Map | Select an accessible route node from caller-supplied graph data | Verified live |
 | Slot Capacity Meter | Show occupied and remaining capacity with numeric labels | Planned |
 | Dispatch Filter | Filter local package records by multiple status checkboxes | Planned |
 | Sortable Dispatch Table | Sort local entries by column and maintain row IDs | Planned |
@@ -118,7 +118,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Workload Gauge | Compare caller-defined capacity and assigned work, labeling overflow | Planned |
 | Deadline Sorter | Sort local task deadlines and surface invalid dates | Planned |
 | Overlap Checker | Show overlaps between two editable local planning intervals | Planned |
-| Resource Assignment | Assign caller-defined fictional resources with capacity constraints | Planned |
+| Resource Assignment | Assign caller-defined fictional resources with capacity constraints | Verified live |
 | Task Notes | Add/remove task notes with a bounded text length | Planned |
 | Progress Compare | Compare two supplied completion values using labeled bars | Planned |
 | Workroom Checklist | Toggle local checklist entries and report remaining items | Planned |
@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 36. Unimplemented: 61. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 39. Unimplemented: 58. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
