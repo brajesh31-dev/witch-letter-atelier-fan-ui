@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Pickup Queue contract</title>
+<wla-pickup-queue id="a"></wla-pickup-queue><wla-pickup-queue id="b"></wla-pickup-queue><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),advance=a.shadowRoot.querySelector('[data-action=advance]'),undo=a.shadowRoot.querySelector('[data-action=undo]');let events=[];const assert=(p,m)=>{if(!p)throw Error(m)};
+try{document.addEventListener('wla-pickup-change',e=>events.push(e.detail));assert(undo.disabled&&a.waiting.length===3,'initial queue');
+advance.click();advance.click();assert(a.waiting.map(x=>x.id).join()==='c'&&a.completed.map(x=>x.id).join()==='a,b'&&b.waiting.length===3,'FIFO and isolation');
+undo.click();assert(a.waiting.map(x=>x.id).join()==='b,c'&&a.completed[0].id==='a'&&events[2].action==='undo','LIFO undo restores first waiting');
+a.items=[{id:'x',label:'<img>'}];assert(!a.shadowRoot.querySelector('img')&&a.completed.length===0&&events.length===3,'safe new queue resets history');
+a.disabled=true;advance.click();assert(a.waiting.length===1&&advance.disabled,'disabled');a.disabled=false;
+a.remove();document.body.append(a);advance.click();assert(a.waiting.length===0&&a.completed[0].id==='x'&&events.length===4&&advance.disabled,'empty queue and reconnect');
+result.value='PASS: pickup queue';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
