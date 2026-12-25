@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Letter composer contract</title>
+<wla-letter-composer id="a" limit="2"></wla-letter-composer><wla-letter-composer id="b" value="Separate"></wla-letter-composer><output id="result">Pending</output>
+<script type="module">
+import './index.js';
+const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),editor=a.shadowRoot.querySelector('textarea'),button=a.shadowRoot.querySelector('button');let events=[];
+const assert=(p,m)=>{if(!p)throw Error(m)};
+try{
+ document.addEventListener('wla-draft-change',e=>events.push(e.detail));
+ editor.value='e\u0301🙂x';editor.dispatchEvent(new Event('input',{bubbles:true}));assert(a.value==='e\u0301🙂'&&b.value==='Separate','grapheme limit and independent state');
+ assert(events.length===1&&events[0].count===2,'event count and composition');
+ a.disabled=true;button.click();assert(a.value==='e\u0301🙂'&&editor.disabled,'disabled');
+ a.disabled=false;button.click();assert(a.value===''&&events[1].reason==='clear','clear draft');
+ a.limit=3;a.value='<a>';assert(a.value==='<a>'&&!a.shadowRoot.querySelector('a')&&events.length===2,'programmatic safe text');
+ a.remove();document.body.append(a);editor.value='Hi';editor.dispatchEvent(new Event('input'));assert(events.length===3&&events[2].previous==='<a>','lifecycle reconnect');
+ result.value='PASS: composer behavior';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
