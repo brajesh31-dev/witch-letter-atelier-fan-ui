@@ -1,6 +1,6 @@
 # Component roadmap: 97 genuinely distinct controls
 
-This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Twenty-one currently satisfy those requirements; every other row is a design proposal, not an implemented component.
+This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Twenty-four currently satisfy those requirements; every other row is a design proposal, not an implemented component.
 
 Each control owns native browser interactions where possible, supports keyboard and touch, writes only text into dynamic text nodes, avoids unnecessary data access, and suppresses nonessential movement when reduced motion is requested. All decoration is original and fictional. Controls involving correspondence are local UI abstractions, not actual messages, reservations, deliveries or payments.
 
@@ -9,7 +9,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Component | Distinct user operation | Status |
 |---|---|---|
 | Seal Press | Reversible boolean closure with sealed envelope choreography | Verified live |
-| Fold Layout | Select a crease pattern with interactive fold visualization | Planned |
+| Fold Layout | Select a crease pattern with interactive fold visualization | Verified live |
 | Letter Composer | Local draft editor with grapheme count and explicit reset | Verified live |
 | Address Block | Structured fictional recipient/address editor with field-level validation | Planned |
 | Envelope Sizer | Choose an envelope geometry based on document dimensions | Verified live |
@@ -72,7 +72,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Timeline Range | Adjust start/end bounds together with two accessible range inputs | Verified live |
 | Batch Selector | Select a subset of local parcels, including explicit all/none | Planned |
 | Delivery Milestones | Expand progress steps and view caller-provided notes | Planned |
-| Pickup Queue | Advance and undo a local FIFO sequence with current item details | Planned |
+| Pickup Queue | Advance and undo a local FIFO sequence with current item details | Verified live |
 | Compartment Selector | Select one available compartment from a locker-like grid | Planned |
 | Label Format | Choose among caller-defined paper label templates with aspect preview | Planned |
 | Route Legend | Toggle route layers in a local static diagram | Planned |
@@ -96,7 +96,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Reading Drawer | Open and dismiss a modal details sheet with focus return | Planned |
 | Chapter Search | Filter section titles and mark matches as text without HTML markup | Planned |
 | Footnote Viewer | Expand numbered supplied footnotes inline with focus control | Planned |
-| Reading Ruler | Position a decorative horizontal guide in caller-supplied text | Planned |
+| Reading Ruler | Position a decorative horizontal guide in caller-supplied text | Verified live |
 | Book Spine Picker | Select an available book card by stable ID | Planned |
 | Shelf Arrangement | Reorder book entries and preserve focus after moves | Planned |
 | Page Spread | Toggle one-page/two-page reading layouts | Planned |
@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 21. Unimplemented: 76. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 24. Unimplemented: 73. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
