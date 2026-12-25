@@ -4,7 +4,7 @@ Search literal titles and excerpts, marking matches through text nodes without i
 
 ## Installation and usage
 
-Planned code-only package: `npm install @brajesh31-dev/wla-chapter-search --registry=https://npm.pkg.github.com`. Use source until publication is verified.
+[Public code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-chapter-search): `npm install @brajesh31-dev/wla-chapter-search@0.1.0 --registry=https://npm.pkg.github.com`. Exact archive SHA512 and actual public listing verified via [hosted registry run](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51785735583), [strict Pages](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51785306649) and [strict TypeScript consumer/audit](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51784884979).
 
 ```html
 <script type="module" src="./index.js"></script>
