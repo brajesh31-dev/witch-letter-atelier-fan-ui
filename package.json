@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.3.0",
-  "description": "Incremental original native web component preview: nine verified stationery controls",
+  "version": "0.4.0",
+  "description": "Incremental original native web component preview: twelve verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -45,6 +45,18 @@
     "./workroom-board": {
       "types": "./kits/planning/workroom-board/index.d.ts",
       "import": "./kits/planning/workroom-board/index.js"
+    },
+    "./stationery-grid": {
+      "types": "./kits/correspondence/stationery-grid/index.d.ts",
+      "import": "./kits/correspondence/stationery-grid/index.js"
+    },
+    "./reading-timer": {
+      "types": "./kits/reading-room/reading-timer/index.d.ts",
+      "import": "./kits/reading-room/reading-timer/index.js"
+    },
+    "./inventory-editor": {
+      "types": "./kits/planning/inventory-editor/index.d.ts",
+      "import": "./kits/planning/inventory-editor/index.js"
     }
   },
   "files": [
@@ -69,7 +81,13 @@
     "kits/planning/date-range/index.js",
     "kits/planning/date-range/index.d.ts",
     "kits/planning/workroom-board/index.js",
-    "kits/planning/workroom-board/index.d.ts"
+    "kits/planning/workroom-board/index.d.ts",
+    "kits/correspondence/stationery-grid/index.js",
+    "kits/correspondence/stationery-grid/index.d.ts",
+    "kits/reading-room/reading-timer/index.js",
+    "kits/reading-room/reading-timer/index.d.ts",
+    "kits/planning/inventory-editor/index.js",
+    "kits/planning/inventory-editor/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
