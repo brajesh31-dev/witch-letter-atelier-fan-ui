@@ -1,18 +1,62 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.1.0",
-  "description": "Incremental original native custom-element preview: three stationery controls",
+  "version": "0.2.0",
+  "description": "Incremental original native web component preview: six verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
   "exports": {
-    ".": {"types": "./index.d.ts", "import": "./index.js"},
-    "./seal-press": {"types": "./kits/correspondence/seal-press/index.d.ts", "import": "./kits/correspondence/seal-press/index.js"},
-    "./dispatch-window": {"types": "./kits/dispatch/dispatch-window/index.d.ts", "import": "./kits/dispatch/dispatch-window/index.js"},
-    "./archive-index": {"types": "./kits/botanical/archive-index/index.d.ts", "import": "./kits/botanical/archive-index/index.js"}
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    },
+    "./seal-press": {
+      "types": "./kits/correspondence/seal-press/index.d.ts",
+      "import": "./kits/correspondence/seal-press/index.js"
+    },
+    "./dispatch-window": {
+      "types": "./kits/dispatch/dispatch-window/index.d.ts",
+      "import": "./kits/dispatch/dispatch-window/index.js"
+    },
+    "./archive-index": {
+      "types": "./kits/botanical/archive-index/index.d.ts",
+      "import": "./kits/botanical/archive-index/index.js"
+    },
+    "./letter-composer": {
+      "types": "./kits/correspondence/letter-composer/index.d.ts",
+      "import": "./kits/correspondence/letter-composer/index.js"
+    },
+    "./route-sequence": {
+      "types": "./kits/dispatch/route-sequence/index.d.ts",
+      "import": "./kits/dispatch/route-sequence/index.js"
+    },
+    "./palette-compare": {
+      "types": "./kits/botanical/palette-compare/index.d.ts",
+      "import": "./kits/botanical/palette-compare/index.js"
+    }
   },
-  "files": ["index.js", "index.d.ts", "kits/correspondence/seal-press/index.js", "kits/correspondence/seal-press/index.d.ts", "kits/dispatch/dispatch-window/index.js", "kits/dispatch/dispatch-window/index.d.ts", "kits/botanical/archive-index/index.js", "kits/botanical/archive-index/index.d.ts", "README.md", "LICENSE"],
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "kits/correspondence/seal-press/index.js",
+    "kits/correspondence/seal-press/index.d.ts",
+    "kits/dispatch/dispatch-window/index.js",
+    "kits/dispatch/dispatch-window/index.d.ts",
+    "kits/botanical/archive-index/index.js",
+    "kits/botanical/archive-index/index.d.ts",
+    "README.md",
+    "LICENSE",
+    "kits/correspondence/letter-composer/index.js",
+    "kits/correspondence/letter-composer/index.d.ts",
+    "kits/dispatch/route-sequence/index.js",
+    "kits/dispatch/route-sequence/index.d.ts",
+    "kits/botanical/palette-compare/index.js",
+    "kits/botanical/palette-compare/index.d.ts"
+  ],
   "license": "MIT",
-  "publishConfig": {"registry": "https://npm.pkg.github.com", "access": "public"},
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "public"
+  },
   "repository": "git+https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui.git"
 }
