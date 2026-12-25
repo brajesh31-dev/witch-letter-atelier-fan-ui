@@ -1,0 +1,38 @@
+{
+  "format": "witch-letter-preview-publication-manifest/1",
+  "status": "requested full-component 97 preview; production release remains pending full documentation and exact final gates",
+  "gallerySource": "e2584b15450580b865066db356fbb3fb65d6bd62",
+  "verifiedArtifactSource": "e2584b15450580b865066db356fbb3fb65d6bd62",
+  "verifiedPagesRun": 51788504811,
+  "verifiedCodeQLRun": 51788504700,
+  "verifiedTypecheckRun": 51788160572,
+  "verifiedTypecheckSource": "be5f4ee3996729f505287afe9a11591d92cd421a",
+  "individualBrowserContractRun": 51787563763,
+  "aggregateBrowserRun": 51788122036,
+  "packages": [
+    {
+      "name": "@brajesh31-dev/wla-slot-capacity-meter",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-batch-selector",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-passage-checklist",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-workroom-checklist",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/witch-letter-atelier-ui",
+      "version": "0.32.0"
+    }
+  ],
+  "registry": "https://npm.pkg.github.com",
+  "licenseScope": "original code only",
+  "knownComponents": 97,
+  "finalTarget": 97
+}
