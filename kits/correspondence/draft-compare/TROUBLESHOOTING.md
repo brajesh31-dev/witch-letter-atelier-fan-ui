@@ -6,7 +6,7 @@ This is line-level LCS, not character-level or merge-conflict resolution. Long d
 
 ## Reproduce with the public contract
 
-`before`/`after` text normalize LF and cap at 12,000 code units and 200 lines. `changes` readonly fresh rows {kind: same/added/removed,text} from LCS. `disabled` gates editing. `wla-draft-compare-change` emits before,after,previous pair,counts on input; programmatic setters silent.
+`beforeText`/`afterText` text normalize LF and cap at 12,000 code units and 200 lines. `changes` readonly fresh rows {kind: same/added/removed,text} from LCS. `disabled` gates editing. `wla-draft-compare-change` emits before,after,previous pair,counts on input; programmatic setters silent.
 
 Open the smallest local demo and verify the [worked fixture](WORKED-EXAMPLE.md). Confirm that the exact `wla-draft-compare` element is registered and imports the correct version, then check the normalized public state and native user interaction in isolation. A property change and a user action can have different event behavior; the [typed contract](API-STATE.md) gives the supported fields.
 
