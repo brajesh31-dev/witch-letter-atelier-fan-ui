@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Fold Layout contract</title>
+<wla-fold-layout id="a"></wla-fold-layout><wla-fold-layout id="b" pattern="tri"></wla-fold-layout><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),button=a.shadowRoot.querySelector('button'),radio=v=>a.shadowRoot.querySelector('input[value='+v+']');let events=[];const assert=(p,m)=>{if(!p)throw Error(m)};
+try{document.addEventListener('wla-fold-change',e=>events.push(e.detail));assert(a.panelCount===2&&b.panelCount===3,'initial distinct patterns');
+button.click();assert(a.folded&&!b.folded&&a.shadowRoot.querySelector('.sheet').classList.contains('folded')&&events[0].folded,'fold state and independent illustration');
+radio('accordion').click();assert(a.pattern==='accordion'&&!a.folded&&a.panelCount===4&&events[1].action==='pattern','pattern updates panels and resets fold');
+a.pattern='bad';assert(a.pattern==='half'&&a.panelCount===2&&events.length===2,'invalid pattern fallback silent');
+a.disabled=true;button.click();assert(!a.folded&&button.disabled,'disabled');a.disabled=false;
+a.remove();document.body.append(a);button.click();assert(a.folded&&events.length===3,'reconnect');
+result.value='PASS: fold layout';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
