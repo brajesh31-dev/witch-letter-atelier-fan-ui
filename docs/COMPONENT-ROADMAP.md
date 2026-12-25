@@ -1,6 +1,6 @@
 # Component roadmap: 97 genuinely distinct controls
 
-This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Three currently satisfy those requirements; every other row is a design proposal, not an implemented component.
+This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Six currently satisfy those requirements; every other row is a design proposal, not an implemented component.
 
 Each control owns native browser interactions where possible, supports keyboard and touch, writes only text into dynamic text nodes, avoids unnecessary data access, and suppresses nonessential movement when reduced motion is requested. All decoration is original and fictional. Controls involving correspondence are local UI abstractions, not actual messages, reservations, deliveries or payments.
 
@@ -10,7 +10,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 |---|---|---|
 | Seal Press | Reversible boolean closure with sealed envelope choreography | Verified live |
 | Fold Layout | Select a crease pattern with interactive fold visualization | Planned |
-| Letter Composer | Local draft editor with grapheme count and explicit reset | Planned |
+| Letter Composer | Local draft editor with grapheme count and explicit reset | Verified live |
 | Address Block | Structured fictional recipient/address editor with field-level validation | Planned |
 | Envelope Sizer | Choose an envelope geometry based on document dimensions | Planned |
 | Letter Pagination | Navigate locally supplied multi-page letter content | Planned |
@@ -37,7 +37,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Pressed Leaf Accordion | Expand catalog entries one at a time, preserving keyboard focus | Planned |
 | Herbarium Tag Builder | Create and remove decorative text labels with duplicate handling | Planned |
 | Specimen Sort | Sort catalog rows by caller-defined fields and explicit direction | Planned |
-| Palette Compare | Compare two hex color swatches with calculated text contrast ratio | Planned |
+| Palette Compare | Compare two hex color swatches with calculated text contrast ratio | Verified live |
 | Paper Texture Slider | Adjust decorative texture opacity in a bounded range | Planned |
 | Pattern Tile Picker | Select one non-canonical geometric tile pattern in a grid | Planned |
 | Flower Calendar | Navigate a fictional seasonal illustration calendar | Planned |
@@ -59,7 +59,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Component | Distinct user operation | Status |
 |---|---|---|
 | Dispatch Window | Select an available fictional departure time | Verified live |
-| Route Sequence | Rearrange three or more fictional stop names using move controls | Planned |
+| Route Sequence | Rearrange three or more fictional stop names using move controls | Verified live |
 | Label Duplex | Switch between front and reverse views of a printable local label | Planned |
 | Parcel Counter | Adjust the number of fictional parcels with numeric constraints | Planned |
 | Delivery Calendar | Choose one available date in a month view | Planned |
@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 3. Unimplemented: 94. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 6. Unimplemented: 91. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
