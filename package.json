@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.17.0",
-  "description": "Incremental original native web component preview: fifty-one verified stationery controls",
+  "version": "0.18.0",
+  "description": "Incremental original native web component preview: fifty-four verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -213,6 +213,18 @@
     "./compartment-selector": {
       "types": "./kits/dispatch/compartment-selector/index.d.ts",
       "import": "./kits/dispatch/compartment-selector/index.js"
+    },
+    "./ink-swatch": {
+      "types": "./kits/correspondence/ink-swatch/index.d.ts",
+      "import": "./kits/correspondence/ink-swatch/index.js"
+    },
+    "./parcel-compare": {
+      "types": "./kits/dispatch/parcel-compare/index.d.ts",
+      "import": "./kits/dispatch/parcel-compare/index.js"
+    },
+    "./planning-summary": {
+      "types": "./kits/planning/planning-summary/index.d.ts",
+      "import": "./kits/planning/planning-summary/index.js"
     }
   },
   "files": [
@@ -321,7 +333,13 @@
     "kits/botanical/archive-search-tokens/index.js",
     "kits/botanical/archive-search-tokens/index.d.ts",
     "kits/dispatch/compartment-selector/index.js",
-    "kits/dispatch/compartment-selector/index.d.ts"
+    "kits/dispatch/compartment-selector/index.d.ts",
+    "kits/correspondence/ink-swatch/index.js",
+    "kits/correspondence/ink-swatch/index.d.ts",
+    "kits/dispatch/parcel-compare/index.js",
+    "kits/dispatch/parcel-compare/index.d.ts",
+    "kits/planning/planning-summary/index.js",
+    "kits/planning/planning-summary/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
