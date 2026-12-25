@@ -2,6 +2,13 @@
 
 This document separates source work from confirmed public artifacts. A preview is not a production release; no number in an unpublished source tree is a claim of public availability. Individual package versions remain immutable. An independently verified correction receives a new patch version rather than altering an existing archive.
 
+## Verified public preview v0.28.0
+
+- 84 original standalone controls verified deployed and publicly packaged, plus umbrella v0.28.0 (85 distinct public names). Paper Texture Slider, Specimen Drawer and Sortable Dispatch Table are public v0.1.0.
+- Independent direct public review confirmed actual grain CSS and mask opacity with keyboard/pointer reset, specimen retrieval and return focus with both input modes, and stable numeric/date row sorting with correct native aria-sort. Companion controls preserved independent state, zero site-origin console errors.
+- [Strict Pages run 51780636388](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51780636388) passed all 84 fixtures and 84 direct demos, six viewport/motion combinations, actual keyboard/touch; [same-source CodeQL scan 51780636439](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51780636439) success.
+- [Exact archive registry run 51781019427](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51781019427) verified SHA512 for all three new packages and umbrella, with actual public listing separately confirmed.
+
 ## Verified public preview v0.27.0
 
 - 81 independent controls verified deployed, 82 public package names including umbrella v0.27.0. Ribbon Toggle, Book Spine Picker, Delivery Milestones public at v0.1.0.
@@ -28,7 +35,7 @@ This document separates source work from confirmed public artifacts. A preview i
 
 ## In development before the final edition
 
-- Paper Texture Slider, Specimen Drawer and Sortable Dispatch Table source committed; hosted checks passed; public artifact and registry remain pending.
+- Destination Matrix, Reading Progress and Task Notes source committed; hosted verification and public publication remain pending.
 - Expanded public artifact generation derives exact catalog entries and sitemap from the gallery, adds per-demo canonical and social metadata, and rejects unrelated public paths.
 - A stricter browser matrix checks desktop, mobile, reduced motion and independent observable state. The stricter matrix identified and verified responsive corrections documented in v0.26.0 above.
 - Source-only component API, state, accessibility, worked examples and troubleshooting guides are being added separately without modifying historical package archives.
