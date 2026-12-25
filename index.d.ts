@@ -10,3 +10,6 @@ export * from './kits/planning/workroom-board/index.js';
 export * from './kits/correspondence/stationery-grid/index.js';
 export * from './kits/reading-room/reading-timer/index.js';
 export * from './kits/planning/inventory-editor/index.js';
+export * from './kits/correspondence/draft-compare/index.js';
+export * from './kits/botanical/herbarium-tag-builder/index.js';
+export * from './kits/dispatch/timeline-range/index.js';
