@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.15.0",
-  "description": "Incremental original native web component preview: forty-five verified stationery controls",
+  "version": "0.16.0",
+  "description": "Incremental original native web component preview: forty-eight verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -189,6 +189,18 @@
     "./footnote-viewer": {
       "types": "./kits/reading-room/footnote-viewer/index.d.ts",
       "import": "./kits/reading-room/footnote-viewer/index.js"
+    },
+    "./correspondence-tabs": {
+      "types": "./kits/correspondence/correspondence-tabs/index.d.ts",
+      "import": "./kits/correspondence/correspondence-tabs/index.js"
+    },
+    "./catalog-breadcrumbs": {
+      "types": "./kits/botanical/catalog-breadcrumbs/index.d.ts",
+      "import": "./kits/botanical/catalog-breadcrumbs/index.js"
+    },
+    "./page-zoom": {
+      "types": "./kits/reading-room/page-zoom/index.d.ts",
+      "import": "./kits/reading-room/page-zoom/index.js"
     }
   },
   "files": [
@@ -285,7 +297,13 @@
     "kits/dispatch/delivery-calendar/index.js",
     "kits/dispatch/delivery-calendar/index.d.ts",
     "kits/reading-room/footnote-viewer/index.js",
-    "kits/reading-room/footnote-viewer/index.d.ts"
+    "kits/reading-room/footnote-viewer/index.d.ts",
+    "kits/correspondence/correspondence-tabs/index.js",
+    "kits/correspondence/correspondence-tabs/index.d.ts",
+    "kits/botanical/catalog-breadcrumbs/index.js",
+    "kits/botanical/catalog-breadcrumbs/index.d.ts",
+    "kits/reading-room/page-zoom/index.js",
+    "kits/reading-room/page-zoom/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
