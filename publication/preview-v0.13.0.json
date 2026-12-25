@@ -1,0 +1,29 @@
+{
+  "format": "witch-letter-preview-publication-manifest/1",
+  "status": "requested; publication outcome recorded by GitHub Actions",
+  "gallerySource": "c103403f94a3b9d13c3eb3dde377f81e2951f33e",
+  "individualBrowserContractRun": 51759293343,
+  "aggregateBrowserRun": 51759293343,
+  "packages": [
+    {
+      "name": "@brajesh31-dev/wla-envelope-insert",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-route-map",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-resource-assignment",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@brajesh31-dev/witch-letter-atelier-ui",
+      "version": "0.13.0"
+    }
+  ],
+  "registry": "https://npm.pkg.github.com",
+  "licenseScope": "original code only",
+  "knownComponents": 39,
+  "finalTarget": 97
+}
