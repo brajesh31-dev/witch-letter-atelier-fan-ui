@@ -55,3 +55,6 @@ export * from './kits/planning/planning-summary/index.js';
 export * from './kits/dispatch/label-duplex/index.js';
 export * from './kits/reading-room/index-navigator/index.js';
 export * from './kits/planning/deadline-sorter/index.js';
+export * from './kits/correspondence/reply-thread/index.js';
+export * from './kits/botanical/pattern-tile-picker/index.js';
+export * from './kits/planning/workload-gauge/index.js';
