@@ -22,3 +22,6 @@ export * from './kits/planning/atelier-budget/index.js';
 export * from './kits/correspondence/fold-layout/index.js';
 export * from './kits/dispatch/pickup-queue/index.js';
 export * from './kits/reading-room/reading-ruler/index.js';
+export * from './kits/correspondence/address-block/index.js';
+export * from './kits/botanical/herbarium-matrix/index.js';
+export * from './kits/planning/stage-history/index.js';
