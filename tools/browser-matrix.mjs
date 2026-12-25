@@ -33,6 +33,8 @@ try{
   });
   const call=(method,params={})=>new Promise((resolve,reject)=>{const id=++serial,timer=setTimeout(()=>{pending.delete(id);reject(Error('CDP timeout '+method))},30000);pending.set(id,{resolve,reject,timer});ws.send(JSON.stringify({id,method,params}))});
   const evaluate=async expression=>{const r=await call('Runtime.evaluate',{expression,awaitPromise:true,returnByValue:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description??r.exceptionDetails.text);return r.result.value};
+  // Arguments travel through CDP's structured values, not interpolation into executable JavaScript.
+  const invoke=async(functionDeclaration,...values)=>{const g=await call('Runtime.evaluate',{expression:'globalThis'});assert(g.result.objectId,'browser global object unavailable');try{const r=await call('Runtime.callFunctionOn',{objectId:g.result.objectId,functionDeclaration,arguments:values.map(value=>({value})),awaitPromise:true,returnByValue:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description??r.exceptionDetails.text);return r.result.value}finally{await call('Runtime.releaseObject',{objectId:g.result.objectId})}};
   for(const domain of ['Page','Runtime','Network'])await call(domain+'.enable');
   async function viewport(width,reduced){
     await call('Emulation.setDeviceMetricsOverride',{width,height:820,deviceScaleFactor:1,mobile:width<500});
@@ -44,15 +46,15 @@ try{
     let state;
     for(let i=0;i<100;i++){try{state=await evaluate('document.readyState+"|"+location.pathname');if(state==='complete|/'+path)break}catch{}await sleep(80)}
     assert(state==='complete|/'+path,'page not ready '+path+' '+state);
-    const ready=await evaluate(`Promise.race([Promise.all(${JSON.stringify(tags)}.map(t=>customElements.whenDefined(t))).then(()=>true),new Promise(r=>setTimeout(()=>r(false),3000))])`);
+    const ready=await invoke('function(tags){return Promise.race([Promise.all(tags.map(t=>customElements.whenDefined(t))).then(()=>true),new Promise(r=>setTimeout(()=>r(false),3000))])}',tags);
     assert(ready,'custom elements not registered '+path);
-    const data=await evaluate(`(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth,reduce:matchMedia('(prefers-reduced-motion: reduce)').matches,tags:${JSON.stringify(tags)}.map(t=>({tag:t,n:document.querySelectorAll(t).length,ready:[...document.querySelectorAll(t)].every(x=>x.shadowRoot)}))}))()`);
+    const data=await invoke(`function(tags){return {width:innerWidth,scroll:document.documentElement.scrollWidth,reduce:matchMedia('(prefers-reduced-motion: reduce)').matches,tags:tags.map(t=>({tag:t,n:document.querySelectorAll(t).length,ready:[...document.querySelectorAll(t)].every(x=>x.shadowRoot)}))}}`,tags);
     assert(data.tags.every(x=>x.n===2&&x.ready),'missing dual independent instances '+path+' '+JSON.stringify(data.tags.filter(x=>x.n!==2||!x.ready)));
     assert(data.scroll<=data.width+2,'document horizontal overflow '+path+' '+JSON.stringify({width:data.width,scroll:data.scroll}));
     return data;
   }
   async function diagnoseViewport(width,path){
-    const overflow=await evaluate(`(()=>{const hits=[];const walk=(root)=>{for(const e of root.querySelectorAll('*')){const r=e.getBoundingClientRect();if(r.width&&r.right>${width}+1)hits.push({tag:e.localName,cls:typeof e.className==='string'?e.className:'svg',host:e.getRootNode().host?.localName??null,left:Math.round(r.left*10)/10,right:Math.round(r.right*10)/10,width:Math.round(r.width*10)/10,scroll:e.scrollWidth,client:e.clientWidth});if(e.shadowRoot)walk(e.shadowRoot)}};walk(document);return {inner:innerWidth,root:document.documentElement.clientWidth,screen:screen.width,body:document.body.scrollWidth,visual:visualViewport.width,overflow:hits.sort((a,b)=>b.right-a.right).slice(0,20)}})()`);
+    const overflow=await invoke(`function(width){const hits=[];const walk=(root)=>{for(const e of root.querySelectorAll('*')){const r=e.getBoundingClientRect();if(r.width&&r.right>width+1)hits.push({tag:e.localName,cls:typeof e.className==='string'?e.className:'svg',host:e.getRootNode().host?.localName??null,left:Math.round(r.left*10)/10,right:Math.round(r.right*10)/10,width:Math.round(r.width*10)/10,scroll:e.scrollWidth,client:e.clientWidth});if(e.shadowRoot)walk(e.shadowRoot)}};walk(document);return {inner:innerWidth,root:document.documentElement.clientWidth,screen:screen.width,body:document.body.scrollWidth,visual:visualViewport.width,overflow:hits.sort((a,b)=>b.right-a.right).slice(0,20)}}`,width);
     console.error('Viewport geometry diagnostic',path,JSON.stringify(overflow));
   }
   const tags=catalog.components.map(x=>x.tag);
@@ -67,6 +69,29 @@ try{
     assert(search?.empty&&search?.all,'catalog search visibility/reset');
     console.log('Gallery',width,reduced?'reduce':'motion',tags.length,'dual instances');
   }
+  // Actual CDP keyboard and pointer/touch input on the native seal button,
+  // alongside every component's existing model/DOM interactions in hosted fixtures.
+  const sealStatus=()=>evaluate("JSON.stringify([...document.querySelectorAll('wla-seal-press')].map(x=>x.sealed))");
+  await viewport(930,false);
+  await navigate('index.html',tags);
+  const beforeKey=await sealStatus();
+  await evaluate("document.querySelector('wla-seal-press').shadowRoot.querySelector('button').focus()");
+  await call('Input.dispatchKeyEvent',{type:'rawKeyDown',key:' ',code:'Space',windowsVirtualKeyCode:32,nativeVirtualKeyCode:32});
+  await call('Input.dispatchKeyEvent',{type:'keyUp',key:' ',code:'Space',windowsVirtualKeyCode:32,nativeVirtualKeyCode:32});
+  const expected=JSON.parse(beforeKey);expected[0]=!expected[0];
+  assert(await sealStatus()===JSON.stringify(expected),'trusted keyboard activation and independent seal instance');
+  const focus=await evaluate("document.querySelector('wla-seal-press').shadowRoot.activeElement?.localName");
+  assert(focus==='button','keyboard activation retains exact focused control');
+  await viewport(390,true);
+  await navigate('index.html',tags);
+  const beforeTouch=await sealStatus();
+  const pt=await evaluate("(()=>{const b=document.querySelector('wla-seal-press').shadowRoot.querySelector('button');b.scrollIntoView({block:'center',behavior:'instant'});const r=b.getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+r.height/2}})()");
+  await call('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:pt.x,y:pt.y,id:1}]});
+  await call('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+  await sleep(200);
+  const afterTouch=JSON.parse(beforeTouch);afterTouch[0]=!afterTouch[0];
+  assert(await sealStatus()===JSON.stringify(afterTouch),'trusted touch activation and independent seal instance');
+  console.log('Actual native keyboard and touch activation passed with isolated companion');
   await viewport(390,true);
   for(const c of catalog.components){const result=await navigate(c.demo,[c.tag]);if(result.width!==390)await diagnoseViewport(390,c.demo);assert(result.reduce&&result.width===390,'actual demo viewport/motion mismatch '+c.tag+' '+result.width);console.log('Standalone',c.tag,result.width,'dual instances')}
   assert(errors.length===0,'browser errors: '+errors.join('\n'));
