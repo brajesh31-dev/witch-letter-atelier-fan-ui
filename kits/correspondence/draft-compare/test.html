@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Draft Compare contract</title>
+<wla-draft-compare id="a" before="First&#10;Old&#10;Last" after="First&#10;New&#10;Last"></wla-draft-compare><wla-draft-compare id="b"></wla-draft-compare><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),editor=a.shadowRoot.querySelector('[data-side=after]');let events=[];const assert=(p,m)=>{if(!p)throw Error(m)};
+try{document.addEventListener('wla-draft-compare-change',e=>events.push(e.detail));assert(a.changes.map(x=>x.kind).join()==='same,removed,added,same','LCS stable common sequence');
+editor.value='First\nOld\nLast';editor.dispatchEvent(new Event('input'));assert(a.changes.every(x=>x.kind==='same')&&b.changes.length===0&&events[0].counts.same===3,'editable isolated diff');
+a.after='<img>';assert(!a.shadowRoot.querySelector('img')&&events.length===1,'literal text silent mutation');
+a.before=Array.from({length:220},(_,i)=>'line '+i).join('\n');assert(a.before.split('\n').length===200,'bounded diff');
+a.disabled=true;editor.value='No';editor.dispatchEvent(new Event('input'));assert(a.after==='<img>'&&editor.disabled,'disabled');a.disabled=false;
+a.remove();document.body.append(a);editor.value='Yes';editor.dispatchEvent(new Event('input'));assert(a.after==='Yes'&&events.length===2,'reconnect');
+result.value='PASS: draft compare';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
