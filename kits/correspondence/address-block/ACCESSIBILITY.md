@@ -1,0 +1,15 @@
+# Address Block — keyboard and accessible integration
+
+## Native interface
+
+Use a fictional mailing-label form to demonstrate required-field validation and literal address preview. No real names, contact information, mailing API or shipping verification is needed; store only imaginary examples.
+
+Native required labels and aria-required/aria-invalid; visible missing-fields list and accessible Clear. Envelope preview literal text, title/panel/envelope/address/status parts. Don't rely on decorative wax stamp for validation.
+
+## Interactive review
+
+In the actual demo, test the relevant native controls using keyboard input and pointer or touch where applicable. Verify focus before and after each local operation, and ensure the textual status communicates the same state without relying on artwork, motion or color. At narrow and wide viewport widths, confirm content and controls remain reachable without unintended page overflow. Repeat with reduced motion and a separate untouched companion instance; verify the documented result and boundaries, rather than expecting animation alone to represent a state change.
+
+For the concrete action/result scenario, see [the worked fixture](WORKED-EXAMPLE.md). These are recommended manual host checks; the component's existing browser fixtures are separately linked below and are not a blanket claim of accessibility conformance.
+
+[Source guide](README.md) · [Types](index.d.ts) · [Local browser fixture](test.html) · [Live standalone demo](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/kits/correspondence/address-block/demo.html)
