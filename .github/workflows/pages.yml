@@ -72,6 +72,12 @@ jobs:
           cp kits/botanical/archive-shelves/{index.js,demo.html} _site/kits/botanical/archive-shelves/
           mkdir -p _site/kits/planning/day-schedule
           cp kits/planning/day-schedule/{index.js,demo.html} _site/kits/planning/day-schedule/
+          mkdir -p _site/kits/correspondence/envelope-sizer
+          cp kits/correspondence/envelope-sizer/{index.js,demo.html} _site/kits/correspondence/envelope-sizer/
+          mkdir -p _site/kits/reading-room/reader-settings
+          cp kits/reading-room/reader-settings/{index.js,demo.html} _site/kits/reading-room/reader-settings/
+          mkdir -p _site/kits/planning/atelier-budget
+          cp kits/planning/atelier-budget/{index.js,demo.html} _site/kits/planning/atelier-budget/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
