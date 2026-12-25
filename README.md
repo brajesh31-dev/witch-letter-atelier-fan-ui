@@ -4,7 +4,7 @@ An independent, unofficial web-component collection inspired by the gentle fanta
 
 ## Project status
 
-This is an incremental preview, not the finished 97-component library. The target is **97 independent components** from a single random draw. Three original reusable components now have passing hosted browser fixtures; the gallery initially deployed with one verified component, and its next deployment adds the other two.
+This is an incremental preview, not the finished 97-component library. The target is **97 independent components** from a single random draw. Three original reusable components now have passing hosted browser fixtures; the gallery now deploys all three of them, and all three controls and the umbrella package are individually confirmed public in GitHub Packages v0.1.0.
 
 [Open the GitHub Pages preview](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/) · [Browser contract verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51742733651) · [Public Seal Press v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-seal-press).
 
@@ -63,7 +63,16 @@ GitHub Pages hosts the incremental gallery from GitHub Actions. The initial live
 npm install @brajesh31-dev/wla-seal-press@0.1.0 --registry=https://npm.pkg.github.com
 ```
 
-Dispatch Window and Archive Index have independent manifests and verified offline five-file package inventory; their registry publications are still pending. Do not install them by assuming planned versions already exist.
+The two independent controls and the umbrella package were published after a second browser verification covering all three components and aggregate registration, plus exact code-only artifact checks. Each registry listing and public visibility was separately confirmed.
+
+| GitHub Package | Version | Install |
+|---|---|---|
+| [Seal Press](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-seal-press) | 0.1.0 | `npm install @brajesh31-dev/wla-seal-press@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Dispatch Window](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-dispatch-window) | 0.1.0 | `npm install @brajesh31-dev/wla-dispatch-window@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Archive Index](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-archive-index) | 0.1.0 | `npm install @brajesh31-dev/wla-archive-index@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Umbrella package](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/witch-letter-atelier-ui) | 0.1.0 | `npm install @brajesh31-dev/witch-letter-atelier-ui@0.1.0 --registry=https://npm.pkg.github.com` |
+
+[GitHub source prerelease v0.1.0-preview](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v0.1.0-preview) is explicitly non-production. [Publication checks](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51743584416) verified original-code package contents and actual browser instantiation. Package v0.1.0 is not a claim that all planned 97 components are complete.
 
 ## Quality gates
 
