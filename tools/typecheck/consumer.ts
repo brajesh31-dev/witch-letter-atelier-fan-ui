@@ -10,3 +10,14 @@ const drawer: WlaSpecimenDrawer = new WlaSpecimenDrawer();
 drawer.specimens = [drawerSpecimen];
 const selected: string | null = drawer.selected;
 void [registry, sortableSpecimen, sorter, selected];
+
+// Final aggregate preserves two different WorkroomTask shapes via an explicit alias.
+import { WlaWorkroomBoard, WlaWorkroomChecklist, type WorkroomTask, type ChecklistTask } from "../../index.js";
+const boardTask: WorkroomTask = { id: "board-note", title: "Fictional board note", status: "waiting" };
+const checklistTask: ChecklistTask = { id: "check-note", label: "Fictional checklist note", requires: [] };
+const board = new WlaWorkroomBoard();
+const checklist = new WlaWorkroomChecklist();
+board.tasks = [boardTask];
+checklist.tasks = [checklistTask];
+const blocked: string[] = checklist.blocked;
+void blocked;
