@@ -24,3 +24,7 @@ Test independent filter state, multiple category OR behavior, clear, literal cal
 ## Installation
 
 Public [GitHub code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-archive-shelves): `npm install @brajesh31-dev/wla-archive-shelves@0.1.0 --registry=https://npm.pkg.github.com`. Actual browser fixture, exact code-only inventory and registry publication passed in [Actions 51750503421](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51750503421). Public deployed JS and standalone demo matched the tested source byte-for-byte in the [eighteen-control gallery](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/?v=ef41dad). License: original code MIT only.
+
+## Native DOM API compatibility correction (v0.2.0)
+
+v0.2.0 uses `matchedItems` for matched records, restoring native `Element.matches(selector)`. Existing event payload fields and selection/filter semantics are unchanged. The older v0.1.0 archive is retained unchanged and has the historic getter collision. The new code-only install coordinate is `npm install @brajesh31-dev/wla-archive-shelves@0.2.0 --registry=https://npm.pkg.github.com`; use it only after actual registry publication and integrity verification. The browser contract now asserts actual native DOM method behavior in addition to all previous component interactions.
