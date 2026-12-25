@@ -1,0 +1,21 @@
+{
+  "format": "wla-final-release-request/1",
+  "status": "authorized production publication request after verified candidate evidence; release outcome pending",
+  "version": "1.0.0",
+  "components": 97,
+  "verifiedSource": "c5ed08ee1e08f721144c8e1ae111bfed1cb07eb2",
+  "verifiedPagesRun": 51789903983,
+  "verifiedCodeQLRun": 51789903964,
+  "verifiedCodeQLSource": "c5ed08ee1e08f721144c8e1ae111bfed1cb07eb2",
+  "verifiedTypecheckRun": 51788160572,
+  "verifiedTypecheckSource": "be5f4ee3996729f505287afe9a11591d92cd421a",
+  "verifiedPreviewRegistryRun": 51788834099,
+  "reviewedGuideCount": 485,
+  "reviewedGuideCatalogSha256": "e1493fce121a797dddb52645dcbd56e58fc13c7ef87a81b9e970a5ee54ba4e97",
+  "verifiedGuideBytes": 887391,
+  "expectedOriginalRegistryArchives": 98,
+  "expectedReleaseAssets": 100,
+  "registry": "https://npm.pkg.github.com",
+  "licenseScope": "original code only",
+  "historicalArchivePolicy": "Do not republish or overwrite individual or prior umbrella versions or prior preview release assets."
+}
