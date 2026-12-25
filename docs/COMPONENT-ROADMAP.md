@@ -24,7 +24,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Draft Compare | Compare two local text revisions with visible textual diffs | Verified live |
 | Reply Thread | Expand and collapse nested local correspondence entries | Verified live |
 | Envelope Insert | Add/remove fictional letter inserts constrained by displayed capacity | Verified live |
-| Ribbon Toggle | Independently toggle a local binding-state indicator | Planned |
+| Ribbon Toggle | Independently toggle a local binding-state indicator | Verified live |
 | Postmark Clock | Pick a local date and time with a stamped preview | Verified live |
 | Contact Picker | Search and select an entry from caller-supplied fictional contacts | Verified live |
 | Message Status | A read-only step indicator representing caller-provided delivery states | Verified live |
@@ -71,7 +71,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Weight Bands | Classify numeric fictional weight into caller-defined bands | Verified live |
 | Timeline Range | Adjust start/end bounds together with two accessible range inputs | Verified live |
 | Batch Selector | Select a subset of local parcels, including explicit all/none | Planned |
-| Delivery Milestones | Expand progress steps and view caller-provided notes | Planned |
+| Delivery Milestones | Expand progress steps and view caller-provided notes | Verified live |
 | Pickup Queue | Advance and undo a local FIFO sequence with current item details | Verified live |
 | Compartment Selector | Select one available compartment from a locker-like grid | Verified live |
 | Label Format | Choose among caller-defined paper label templates with aspect preview | Verified live |
@@ -97,7 +97,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Chapter Search | Filter section titles and mark matches as text without HTML markup | Planned |
 | Footnote Viewer | Expand numbered supplied footnotes inline with focus control | Verified live |
 | Reading Ruler | Position a decorative horizontal guide in caller-supplied text | Verified live |
-| Book Spine Picker | Select an available book card by stable ID | Planned |
+| Book Spine Picker | Select an available book card by stable ID | Verified live |
 | Shelf Arrangement | Reorder book entries and preserve focus after moves | Planned |
 | Page Spread | Toggle one-page/two-page reading layouts | Verified live |
 | Passage Checklist | Mark supplied study passage tasks complete and reset | Planned |
@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 78. Remaining to live target: 19 (including source in active development). The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 81. Remaining to live target: 16 (including source in active development). The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
