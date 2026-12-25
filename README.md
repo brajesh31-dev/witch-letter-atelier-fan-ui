@@ -4,9 +4,9 @@ An independent, unofficial web-component collection inspired by the gentle fanta
 
 ## Project status
 
-This is an incremental preview, not the finished 97-component library. The target is **97 independent components** from a single random draw. Sixty original reusable components now have passing hosted browser fixtures and separate packages; each is deployed in the public gallery. All sixty were independently checked through direct public interactions. The latest three public JS/demos were byte-identical to hosted browser-tested originals. Public checks confirmed Reply Thread 2/4 → 3/4 → 4/4 → 2/4 while companion remained 2/4; Berry dots selected versus companion Garden grid; workload 10/8 returned 125.0% and 2 overflow versus companion 5/8, 62.5%, 3 remaining. No site runtime errors were observed. Hosted fixtures also verified retained nested branch state and real numeric capacity bounds. All sixty independent component packages are publicly listed at v0.1.0; the umbrella package is public v0.20.0.
+This is an incremental preview, not the finished 97-component library. The target is **97 independent components** from a single random draw. Sixty-three original reusable components now have passing hosted browser fixtures and separate packages; each is deployed in the public gallery. The first sixty were independently checked through direct public interactions. The latest three public JS/demos were byte-identical to hosted browser-tested originals. Hosted checks confirmed independent route diagram layer visibility, linked noncrossing gsm bounds, and real Unicode grapheme truncation. All sixty-three independent component packages are publicly listed at v0.1.0; the umbrella package is public v0.21.0.
 
-[Open the GitHub Pages preview](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/) · [Browser contract verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51767544283) · [Public Seal Press v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-seal-press).
+[Open the GitHub Pages preview](https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/) · [Browser contract verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51768814470) · [Public Seal Press v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-seal-press).
 
 ## Contents
 
@@ -101,10 +101,13 @@ Mouse interaction must have equivalent keyboard controls. Native controls are pr
 | [Reply Thread](kits/correspondence/reply-thread/README.md) | Correspondence | Actual nested branches and retained expanded replies | Passed |
 | [Pattern Tile Picker](kits/botanical/pattern-tile-picker/README.md) | Botanical archive | Native radio selection of original CSS pattern tile | Passed |
 | [Workload Gauge](kits/planning/workload-gauge/README.md) | Atelier planning | Capacity, assigned, real percent and numeric overflow | Passed |
+| [Route Legend](kits/dispatch/route-legend/README.md) | Dispatch | Independent caller-supplied SVG layer toggles | Passed |
+| [Paper Gauge](kits/botanical/paper-gauge/README.md) | Botanical archive | Linked noncrossing gsm bounds and actual span | Passed |
+| [Text Preview Truncation](kits/reading-room/text-preview-truncation/README.md) | Reading room | Grapheme-aware expand/collapse and safe literal text | Passed |
 
 Each implementation controls a different real interaction. An envelope seal is not a stylized equivalent of a time selection, and neither is equivalent to searching and choosing a stationery motif. No decorative variants are counted as additional controls.
 
-[97-component roadmap and honest progress](docs/COMPONENT-ROADMAP.md) · [Sixty-component deployment](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51767757630) · [Sixty-component package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51767802600).
+[97-component roadmap and honest progress](docs/COMPONENT-ROADMAP.md) · [Sixty-three-component deployment](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51769022492) · [Sixty-three-component package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51769050182).
 
 ## Integration guide
 
@@ -125,7 +128,7 @@ GitHub Pages hosts the incremental gallery from GitHub Actions. The initial live
 npm install @brajesh31-dev/wla-seal-press@0.1.0 --registry=https://npm.pkg.github.com
 ```
 
-The initial three-component, six-component, nine-component, twelve-component, fifteen-component, eighteen-component, twenty-one-component, twenty-four-component, twenty-seven-component, thirty-component, thirty-three-component, thirty-six-component, thirty-nine-component, forty-two-component, forty-five-component, forty-eight-component, fifty-one-component, fifty-four-component, fifty-seven-component and sixty-component batches were published after browser contract verification covering each component and aggregate registration, plus exact code-only artifact checks. Each registry listing and public visibility was separately confirmed.
+The initial three-component, six-component, nine-component, twelve-component, fifteen-component, eighteen-component, twenty-one-component, twenty-four-component, twenty-seven-component, thirty-component, thirty-three-component, thirty-six-component, thirty-nine-component, forty-two-component, forty-five-component, forty-eight-component, fifty-one-component, fifty-four-component, fifty-seven-component, sixty-component and sixty-three-component batches were published after browser contract verification covering each component and aggregate registration, plus exact code-only artifact checks. Each registry listing and public visibility was separately confirmed.
 
 | GitHub Package | Version | Install |
 |---|---|---|
@@ -189,9 +192,12 @@ The initial three-component, six-component, nine-component, twelve-component, fi
 | [Reply Thread](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-reply-thread) | 0.1.0 | `npm install @brajesh31-dev/wla-reply-thread@0.1.0 --registry=https://npm.pkg.github.com` |
 | [Pattern Tile Picker](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-pattern-tile-picker) | 0.1.0 | `npm install @brajesh31-dev/wla-pattern-tile-picker@0.1.0 --registry=https://npm.pkg.github.com` |
 | [Workload Gauge](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-workload-gauge) | 0.1.0 | `npm install @brajesh31-dev/wla-workload-gauge@0.1.0 --registry=https://npm.pkg.github.com` |
-| [Umbrella package](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/witch-letter-atelier-ui) | 0.20.0 | `npm install @brajesh31-dev/witch-letter-atelier-ui@0.20.0 --registry=https://npm.pkg.github.com` |
+| [Route Legend](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-route-legend) | 0.1.0 | `npm install @brajesh31-dev/wla-route-legend@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Paper Gauge](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-paper-gauge) | 0.1.0 | `npm install @brajesh31-dev/wla-paper-gauge@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Text Preview Truncation](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-text-preview-truncation) | 0.1.0 | `npm install @brajesh31-dev/wla-text-preview-truncation@0.1.0 --registry=https://npm.pkg.github.com` |
+| [Umbrella package](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/witch-letter-atelier-ui) | 0.21.0 | `npm install @brajesh31-dev/witch-letter-atelier-ui@0.21.0 --registry=https://npm.pkg.github.com` |
 
-[GitHub source prerelease v0.1.0-preview](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v0.1.0-preview) is explicitly non-production. [Publication checks](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51767802600) verified original-code package contents and actual browser instantiation. The v0.20.0 umbrella preview is not a claim that all planned 97 components are complete.
+[GitHub source prerelease v0.1.0-preview](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v0.1.0-preview) is explicitly non-production. [Publication checks](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51769050182) verified original-code package contents and actual browser instantiation. The v0.21.0 umbrella preview is not a claim that all planned 97 components are complete.
 
 ## Quality gates
 
