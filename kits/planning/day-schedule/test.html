@@ -2,7 +2,7 @@
 <wla-day-schedule id="a"></wla-day-schedule><wla-day-schedule id="b"></wla-day-schedule><output id="result">Pending</output>
 <script type="module">
 import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),form=a.shadowRoot.querySelector('form'),field=n=>form.querySelector('[name='+n+']');let events=[];const assert=(p,m)=>{if(!p)throw Error(m)},add=(title,start,end)=>{field('title').value=title;field('start').value=start;field('end').value=end;form.dispatchEvent(new Event('submit',{cancelable:true}))};
-try{document.addEventListener('wla-schedule-change',e=>events.push(e.detail));add('Letter work','09:00','10:00');assert(a.totalMinutes===60&&b.totalMinutes===0,'actual minutes and independent state');
+try{document.addEventListener('wla-schedule-change',e=>events.push(e.detail));add('Letter work','09:00','10:00');assert(a.totalMinutes===60&&b.totalMinutes===0,'actual minutes and independent state: '+JSON.stringify({a:a.totalMinutes,b:b.totalMinutes,blocks:a.blocks,status:a.shadowRoot.querySelector('output').value,start:field('start').value,end:field('end').value,title:field('title').value,events:events.length}));
 add('Second','09:30','10:30');assert(a.totalMinutes===120&&a.overlapPairs===1&&events[1].overlapPairs===1,'overlap math');
 add('Bad','12:00','11:00');assert(a.blocks.length===2&&events.length===2,'invalid range rejected');
 a.shadowRoot.querySelector('li button').click();assert(a.overlapPairs===0&&a.totalMinutes===60&&events[2].action==='remove','remove recomputes');
