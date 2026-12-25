@@ -91,3 +91,7 @@ export * from './kits/reading-room/font-switch/index.js';
 export * from './kits/botanical/leaf-count-stepper/index.js';
 export * from './kits/reading-room/reading-mode/index.js';
 export * from './kits/reading-room/shelf-arrangement/index.js';
+export * from './kits/botanical/slot-capacity-meter/index.js';
+export * from './kits/dispatch/batch-selector/index.js';
+export * from './kits/reading-room/passage-checklist/index.js';
+export { WlaWorkroomChecklist, type WorkroomTask as ChecklistTask } from './kits/planning/workroom-checklist/index.js';
