@@ -64,13 +64,13 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Parcel Counter | Adjust the number of fictional parcels with numeric constraints | Verified live |
 | Delivery Calendar | Choose one available date in a month view | Verified live |
 | Route Map | Select an accessible route node from caller-supplied graph data | Verified live |
-| Slot Capacity Meter | Show occupied and remaining capacity with numeric labels | Planned |
+| Slot Capacity Meter | Show occupied and remaining capacity with numeric labels | Verified live |
 | Dispatch Filter | Filter local package records by multiple status checkboxes | Verified live |
 | Sortable Dispatch Table | Sort local entries by column and maintain row IDs | Verified live |
 | Parcel Dimensions | Edit length/width/height with computed volume and unit conversions | Verified live |
 | Weight Bands | Classify numeric fictional weight into caller-defined bands | Verified live |
 | Timeline Range | Adjust start/end bounds together with two accessible range inputs | Verified live |
-| Batch Selector | Select a subset of local parcels, including explicit all/none | Planned |
+| Batch Selector | Select a subset of local parcels, including explicit all/none | Verified live |
 | Delivery Milestones | Expand progress steps and view caller-provided notes | Verified live |
 | Pickup Queue | Advance and undo a local FIFO sequence with current item details | Verified live |
 | Compartment Selector | Select one available compartment from a locker-like grid | Verified live |
@@ -100,7 +100,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Book Spine Picker | Select an available book card by stable ID | Verified live |
 | Shelf Arrangement | Reorder book entries and preserve focus after moves | Verified live |
 | Page Spread | Toggle one-page/two-page reading layouts | Verified live |
-| Passage Checklist | Mark supplied study passage tasks complete and reset | Planned |
+| Passage Checklist | Mark supplied study passage tasks complete and reset | Verified live |
 | Reader Settings | Edit and reset grouped typography values as one payload | Verified live |
 | Text Preview Truncation | Expand and collapse long text at a controlled boundary | Verified live |
 
@@ -121,11 +121,11 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Resource Assignment | Assign caller-defined fictional resources with capacity constraints | Verified live |
 | Task Notes | Add/remove task notes with a bounded text length | Verified live |
 | Progress Compare | Compare two supplied completion values using labeled bars | Verified live |
-| Workroom Checklist | Toggle local checklist entries and report remaining items | Planned |
+| Workroom Checklist | Toggle local checklist entries and report remaining items | Verified live |
 | Appointment Choice | Select at most one from overlapping fictional time options | Verified live |
 | Stage History | Undo/redo local workflow changes with branch-free history | Verified live |
 | Planning Summary | Aggregate caller-supplied task status counts with no editing side effects | Verified live |
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 93. Remaining to live target: 4 (including source in active development). The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified preview live: 97. Remaining to live component target: 0. Production release remains pending exact 485-guide and final security/package release gates. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
