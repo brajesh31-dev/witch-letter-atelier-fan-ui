@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Stationery grid contract</title>
+<wla-stationery-grid id="a"></wla-stationery-grid><wla-stationery-grid id="b"></wla-stationery-grid><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),input=id=>[...a.shadowRoot.querySelectorAll('input')].find(x=>x.value===id),button=action=>a.shadowRoot.querySelector('[data-action='+action+']');let events=[];
+const assert=(p,m)=>{if(!p)throw Error(m)};
+try{
+document.addEventListener('wla-stationery-change',e=>events.push(e.detail));input('linen').click();input('rose').click();assert(a.selected.join()==='linen,rose'&&b.selected.length===0,'real multiselect independent');
+assert(events[1].previous[0]==='linen'&&events[1].selected.length===2,'event detail');
+a.items=[{id:'a',label:'<img>',tone:'url(fake)'},{id:'b',label:'Unavailable',disabled:true}];assert(!a.shadowRoot.querySelector('img')&&a.items[0].tone==='#f5e5c8','safe data');
+button('all').click();assert(a.selected.join()==='a'&&!input('b').checked&&input('b').disabled,'select all respects disabled');
+button('none').click();assert(a.selected.length===0&&events.length===4,'clear');
+a.disabled=true;input('a').click();assert(a.selected.length===0&&input('a').disabled,'disabled');a.disabled=false;
+a.remove();document.body.append(a);input('a').click();assert(events.length===5&&a.selected.join()==='a','reconnect');
+result.value='PASS: stationery grid';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
