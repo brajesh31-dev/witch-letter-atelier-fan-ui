@@ -24,4 +24,4 @@ Customize via title slot, CSS parts `panel`, `filter`, `result`, `choices`, `sta
 
 ## Package and verification
 
-Intended GitHub package: `npm install @brajesh31-dev/wla-archive-index --registry=https://npm.pkg.github.com` (not published yet). Serve the source and open `test.html` for eight behavioral assertions. The hosted browser run has not yet been confirmed. No remote image or data dependency is required.
+Public [GitHub Packages v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-archive-index): `npm install @brajesh31-dev/wla-archive-index@0.1.0 --registry=https://npm.pkg.github.com`. Serve the source and open `test.html` for eight behavioral assertions. Hosted browser and code-only artifact verification passed in [Actions run 51743584416](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51743584416). The live preview's first archive was filtered to one Rose result and selected while the second instance remained Fern with four results. No remote image or data dependency is required.
