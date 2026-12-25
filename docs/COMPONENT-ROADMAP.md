@@ -1,6 +1,6 @@
 # Component roadmap: 97 genuinely distinct controls
 
-This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Six currently satisfy those requirements; every other row is a design proposal, not an implemented component.
+This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Nine currently satisfy those requirements; every other row is a design proposal, not an implemented component.
 
 Each control owns native browser interactions where possible, supports keyboard and touch, writes only text into dynamic text nodes, avoids unnecessary data access, and suppresses nonessential movement when reduced motion is requested. All decoration is original and fictional. Controls involving correspondence are local UI abstractions, not actual messages, reservations, deliveries or payments.
 
@@ -83,7 +83,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 | Component | Distinct user operation | Status |
 |---|---|---|
-| Reading Bookmark | Set, clear, and return to a numeric local page reference | Planned |
+| Reading Bookmark | Set, clear, and return to a numeric local page reference | Verified live |
 | Index Navigator | Jump to alphabetically grouped supplied entries | Planned |
 | Reading Progress | Visualize numeric progress with explicit unit and bounds | Planned |
 | Reading Timer | Start, pause, resume and reset a local elapsed-time counter | Planned |
@@ -109,9 +109,9 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Component | Distinct user operation | Status |
 |---|---|---|
 | Day Schedule | Edit a local time block list with valid start/end times | Planned |
-| Workroom Board | Move local tasks between explicit columns using native alternatives | Planned |
+| Workroom Board | Move local tasks between explicit columns using native alternatives | Verified live |
 | Task Priority | Select a bounded priority level with explanatory label | Planned |
-| Date Range | Select valid start/end dates and report range length | Planned |
+| Date Range | Select valid start/end dates and report range length | Verified live |
 | Weekly Goal | Increment, decrement and reset a bounded goal counter | Planned |
 | Inventory Editor | Edit a local quantity table with per-cell minimum/maximum constraints | Planned |
 | Atelier Budget | Add and remove fictional numeric expense entries with total | Planned |
@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 6. Unimplemented: 91. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 9. Unimplemented: 88. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
