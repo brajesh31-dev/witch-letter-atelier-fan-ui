@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/witch-letter-atelier-ui",
-  "version": "0.22.0",
-  "description": "Incremental original native web component preview: sixty-six verified stationery controls",
+  "version": "0.23.0",
+  "description": "Incremental original native web component preview: sixty-nine verified stationery controls",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -273,6 +273,18 @@
     "./appointment-choice": {
       "types": "./kits/planning/appointment-choice/index.d.ts",
       "import": "./kits/planning/appointment-choice/index.js"
+    },
+    "./message-status": {
+      "types": "./kits/correspondence/message-status/index.d.ts",
+      "import": "./kits/correspondence/message-status/index.js"
+    },
+    "./stencil-mirror": {
+      "types": "./kits/botanical/stencil-mirror/index.d.ts",
+      "import": "./kits/botanical/stencil-mirror/index.js"
+    },
+    "./progress-compare": {
+      "types": "./kits/planning/progress-compare/index.d.ts",
+      "import": "./kits/planning/progress-compare/index.js"
     }
   },
   "files": [
@@ -411,7 +423,13 @@
     "kits/reading-room/page-spread/index.js",
     "kits/reading-room/page-spread/index.d.ts",
     "kits/planning/appointment-choice/index.js",
-    "kits/planning/appointment-choice/index.d.ts"
+    "kits/planning/appointment-choice/index.d.ts",
+    "kits/correspondence/message-status/index.js",
+    "kits/correspondence/message-status/index.d.ts",
+    "kits/botanical/stencil-mirror/index.js",
+    "kits/botanical/stencil-mirror/index.d.ts",
+    "kits/planning/progress-compare/index.js",
+    "kits/planning/progress-compare/index.d.ts"
   ],
   "license": "MIT",
   "publishConfig": {
