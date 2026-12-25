@@ -1,6 +1,6 @@
 # Component roadmap: 97 genuinely distinct controls
 
-This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Sixty currently satisfy those requirements; every other row is a design proposal, not an implemented component.
+This document fixes the originally selected scope at 97. An item becomes complete only when its implemented, standalone reusable component has a public API, independent state, interaction and accessibility checks, exact package inventory (if published), and a working live demo. No duplicate visual skins count. Sixty-three currently satisfy those requirements; every other row is a design proposal, not an implemented component.
 
 Each control owns native browser interactions where possible, supports keyboard and touch, writes only text into dynamic text nodes, avoids unnecessary data access, and suppresses nonessential movement when reduced motion is requested. All decoration is original and fictional. Controls involving correspondence are local UI abstractions, not actual messages, reservations, deliveries or payments.
 
@@ -47,7 +47,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Archive Search Tokens | Add/remove multiple search tokens and show matching item count | Verified live |
 | Bookplate Editor | Choose title, subtitle and decorative border for a bookplate | Verified live |
 | Motif Favorites | Toggle bookmarks in a caller-supplied catalog, with count and event | Planned |
-| Paper Gauge | Compare paper scale using linked numeric bounds with unit label | Planned |
+| Paper Gauge | Compare paper scale using linked numeric bounds with unit label | Verified live |
 | Herbarium Matrix | Select a row-and-column intersection in a native table grid | Verified live |
 | Stencil Mirror | Toggle original ornamental preview between mirror orientations | Planned |
 | Border Insets | Edit four independently bounded margin values reflected in a preview | Verified live |
@@ -75,7 +75,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Pickup Queue | Advance and undo a local FIFO sequence with current item details | Verified live |
 | Compartment Selector | Select one available compartment from a locker-like grid | Verified live |
 | Label Format | Choose among caller-defined paper label templates with aspect preview | Verified live |
-| Route Legend | Toggle route layers in a local static diagram | Planned |
+| Route Legend | Toggle route layers in a local static diagram | Verified live |
 | Parcel Compare | Compare two caller-provided box records in a semantic table | Verified live |
 | Destination Matrix | Select accessible destination/route combinations and reject invalid pairs | Planned |
 
@@ -102,7 +102,7 @@ Each control owns native browser interactions where possible, supports keyboard 
 | Page Spread | Toggle one-page/two-page reading layouts | Planned |
 | Passage Checklist | Mark supplied study passage tasks complete and reset | Planned |
 | Reader Settings | Edit and reset grouped typography values as one payload | Verified live |
-| Text Preview Truncation | Expand and collapse long text at a controlled boundary | Planned |
+| Text Preview Truncation | Expand and collapse long text at a controlled boundary | Verified live |
 
 ## 05 — Atelier planning (17)
 
@@ -128,4 +128,4 @@ Each control owns native browser interactions where possible, supports keyboard 
 
 ## Count
 
-20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 60. Unimplemented: 37. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
+20 + 20 + 20 + 20 + 17 = 97 proposed components. Verified live: 63. Unimplemented: 34. The roadmap must be updated from verified repository files instead of treating proposals as completed controls.
