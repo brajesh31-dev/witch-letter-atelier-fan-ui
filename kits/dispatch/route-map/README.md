@@ -4,7 +4,7 @@ Select a graph node and highlight its genuine direct relationship edges.
 
 ## Install and use
 
-Planned code-only package: `npm install @brajesh31-dev/wla-route-map --registry=https://npm.pkg.github.com`. Until publication is verified, use source.
+[Public code-only package v0.1.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/wla-route-map): `npm install @brajesh31-dev/wla-route-map@0.1.0 --registry=https://npm.pkg.github.com`. Publication and unauthenticated package listing confirmed. [Hosted package verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51759528324); [live Pages verification](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51759489719).
 
 ```html
 <script type="module" src="./index.js"></script>
