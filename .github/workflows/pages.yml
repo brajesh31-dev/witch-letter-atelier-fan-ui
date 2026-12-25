@@ -168,6 +168,12 @@ jobs:
           cp kits/reading-room/page-spread/{index.js,demo.html} _site/kits/reading-room/page-spread/
           mkdir -p _site/kits/planning/appointment-choice
           cp kits/planning/appointment-choice/{index.js,demo.html} _site/kits/planning/appointment-choice/
+          mkdir -p _site/kits/correspondence/message-status
+          cp kits/correspondence/message-status/{index.js,demo.html} _site/kits/correspondence/message-status/
+          mkdir -p _site/kits/botanical/stencil-mirror
+          cp kits/botanical/stencil-mirror/{index.js,demo.html} _site/kits/botanical/stencil-mirror/
+          mkdir -p _site/kits/planning/progress-compare
+          cp kits/planning/progress-compare/{index.js,demo.html} _site/kits/planning/progress-compare/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
