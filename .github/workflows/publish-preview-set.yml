@@ -1,9 +1,9 @@
-name: Publish verified twenty-seven-component preview batch
+name: Publish verified thirty-component preview batch
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['publication/preview-v0.9.0.json']
+    paths: ['publication/preview-v0.10.0.json']
 permissions:
   contents: read
 jobs:
@@ -16,7 +16,7 @@ jobs:
       packages: write
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - name: Recheck twenty-seven components and umbrella entry point in browser
+      - name: Recheck thirty components and umbrella entry point in browser
         run: |
           set -euo pipefail
           python3 -m http.server 8767 --bind 127.0.0.1 >/tmp/wla-server.log 2>&1 &
@@ -32,7 +32,7 @@ jobs:
       - name: Enforce exact code-only inventories before publishing
         run: |
           set -euo pipefail
-          for path in kits/correspondence/address-block kits/botanical/herbarium-matrix kits/planning/stage-history; do
+          for path in kits/correspondence/letter-pagination kits/botanical/specimen-sort kits/dispatch/parcel-dimensions; do
             (cd "$path" && npm pack --offline --dry-run --json >/tmp/wla-individual.json && node -e 'const got=require("/tmp/wla-individual.json")[0].files.map(x=>x.path).sort().join(",");if(got!=="LICENSE,README.md,index.d.ts,index.js,package.json")throw Error(got)')
           done
           npm pack --offline --dry-run --json >/tmp/wla-umbrella.json
@@ -40,7 +40,7 @@ jobs:
           import fs from 'node:fs';
           const packed=JSON.parse(fs.readFileSync('/tmp/wla-umbrella.json','utf8'))[0].files.map(x=>x.path).sort();
           const allowed=['LICENSE','README.md','index.js','index.d.ts','package.json'];
-          for (const path of ['kits/correspondence/seal-press','kits/dispatch/dispatch-window','kits/botanical/archive-index','kits/correspondence/letter-composer','kits/dispatch/route-sequence','kits/botanical/palette-compare','kits/reading-room/reading-bookmark','kits/planning/date-range','kits/planning/workroom-board','kits/correspondence/stationery-grid','kits/reading-room/reading-timer','kits/planning/inventory-editor','kits/correspondence/draft-compare','kits/botanical/herbarium-tag-builder','kits/dispatch/timeline-range','kits/reading-room/annotation-list','kits/botanical/archive-shelves','kits/planning/day-schedule','kits/correspondence/envelope-sizer','kits/reading-room/reader-settings','kits/planning/atelier-budget','kits/correspondence/fold-layout','kits/dispatch/pickup-queue','kits/reading-room/reading-ruler','kits/correspondence/address-block','kits/botanical/herbarium-matrix','kits/planning/stage-history']) for(const file of ['index.js','index.d.ts','README.md','LICENSE']) allowed.push(path+'/'+file);
+          for (const path of ['kits/correspondence/seal-press','kits/dispatch/dispatch-window','kits/botanical/archive-index','kits/correspondence/letter-composer','kits/dispatch/route-sequence','kits/botanical/palette-compare','kits/reading-room/reading-bookmark','kits/planning/date-range','kits/planning/workroom-board','kits/correspondence/stationery-grid','kits/reading-room/reading-timer','kits/planning/inventory-editor','kits/correspondence/draft-compare','kits/botanical/herbarium-tag-builder','kits/dispatch/timeline-range','kits/reading-room/annotation-list','kits/botanical/archive-shelves','kits/planning/day-schedule','kits/correspondence/envelope-sizer','kits/reading-room/reader-settings','kits/planning/atelier-budget','kits/correspondence/fold-layout','kits/dispatch/pickup-queue','kits/reading-room/reading-ruler','kits/correspondence/address-block','kits/botanical/herbarium-matrix','kits/planning/stage-history','kits/correspondence/letter-pagination','kits/botanical/specimen-sort','kits/dispatch/parcel-dimensions']) for(const file of ['index.js','index.d.ts','README.md','LICENSE']) allowed.push(path+'/'+file);
           if (packed.join(',')!==allowed.sort().join(',')) throw Error(packed.join(','));
           JS
       - name: Publish three new code-only components and umbrella update to GitHub Packages
@@ -51,6 +51,6 @@ jobs:
           set -euo pipefail
           trap 'rm -f "$NPM_CONFIG_USERCONFIG"' EXIT
           printf '%s\n' '@brajesh31-dev:registry=https://npm.pkg.github.com' '//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}' > "$NPM_CONFIG_USERCONFIG"
-          for path in kits/correspondence/address-block kits/botanical/herbarium-matrix kits/planning/stage-history .; do
+          for path in kits/correspondence/letter-pagination kits/botanical/specimen-sort kits/dispatch/parcel-dimensions .; do
             (cd "$path" && npm publish --registry=https://npm.pkg.github.com --access public)
           done
