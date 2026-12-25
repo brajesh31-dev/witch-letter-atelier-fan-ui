@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Route ordering contract</title>
+<wla-route-sequence id="a"></wla-route-sequence><wla-route-sequence id="b"></wla-route-sequence><output id="result">Pending</output>
+<script type="module">
+import './index.js';const a=document.querySelector('#a'),b=document.querySelector('#b'),result=document.querySelector('#result'),button=(el,id,dir)=>[...el.shadowRoot.querySelectorAll('button')].find(x=>x.dataset.id===id&&x.dataset.delta===String(dir));let events=[];
+const assert=(p,m)=>{if(!p)throw Error(m)};
+try{
+ document.addEventListener('wla-route-change',e=>events.push(e.detail));
+ assert(button(a,'desk',-1).disabled,'boundary');
+ button(a,'desk',1).click();assert(a.stops.map(x=>x.id).join()==='gate,desk,post'&&b.stops[0].id==='desk','reorder and instance isolation');
+ assert(events.length===1&&events[0].from===0&&events[0].to===1,'event indices');
+ assert(a.shadowRoot.activeElement?.dataset.id==='desk','focus restoration');
+ a.disabled=true;button(a,'desk',1).click();assert(events.length===1,'disabled');a.disabled=false;
+ a.stops=[{id:'x',label:'<img>'},{id:'y',label:'Post'}];assert(!a.shadowRoot.querySelector('img'),'safe text');a.remove();document.body.append(a);button(a,'x',1).click();assert(events.length===2&&a.stops[1].id==='x','reconnected handler');
+ result.value='PASS: route sequence';document.documentElement.dataset.result='pass'
+}catch(error){result.value='FAIL: '+error.message;document.documentElement.dataset.result='fail';throw error}
+</script></html>
