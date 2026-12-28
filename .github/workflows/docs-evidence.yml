@@ -1,0 +1,62 @@
+name: Verify source-only governance evidence
+on:
+  push:
+    branches: [main]
+    paths:
+      - '*.md'
+      - 'docs/**'
+      - '.github/ISSUE_TEMPLATE/**'
+      - '.github/PULL_REQUEST_TEMPLATE.md'
+      - '.github/workflows/docs-evidence.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: source-docs-verification
+  cancel-in-progress: true
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify immutable reviewed guide inventory and static declaration exports
+        run: |
+          python3 tools/verify-final-docs.py
+          python3 tools/verify-types.py
+      - name: Verify root documentation links and exact source sitemap inventory
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from urllib.parse import urlsplit, unquote
+          from xml.etree import ElementTree
+          import re
+          root=Path.cwd().resolve()
+          files=[*root.glob('*.md'),*(root/'docs').glob('*.md'),root/'.github/PULL_REQUEST_TEMPLATE.md']
+          links=0
+          for path in files:
+              text=re.sub(r'```.*?```','',path.read_text(),flags=re.S)
+              for link in re.findall(r"""!?\[[^\]]*\]\(([^\s)]+)(?:\s+["'][^"']*["'])?\)""",text):
+                  u=urlsplit(link)
+                  if u.scheme or u.netloc or not u.path:
+                      continue
+                  dest=(path.parent/unquote(u.path)).resolve()
+                  assert dest==root or root in dest.parents, (path,link)
+                  assert dest.exists(), (path,link)
+                  links+=1
+          manifests=sorted((root/'kits').glob('*/*/package.json'))
+          assert len(manifests)==97
+          prefix='https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/'
+          expected={prefix}
+          for manifest in manifests:
+              demo=manifest.parent/'demo.html'
+              assert demo.is_file(),demo
+              expected.add(prefix+demo.relative_to(root).as_posix())
+          urls=ElementTree.parse(root/'sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')
+          actual=[x.text for x in urls]
+          assert len(actual)==98 and len(set(actual))==98 and set(actual)==expected
+          assert ('Sitemap: '+prefix+'sitemap.xml') in (root/'robots.txt').read_text()
+          print(f'PASS: {links} repository-relative root documentation links, 97 demo source paths and exact 98 source sitemap URLs. Static evidence only, no registry, browser or deployment interaction.')
+          PY
