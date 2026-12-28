@@ -1,0 +1,23 @@
+name: Native accessibility or independent state barrier
+description: Reproduce actual keyboard, focus, labels, reflow or motion issue.
+title: "[Accessibility]: "
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Component, installed version or source SHA
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Synthetic reproduction, expected and actual result
+      description: Include native control, focus before/after and event/state behavior, independent companion if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Browser, viewport, zoom, motion preference, assistive technology
+    validations:
+      required: true
