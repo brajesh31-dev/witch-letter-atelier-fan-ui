@@ -1,0 +1,39 @@
+name: Installed package or release asset issue
+description: Report exact version, archive or module-resolution defect.
+title: "[Distribution]: "
+body:
+  - type: dropdown
+    id: context
+    attributes:
+      label: Context
+      options:
+        - Source gallery or docs
+        - Historical individual GitHub Package
+        - Historical umbrella v1.0.0
+        - Aggregate release attachment
+        - Proposed individual release
+        - Offline npm candidate only
+    validations:
+      required: true
+  - type: input
+    id: identity
+    attributes:
+      label: Exact package name/version, source SHA or tag and archive digest
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Actual issue and synthetic reproduction
+      description: Module path, browser, expected/actual behavior, or precise archive allowlist/digest discrepancy. Do not include secrets or personal data.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Integrity
+      options:
+        - label: No credentials, personal records or unpublished sensitive artifacts included.
+          required: true
+        - label: Actual public availability distinguished from offline preparation.
+          required: true
