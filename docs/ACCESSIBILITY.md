@@ -24,3 +24,8 @@ Motion helps communicate the transition in the preview: a marker moves to an int
 Use a keyboard to reach each native control via Tab, trigger it with Space or Enter, and test arrows where native ranges, radios, number inputs or select controls support them. Confirm focus remains predictable after a list update. Test a narrow viewport so content wraps or scrolls without clipping important labels. Test two instances side by side, editing only the first. Verify the second retains its independent state even after the first is disconnected and reconnected.
 
 The hosted Chromium test suite is the reproducible baseline for state, events and lifecycle. Public gallery verification checks that the same components actually arrive and respond after deployment. Screen reader combinations, browser-specific date picker UI, OS high-contrast settings and wider assistive technology evaluation may require additional manual test passes; until observed, report those as unverified.
+
+
+## Host integration and version discipline
+
+Run manual keyboard/focus and reflow on actual installed component version with your own host theme; source docs do not repack historical component bytes. Native property writes often silent, user-driven event meaningful, explicit timer methods exception. Test two independent instances, disabled and edge focus, required vs optional and blocked checklist cascades separately. Source historical test matrix is not certification of a changed host. Keep decorative motion and style independent of actual state; no audio/media. [Installation](INSTALLATION.md), [Troubleshooting](TROUBLESHOOTING.md).
