@@ -19,3 +19,8 @@ All representations of letters, contacts, deliveries, budgets, plans and appoint
 ## Questions
 
 For concerns about original code or third-party rights, use [SUPPORT.md](SUPPORT.md) and identify the exact path or asset. Do not submit protected media to demonstrate a concern; a link or precise description is sufficient.
+
+
+## Immutable artifacts
+
+Historical original-code v1.0.0 aggregate release, 98 distinct GitHub package names and prior previews stay unchanged. A new individual GitHub release may only reference an actual verified existing asset of that package/version; no repackage or redistribution of source-only guides as amended historical bytes. New root docs do not change license or historical archive inventory. Personal/organization npm forms offline only, no actual public npm submission. [Distribution](docs/DISTRIBUTION.md), [Release provenance](docs/RELEASE-PROVENANCE.md).
