@@ -2,6 +2,12 @@
 
 This document separates source work from confirmed public artifacts. A preview is not a production release; no number in an unpublished source tree is a claim of public availability. Individual package versions remain immutable. An independently verified correction receives a new patch version rather than altering an existing archive.
 
+## Unreleased source governance and distribution organization
+
+- Preserve all 97 original runtime controls, 485 reviewed guide blobs, exact historical public package versions and v1.0.0 aggregate release100 assets. Add root consumer, provenance, privacy, SEO and support documents; no historical archive or publication marker edits.
+- Proposed version-specific individual releases attach only exact verified matching existing registry tarballs, no repack, overwrite or new GitHub Packages publication. Personal and organization npm offline-only, no stage submissions.
+- New source-side verification evidence is separate from production run history; no new individual releases or npm variants claimed from these notes.
+
 ## Verified production v1.0.0 — 97 original controls
 
 - [Production release v1.0.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v1.0.0) is public, non-draft, and non-prerelease, with its lightweight tag at source `ac3257500299eecbb5e15ed9487f8d1e43119dc7`. All 97 standalone packages and umbrella1.0.0 are public (98 names); historical preview archives remain immutable.
