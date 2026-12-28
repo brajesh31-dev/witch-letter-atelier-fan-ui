@@ -1,0 +1,57 @@
+name: Verify and attach original historical individual archives
+on:
+  workflow_dispatch:
+    inputs:
+      expected_sha:
+        description: 'Exact current main commit SHA (40 hex characters)'
+        required: true
+        type: string
+      attach_releases:
+        description: 'Create missing individual releases only after exact historical verification'
+        required: true
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: individual-historical-releases
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main' && github.event.inputs.expected_sha == github.sha
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Read-only historical digest and source verification
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+        run: |
+          set -euo pipefail
+          python3 tools/verify-individual-releases.py --hosted --expected-sha "$EXPECTED_SHA" --archives "$RUNNER_TEMP/wla-history-read" --inventory publication/individual-release-inventory-v1.json
+  attach:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && github.event.inputs.expected_sha == github.sha && inputs.attach_releases
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Reverify exact historical source and attach only missing individual releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+          WLA_APPROVE_INDIVIDUAL_RELEASES: 'yes'
+        run: |
+          set -euo pipefail
+          python3 tools/verify-individual-releases.py --hosted --publish --expected-sha "$EXPECTED_SHA" --archives "$RUNNER_TEMP/wla-history-write" --inventory publication/individual-release-inventory-v1.json
