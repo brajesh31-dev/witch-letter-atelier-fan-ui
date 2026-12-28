@@ -1,6 +1,6 @@
 # Final quality and release gates
 
-This is an active engineering checklist, not an assertion of a finished 97-component release. The current live count and public registry versions are tracked in the repository README and component roadmap.
+The original 97-component production v1.0.0 historical release is verified as recorded in README and component roadmap. This checklist documents gates for subsequent source or artifact changes, not a new current approval or a direction to rerun the old publication.
 
 ## Functional and architectural completeness
 
@@ -20,11 +20,14 @@ This is an active engineering checklist, not an assertion of a finished 97-compo
 ## Publication and integrity
 
 - Historical immutable v0.1.0 releases remain unchanged. Corrected Route Map v0.1.1 and five native DOM compatibility versions v0.2.0 are separately verified; never republish or pretend amended documentation changes existing tarballs.
-- Create final version explicitly only after source and browser gates pass. Pack with exact approved code-only allowlists; generate manifest with package name/version, byte length and SHA-256. Publish the exact verified archive bytes through authorized GitHub Packages and compare registry integrity metadata.
-- Attach final original-only package archives, manifest and SHA256SUMS to a new final GitHub release. Preserve the earlier prerelease and tag unchanged.
+- Historical production used an exact original-code allowlist and registry integrity verification. Existing v1.0.0 and individual versions are immutable. Do not repack, reissue, rerun historical publication markers or publish new GitHub Packages for individual release preparation.
+- Historical aggregate v1.0.0 release has100 verified assets. New proposed individual release must reuse exact matching existing archive bytes, verify identity/size/SHA256/SHA512 and source tag, then attach only after separately authorized action and actual absence. Preserve all prior release/tag/assets.
 - Validate all expected 98 public package names (97 individual plus aggregate), live Pages count, final tag/source, and package integrity. Public listing and private registry integrity are separate checks.
 - Retain original-source MIT notices, SUPPORT, security and contribution policy, source-only documentation, issue templates and appropriate workflows. Do not create meaningless filler to meet a file-count target.
 
 ## Completion status
 
 Each gate must be backed by a specific run, source revision, public result, or artifact. Marking the target as complete requires actual success, not merely implementation or queued deployment. If a gate fails, report its exact observed state and fix it without weakening assertions.
+
+
+New individual tag candidates `<component-slug>-v<actual-version>`, exact title/version against manifest, no overwrite. Personal and organization npm offline only; no npm contact/staging. See [release provenance](RELEASE-PROVENANCE.md) and [distribution](DISTRIBUTION.md).
