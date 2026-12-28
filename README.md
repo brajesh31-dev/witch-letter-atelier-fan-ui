@@ -22,7 +22,13 @@ The full **97-component production edition v1.0.0** is released and the gallery 
 - [Component catalog](#component-catalog)
 - [Integration guide](#integration-guide)
 - [Distribution](#distribution)
+- [Installation and integration](docs/INSTALLATION.md)
+- [Exact archive distribution plan](docs/DISTRIBUTION.md)
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
+- [Privacy](docs/PRIVACY.md)
+- [SEO and Pages evidence](docs/SEO.md)
 - [Quality gates](#quality-gates)
+- [Individual release and offline preparation plan](#individual-release-and-offline-preparation-plan)
 - [Rights and attribution](#rights-and-attribution)
 
 ## Design language
@@ -35,7 +41,7 @@ Paper, ink, muted sage, and dark rose are paired with carefully visible focus ou
 
 The architecture uses native custom elements, with scoped styling, public properties and attributes, composed custom events, documented parts and slots, and no global event installation. Each control belongs in its own directory with its independently importable implementation, API declarations, usage examples, and test specifications. Every control supports repeat instantiation in separate host elements without state leakage. Event payloads should be JSON-compatible and state updates should be independently usable in applications. Components should not require a shared global store.
 
-Components are organized into five functional neighborhoods: correspondence, botanical archive, reading room, parcel dispatch, and atelier planning. These are planned categories, not claims of implemented functionality. 
+Components are organized into five functional neighborhoods: correspondence, botanical archive, reading room, parcel dispatch, and atelier planning. These are the five implemented neighborhoods in the verified 97-control production catalogue. 
 
 ## Interaction and accessibility
 
@@ -160,7 +166,7 @@ A host may own multiple instances with separate properties and observe their com
 
 ## Distribution
 
-GitHub Pages hosts the incremental gallery from GitHub Actions. The initial live Seal Press was directly checked by mouse and keyboard and its independent companion instance preserved state. GitHub Packages hosts approved original code only. Public npm is not used. Seal Press v0.1.0 publication passed the browser fixture and exact package inventory checks. Registry authentication may be necessary for package downloads; configure the `@brajesh31-dev` scope with the GitHub registry and authorized token without committing credentials.
+GitHub Pages hosts the verified production gallery from GitHub Actions. Earlier incremental gallery checks remain historical evidence. The initial live Seal Press was directly checked by mouse and keyboard and its independent companion instance preserved state. GitHub Packages hosts approved original code only. Public npm registry submission remains deferred. Personal and organization npm forms may be prepared offline but not submitted, and no new npm availability is asserted. Seal Press v0.1.0 publication passed the browser fixture and exact package inventory checks. Registry authentication may be necessary for package downloads; configure the `@brajesh31-dev` scope with the GitHub registry and authorized token without committing credentials.
 
 ```sh
 npm install @brajesh31-dev/wla-seal-press@0.1.0 --registry=https://npm.pkg.github.com
@@ -271,6 +277,26 @@ The initial three-component, six-component, nine-component, twelve-component, fi
 
 [GitHub source prerelease v0.1.0-preview](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v0.1.0-preview) is explicitly non-production. [Publication checks](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/actions/runs/51788834099) verified original-code package contents and actual browser instantiation. The historical v0.32.0 umbrella is the complete component-level preview. The separately versioned [production release v1.0.0](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/releases/tag/v1.0.0) is now verified.
 
+## Consumer integration checkpoints
+
+Use one compatible import per installed definition; do not load conflicting versions of the same custom-element tag into one document. Both the individual and umbrella subpath can register the same element; they are alternative entry points, not a requirement to import both. Host uses public properties/events and named parts/slots, not shadow implementation internals. The exact published declaration aggregation contains 97 classes and 229 names, with explicit DrawerSpecimen and ChecklistTask aliases. A static declaration inventory check is not TypeScript compilation.
+
+```mermaid
+flowchart TD
+  A[Host imports one verified module] --> B[Custom element registration]
+  B --> C[Independent host instance]
+  C --> D[Native shadow controls]
+  D --> E[Documented user event]
+  F[Host property assignment] --> C
+  C --> G[Local visible model state]
+  E --> H[Host application decides next action]
+  I[Historical aggregate release] --> J[Exact existing individual tarball]
+  J --> K[Digest and allowlist verification]
+  K --> L[Proposed named individual release asset]
+```
+
+[Installation and integration](docs/INSTALLATION.md) provides applied native property/event examples, browser/ES-module setup and lifecycle boundaries. [Troubleshooting](docs/TROUBLESHOOTING.md) separates import resolution, actual installed version, state, accessibility and release evidence.
+
 ## Quality gates
 
 - Keep main as the single branch and one genuine changed file per commit.
@@ -292,11 +318,22 @@ Latest exact preview source [CodeQL run 51788504700](https://github.com/brajesh3
 
 - The production umbrella is `@brajesh31-dev/witch-letter-atelier-ui@1.0.0`, confirmed as latest on the [public registry listing](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/pkgs/npm/witch-letter-atelier-ui). The exact install command appears above. Historical v0.32.0 and individual package archives remain immutable.
 - [All 485 reviewed source-only guide paths and hashes](docs/GUIDE-CATALOG.json) include the approved native API and Route Map compatibility amendments. They remain outside immutable per-component and umbrella code-only archives.
-- The final release is designed to attach the exact 97 latest verified individual registry archives and the newly packed umbrella, plus packages.json and SHA256SUMS. Historical preview versions and release tags are never overwritten.
+- The historical final release attached the exact 97 latest verified individual registry archives and umbrella, plus packages.json and SHA256SUMS. Historical preview versions and release tags are never overwritten.
 - [Final quality gates](docs/FINAL-QUALITY-GATES.md) require actual exact Pages/CodeQL/typecheck evidence and no current open code-scanning alerts. The production release passed these gates; its registry bytes and 100 public release assets were verified independently. The release manifest and SHA256SUMS are published alongside the archives.
+
+## Individual release and offline preparation plan
+
+The verified v1.0.0 aggregate release and all 98 public GitHub package names remain immutable: 97 individual controls (91 at 0.1.0; Route Map 0.1.1; Archive Shelves, Contact Picker, Draft Compare, Dispatch Filter and Archive Search Tokens 0.2.0) plus umbrella 1.0.0. The aggregate release contains the 98 exact original registry tarballs and packages.json/SHA256SUMS (100 assets) at tag source ac3257500299eecbb5e15ed9487f8d1e43119dc7. Historical production evidence is release run 51791238376; source docs do not alter published bytes. The remaining individual GitHub releases, if absent and separately authorized, will attach exact matching existing archive bytes from the aggregate asset collection, not repack current source or republish GitHub Packages. Candidate tag scheme `<component-slug>-v<actual-version>`; display title `Witch Letter Atelier — <actual component name> v<version>`. Validate actual source tag, exact archive name/version/digests and intended asset before creating each missing release; do not overwrite an existing tag, asset or release. No new individual releases are asserted by this source document.
+
+The original 485 source-only guides remain exact reviewed blobs; newly enhanced root documentation is source-side, does not update those guides or alter historical package inventories. New personal and organization npm candidates are offline-only, distinct destination/scope versions and integrity inventories; no npm contact, stage reservation, approval bypass or submission. See [Distribution](docs/DISTRIBUTION.md), [Release provenance](docs/RELEASE-PROVENANCE.md).
 
 ## Rights and attribution
 
-The anime is used solely as thematic reference, identified by its title. The series and associated names and marks remain the property of their respective holders. Original source code will use the MIT license; this does not grant rights to any third-party marks or works. Original illustrations and optional media require independent provenance records and will be excluded from code-only packages.
+The anime is used solely as thematic reference, identified by its title. The series and associated names and marks remain the property of their respective holders. Original source code uses the MIT license; this does not grant rights to any third-party marks or works. Original gallery-only decoration and external media are excluded from code-only packages. Approved independently implemented code-native geometry remains original software as described in NOTICE.
 
 Trend reference: [Anime Trending, Fall 2026 Week 11 chart, December 20](https://www.animetrending.com/charts/top-anime/2026-12-20).
+
+
+## Verified package and staging inventory
+
+The [distribution inventory](docs/STAGING-INVENTORY.md) accounts for all 98 existing public GitHub Package versions and 196 separately verified offline public-npm candidates. Public npm submissions remain paused; the original aggregate release and versions remain immutable.
