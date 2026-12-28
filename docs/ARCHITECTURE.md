@@ -42,3 +42,10 @@ Each individual package has its own license and explicit file allowlist. Package
 ```
 
 The bare package specifier requires a configured JavaScript bundler or suitable import map. For plain HTML without either, import the standalone component source module from the project's verified path. The documented GitHub registry installation commands use the public project scope and may require an authorized GitHub token depending on the client configuration; never commit such a token.
+
+
+## Historical archive versus source guides
+
+The 485 reviewed source-only guides provide expanded state, installation, accessibility, troubleshooting and worked examples; their exact catalog is immutable in this maintenance pass. Source root documentation can change without repacking published assets. Each historical individual archive uses the explicit four-file allowlist plus manifest; umbrella lists 97 independent export paths, original runtimes/types and approved published README/license files. Do not infer current docs are installed bytes. Proposed individual release attachments reuse matching archive bytes from immutable aggregate v1.0.0. Consumer examples can be run against authorized installed versions independently; see [Installation](INSTALLATION.md), [Troubleshooting](TROUBLESHOOTING.md).
+
+No outbound services or audio; host owns actual application actions, personal data, authorization and independent policy. Abstract route, address, date, money and equipment controls are local demonstrations, not actual navigation, postal/financial, booking or official service.
