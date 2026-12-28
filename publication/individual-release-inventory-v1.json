@@ -1,0 +1,991 @@
+{
+  "baseline": "9728abd9a071c46577060b163795ca6bdcf57a88",
+  "historicalRelease": {
+    "id": 497346431,
+    "tag": "v1.0.0",
+    "targetCommit": "ac3257500299eecbb5e15ed9487f8d1e43119dc7"
+  },
+  "eligible": [
+    {
+      "name": "@brajesh31-dev/wla-archive-index",
+      "version": "0.1.0",
+      "slug": "archive-index",
+      "sourcePath": "kits/botanical/archive-index",
+      "sha256": "0dde7143140cec43340a4eea46762a13bea953e4f094a3dc0c6aa9ad775f1690",
+      "archive": "brajesh31-dev-wla-archive-index-0.1.0.tgz",
+      "archiveSize": 4728,
+      "sourceCommit": "1d3c87b25bf04ab28daae856c87c67f41b836aad"
+    },
+    {
+      "name": "@brajesh31-dev/wla-archive-search-tokens",
+      "version": "0.2.0",
+      "slug": "archive-search-tokens",
+      "sourcePath": "kits/botanical/archive-search-tokens",
+      "sha256": "ab8b82fd543f17fa78c232abe2e60bcf8523aa6854edb4ca9b0aab2e505f18b9",
+      "archive": "brajesh31-dev-wla-archive-search-tokens-0.2.0.tgz",
+      "archiveSize": 4759,
+      "sourceCommit": "91c98e1de1c032bf34c283d0995ace46b038eb64"
+    },
+    {
+      "name": "@brajesh31-dev/wla-archive-shelves",
+      "version": "0.2.0",
+      "slug": "archive-shelves",
+      "sourcePath": "kits/botanical/archive-shelves",
+      "sha256": "d47795ea33d6c434cdbe3c60a121a53acf2b60bfffb4d97fa0d7b931a8ce28ee",
+      "archive": "brajesh31-dev-wla-archive-shelves-0.2.0.tgz",
+      "archiveSize": 4662,
+      "sourceCommit": "9ce3eb9375c9587b4ea4e38f8d75a8ef420838dd"
+    },
+    {
+      "name": "@brajesh31-dev/wla-bookplate-editor",
+      "version": "0.1.0",
+      "slug": "bookplate-editor",
+      "sourcePath": "kits/botanical/bookplate-editor",
+      "sha256": "2b7aad07ec29c09c5ab6be2078b5bbe88e89bf13a005ced482765503fc792510",
+      "archive": "brajesh31-dev-wla-bookplate-editor-0.1.0.tgz",
+      "archiveSize": 4106,
+      "sourceCommit": "48d1f541f49a73203ac8c05bb75a38a102121524"
+    },
+    {
+      "name": "@brajesh31-dev/wla-border-insets",
+      "version": "0.1.0",
+      "slug": "border-insets",
+      "sourcePath": "kits/botanical/border-insets",
+      "sha256": "7f302e2e20f620a1bbc150cb41fb77e9336b5ede74bb9ff4a34437bbfcbdb87c",
+      "archive": "brajesh31-dev-wla-border-insets-0.1.0.tgz",
+      "archiveSize": 4232,
+      "sourceCommit": "819b6d64292d77583dcda140031b6ae48a356107"
+    },
+    {
+      "name": "@brajesh31-dev/wla-catalog-breadcrumbs",
+      "version": "0.1.0",
+      "slug": "catalog-breadcrumbs",
+      "sourcePath": "kits/botanical/catalog-breadcrumbs",
+      "sha256": "a2393a31f85c155d4a526cc00605c80d83a2f40e2420a6d1706deef488851d09",
+      "archive": "brajesh31-dev-wla-catalog-breadcrumbs-0.1.0.tgz",
+      "archiveSize": 4276,
+      "sourceCommit": "36a9768b6f4fcb884e0aafa170089f67e99fa7ba"
+    },
+    {
+      "name": "@brajesh31-dev/wla-color-harmony",
+      "version": "0.1.0",
+      "slug": "color-harmony",
+      "sourcePath": "kits/botanical/color-harmony",
+      "sha256": "0d4350360cc52935bf6088ac971b2000f96074f9fe1648d3709a9635b486c015",
+      "archive": "brajesh31-dev-wla-color-harmony-0.1.0.tgz",
+      "archiveSize": 4495,
+      "sourceCommit": "12d904e9408977b60c845b99eceba00530c81179"
+    },
+    {
+      "name": "@brajesh31-dev/wla-flower-calendar",
+      "version": "0.1.0",
+      "slug": "flower-calendar",
+      "sourcePath": "kits/botanical/flower-calendar",
+      "sha256": "dd11dbc07cbd604d271f9484ef3e37d4274f99736585da4cb8dc2ba841ae635e",
+      "archive": "brajesh31-dev-wla-flower-calendar-0.1.0.tgz",
+      "archiveSize": 4728,
+      "sourceCommit": "1d691f316173639f0d2da23eeef3fe9ea92d388f"
+    },
+    {
+      "name": "@brajesh31-dev/wla-herbarium-matrix",
+      "version": "0.1.0",
+      "slug": "herbarium-matrix",
+      "sourcePath": "kits/botanical/herbarium-matrix",
+      "sha256": "ebf9a83e0c15f0664071b013298fc0268e05cf6d6538e37c86e73e922024ea84",
+      "archive": "brajesh31-dev-wla-herbarium-matrix-0.1.0.tgz",
+      "archiveSize": 4250,
+      "sourceCommit": "b30452f206edbb2235186365435e8bd3b73ba601"
+    },
+    {
+      "name": "@brajesh31-dev/wla-herbarium-tag-builder",
+      "version": "0.1.0",
+      "slug": "herbarium-tag-builder",
+      "sourcePath": "kits/botanical/herbarium-tag-builder",
+      "sha256": "6aaa174016f568dbc8a352b67724f91986d978de9487ef45a7045e4b644dfd14",
+      "archive": "brajesh31-dev-wla-herbarium-tag-builder-0.1.0.tgz",
+      "archiveSize": 4160,
+      "sourceCommit": "fcf4492bc3a13b9829b4063497f3f2bb6d81222d"
+    },
+    {
+      "name": "@brajesh31-dev/wla-leaf-count-stepper",
+      "version": "0.1.0",
+      "slug": "leaf-count-stepper",
+      "sourcePath": "kits/botanical/leaf-count-stepper",
+      "sha256": "b76bea1fc32917f8f5470061d30f7cbed7c39cc4cc56fb6e5a8bdeeb5556fccb",
+      "archive": "brajesh31-dev-wla-leaf-count-stepper-0.1.0.tgz",
+      "archiveSize": 3948,
+      "sourceCommit": "bcf162731a51506cdf7b3018aab40cf9ceeacff4"
+    },
+    {
+      "name": "@brajesh31-dev/wla-motif-favorites",
+      "version": "0.1.0",
+      "slug": "motif-favorites",
+      "sourcePath": "kits/botanical/motif-favorites",
+      "sha256": "5aa051f1ce2562a2a956fe2759a644046137a46bd89add4a8707155dff79774a",
+      "archive": "brajesh31-dev-wla-motif-favorites-0.1.0.tgz",
+      "archiveSize": 4322,
+      "sourceCommit": "742d59db6ac8ad2160cf9bc3d3e0040c83aafb3e"
+    },
+    {
+      "name": "@brajesh31-dev/wla-palette-compare",
+      "version": "0.1.0",
+      "slug": "palette-compare",
+      "sourcePath": "kits/botanical/palette-compare",
+      "sha256": "1f940355664124bb620fb825a16441e16934945a27c9657fac2f01d602ee014c",
+      "archive": "brajesh31-dev-wla-palette-compare-0.1.0.tgz",
+      "archiveSize": 4270,
+      "sourceCommit": "5d9dc60131c33eb9ac20ca206cabce6fa965782a"
+    },
+    {
+      "name": "@brajesh31-dev/wla-paper-gauge",
+      "version": "0.1.0",
+      "slug": "paper-gauge",
+      "sourcePath": "kits/botanical/paper-gauge",
+      "sha256": "5298dfb263259c9082be0c4ab0684cb10e9bf4f59c98b219e464f3cb836b66f5",
+      "archive": "brajesh31-dev-wla-paper-gauge-0.1.0.tgz",
+      "archiveSize": 3946,
+      "sourceCommit": "631d7225c4bcfbae95e1ceeff10e08028ef786a6"
+    },
+    {
+      "name": "@brajesh31-dev/wla-paper-texture-slider",
+      "version": "0.1.0",
+      "slug": "paper-texture-slider",
+      "sourcePath": "kits/botanical/paper-texture-slider",
+      "sha256": "cd022c52d9bcba21ba28f4028eb91b2b3509219effd6ba5a0809e474f5ff924c",
+      "archive": "brajesh31-dev-wla-paper-texture-slider-0.1.0.tgz",
+      "archiveSize": 3692,
+      "sourceCommit": "76fc0a92d93d1c81bcf7b7de75bbe5cd5bee7ed9"
+    },
+    {
+      "name": "@brajesh31-dev/wla-pattern-tile-picker",
+      "version": "0.1.0",
+      "slug": "pattern-tile-picker",
+      "sourcePath": "kits/botanical/pattern-tile-picker",
+      "sha256": "d526766d018b6b20ff0408483206c6f0505d64e155a80271bd96aaf3ea158d6d",
+      "archive": "brajesh31-dev-wla-pattern-tile-picker-0.1.0.tgz",
+      "archiveSize": 4222,
+      "sourceCommit": "c46bed4dabde2a42ecfc8b2e40673fee0a3a923f"
+    },
+    {
+      "name": "@brajesh31-dev/wla-pressed-leaf-accordion",
+      "version": "0.1.0",
+      "slug": "pressed-leaf-accordion",
+      "sourcePath": "kits/botanical/pressed-leaf-accordion",
+      "sha256": "35f60957a05c77e829e103bca79b7cf3b0e37b2b2313b4584fb8487af9296d19",
+      "archive": "brajesh31-dev-wla-pressed-leaf-accordion-0.1.0.tgz",
+      "archiveSize": 4556,
+      "sourceCommit": "6f949ab2b1982bb7daca01a1de2bc085d09be493"
+    },
+    {
+      "name": "@brajesh31-dev/wla-slot-capacity-meter",
+      "version": "0.1.0",
+      "slug": "slot-capacity-meter",
+      "sourcePath": "kits/botanical/slot-capacity-meter",
+      "sha256": "dbcc4b25158e467f3b1f8b2ad841fb2e44b037a45d4368bbf6137694699ca41f",
+      "archive": "brajesh31-dev-wla-slot-capacity-meter-0.1.0.tgz",
+      "archiveSize": 4318,
+      "sourceCommit": "9b164516296d01ceb937839f3163f7cc4251dba3"
+    },
+    {
+      "name": "@brajesh31-dev/wla-specimen-drawer",
+      "version": "0.1.0",
+      "slug": "specimen-drawer",
+      "sourcePath": "kits/botanical/specimen-drawer",
+      "sha256": "445039c27776e9ef919499e78574e734ee59ce1427da55caee377477ab9cfbd8",
+      "archive": "brajesh31-dev-wla-specimen-drawer-0.1.0.tgz",
+      "archiveSize": 4397,
+      "sourceCommit": "220cbf9b77db47d1ecb9f6258fcfb70920714906"
+    },
+    {
+      "name": "@brajesh31-dev/wla-specimen-sort",
+      "version": "0.1.0",
+      "slug": "specimen-sort",
+      "sourcePath": "kits/botanical/specimen-sort",
+      "sha256": "97fb0e9ea0ca0b5d4040daa94e7edaa97b8b55787aae1b113a3d2c56477c04a5",
+      "archive": "brajesh31-dev-wla-specimen-sort-0.1.0.tgz",
+      "archiveSize": 4254,
+      "sourceCommit": "03904ce053659e8bea5f2af7f718461d4fa90747"
+    },
+    {
+      "name": "@brajesh31-dev/wla-stencil-mirror",
+      "version": "0.1.0",
+      "slug": "stencil-mirror",
+      "sourcePath": "kits/botanical/stencil-mirror",
+      "sha256": "22ea41d619921548cd623f8d3c14cdecf937619ffb640d0147a239c973492af8",
+      "archive": "brajesh31-dev-wla-stencil-mirror-0.1.0.tgz",
+      "archiveSize": 4212,
+      "sourceCommit": "e13df56de72f3a7397d12ee841c36757bba2f88e"
+    },
+    {
+      "name": "@brajesh31-dev/wla-address-block",
+      "version": "0.1.0",
+      "slug": "address-block",
+      "sourcePath": "kits/correspondence/address-block",
+      "sha256": "21f1db846dc6fc1db3ab2102db3de3f5706f3fe372d8ecfdff04319c1ac7ce90",
+      "archive": "brajesh31-dev-wla-address-block-0.1.0.tgz",
+      "archiveSize": 4284,
+      "sourceCommit": "3c244aeace168bcce8da1abb775bb4e98919c5c1"
+    },
+    {
+      "name": "@brajesh31-dev/wla-contact-picker",
+      "version": "0.2.0",
+      "slug": "contact-picker",
+      "sourcePath": "kits/correspondence/contact-picker",
+      "sha256": "6782d0e4fa8200fd29596f1c7c7e9f3e8754065823ad813f0af25e476943c5da",
+      "archive": "brajesh31-dev-wla-contact-picker-0.2.0.tgz",
+      "archiveSize": 4727,
+      "sourceCommit": "0b7e3d9834202fa0d2cb3782d08b5c88521a4ed4"
+    },
+    {
+      "name": "@brajesh31-dev/wla-correspondence-tabs",
+      "version": "0.1.0",
+      "slug": "correspondence-tabs",
+      "sourcePath": "kits/correspondence/correspondence-tabs",
+      "sha256": "3e9e87ab6ae649cc63c41c71f6779115012e8054e0d96c839ab4cd2770701459",
+      "archive": "brajesh31-dev-wla-correspondence-tabs-0.1.0.tgz",
+      "archiveSize": 4281,
+      "sourceCommit": "16896a18771e81a2c1ddf470dbdf2a3111710777"
+    },
+    {
+      "name": "@brajesh31-dev/wla-draft-compare",
+      "version": "0.2.0",
+      "slug": "draft-compare",
+      "sourcePath": "kits/correspondence/draft-compare",
+      "sha256": "a7cb41c9233205cfd44ae6aa4196a91dd165ea45b142ab9ec2398fd8a5764a9f",
+      "archive": "brajesh31-dev-wla-draft-compare-0.2.0.tgz",
+      "archiveSize": 4729,
+      "sourceCommit": "cff7729bfee5e4c9a5fa0beddaf9347cbb5bb691"
+    },
+    {
+      "name": "@brajesh31-dev/wla-envelope-insert",
+      "version": "0.1.0",
+      "slug": "envelope-insert",
+      "sourcePath": "kits/correspondence/envelope-insert",
+      "sha256": "3b034861add3d62fbd72e3e45a5ea1f5157c4d8e80b858c6f556a25f54f8d75a",
+      "archive": "brajesh31-dev-wla-envelope-insert-0.1.0.tgz",
+      "archiveSize": 4436,
+      "sourceCommit": "bb5e28df60fd8d8d69dfa057ad99d4198ac07726"
+    },
+    {
+      "name": "@brajesh31-dev/wla-envelope-sizer",
+      "version": "0.1.0",
+      "slug": "envelope-sizer",
+      "sourcePath": "kits/correspondence/envelope-sizer",
+      "sha256": "ab0328828792cdf7f36c32a420a1b1fde37a12fb9140a0f6c1554c0929cf1b1a",
+      "archive": "brajesh31-dev-wla-envelope-sizer-0.1.0.tgz",
+      "archiveSize": 4528,
+      "sourceCommit": "2c1cd12b1f0407788b89c177dd67e3d8a791da63"
+    },
+    {
+      "name": "@brajesh31-dev/wla-fold-layout",
+      "version": "0.1.0",
+      "slug": "fold-layout",
+      "sourcePath": "kits/correspondence/fold-layout",
+      "sha256": "f895d445cf9a65d2f0448b4652d0995701e66e19d74c92ce5244042ffa29abb4",
+      "archive": "brajesh31-dev-wla-fold-layout-0.1.0.tgz",
+      "archiveSize": 4039,
+      "sourceCommit": "40ca6aebb659cdfc4345e8d3ae58892d5923232b"
+    },
+    {
+      "name": "@brajesh31-dev/wla-ink-swatch",
+      "version": "0.1.0",
+      "slug": "ink-swatch",
+      "sourcePath": "kits/correspondence/ink-swatch",
+      "sha256": "a8168216d91f26d42bae4fa0e0ca694f5a478e5e417697e55afde4e5a49f57aa",
+      "archive": "brajesh31-dev-wla-ink-swatch-0.1.0.tgz",
+      "archiveSize": 4535,
+      "sourceCommit": "6cb7b9ae73eac62a3a0429d3422e919f9eb847a8"
+    },
+    {
+      "name": "@brajesh31-dev/wla-letter-composer",
+      "version": "0.1.0",
+      "slug": "letter-composer",
+      "sourcePath": "kits/correspondence/letter-composer",
+      "sha256": "7eec781c79d86f174cb80e0d8d226d47d62a9ca1aeec0869e925e4cb5c75ac02",
+      "archive": "brajesh31-dev-wla-letter-composer-0.1.0.tgz",
+      "archiveSize": 4104,
+      "sourceCommit": "53ed5d6c1aaa580c627a121db1f3c4304e394424"
+    },
+    {
+      "name": "@brajesh31-dev/wla-letter-pagination",
+      "version": "0.1.0",
+      "slug": "letter-pagination",
+      "sourcePath": "kits/correspondence/letter-pagination",
+      "sha256": "f8326ae9ad1d757632365de03648a7461469ed18b989e9d8818524f6274b3e20",
+      "archive": "brajesh31-dev-wla-letter-pagination-0.1.0.tgz",
+      "archiveSize": 3945,
+      "sourceCommit": "508db2eb9b4e27a81d95b3ec01b9044cfa1e364e"
+    },
+    {
+      "name": "@brajesh31-dev/wla-letter-stack",
+      "version": "0.1.0",
+      "slug": "letter-stack",
+      "sourcePath": "kits/correspondence/letter-stack",
+      "sha256": "7e034844ac4f969f28be5135774b55594ac6e45ebef74eda5aea6c16b826dfac",
+      "archive": "brajesh31-dev-wla-letter-stack-0.1.0.tgz",
+      "archiveSize": 4432,
+      "sourceCommit": "ae8b8fdf9e22549ee584711e4e0f757e5d6d5bd9"
+    },
+    {
+      "name": "@brajesh31-dev/wla-message-status",
+      "version": "0.1.0",
+      "slug": "message-status",
+      "sourcePath": "kits/correspondence/message-status",
+      "sha256": "b3be416bb5de32500fe851fd1b837861e076b708aff063d7139965131fd6f8b6",
+      "archive": "brajesh31-dev-wla-message-status-0.1.0.tgz",
+      "archiveSize": 3985,
+      "sourceCommit": "7983f4d5ad1c3f3707f4ed00559c26728d555808"
+    },
+    {
+      "name": "@brajesh31-dev/wla-postmark-clock",
+      "version": "0.1.0",
+      "slug": "postmark-clock",
+      "sourcePath": "kits/correspondence/postmark-clock",
+      "sha256": "7f9f12a32e2f9a2d548a8cdeb12517c051f733c95b99d578b4664048a9755589",
+      "archive": "brajesh31-dev-wla-postmark-clock-0.1.0.tgz",
+      "archiveSize": 4108,
+      "sourceCommit": "06dd642a4b0b1cc2f1537bf3499ac7eec1c8e4c5"
+    },
+    {
+      "name": "@brajesh31-dev/wla-reply-thread",
+      "version": "0.1.0",
+      "slug": "reply-thread",
+      "sourcePath": "kits/correspondence/reply-thread",
+      "sha256": "bc7828b682bdb56aa241dee3618907cedb2bf733858c75efc9e5b70c0b972deb",
+      "archive": "brajesh31-dev-wla-reply-thread-0.1.0.tgz",
+      "archiveSize": 4350,
+      "sourceCommit": "153d8faec2801397a650816e55c26dee341a2830"
+    },
+    {
+      "name": "@brajesh31-dev/wla-ribbon-toggle",
+      "version": "0.1.0",
+      "slug": "ribbon-toggle",
+      "sourcePath": "kits/correspondence/ribbon-toggle",
+      "sha256": "1ed8ca9170178d78af60aba636c51b74f5df6e19b9eb72b5e1b31edd9649bf10",
+      "archive": "brajesh31-dev-wla-ribbon-toggle-0.1.0.tgz",
+      "archiveSize": 3788,
+      "sourceCommit": "a81dca8ee48dbbe8adba8b4825b5e34d98283e49"
+    },
+    {
+      "name": "@brajesh31-dev/wla-script-size",
+      "version": "0.1.0",
+      "slug": "script-size",
+      "sourcePath": "kits/correspondence/script-size",
+      "sha256": "0a43eaf2f5f2115c0e8f188a9e8ef76b27fdcaa315483cf3c3b107d22c291ea1",
+      "archive": "brajesh31-dev-wla-script-size-0.1.0.tgz",
+      "archiveSize": 3909,
+      "sourceCommit": "753e58a7bd7c2c70111b06db64d3f20acafbc94b"
+    },
+    {
+      "name": "@brajesh31-dev/wla-seal-press",
+      "version": "0.1.0",
+      "slug": "seal-press",
+      "sourcePath": "kits/correspondence/seal-press",
+      "sha256": "2a5fecc1741e23343fc7b37df6028e222380107bd9787e7499f59bc0f9559631",
+      "archive": "brajesh31-dev-wla-seal-press-0.1.0.tgz",
+      "archiveSize": 5133,
+      "sourceCommit": "19dd8f00b7dda4da75e7c81ef4205d21ea5e6d52"
+    },
+    {
+      "name": "@brajesh31-dev/wla-signature-field",
+      "version": "0.1.0",
+      "slug": "signature-field",
+      "sourcePath": "kits/correspondence/signature-field",
+      "sha256": "e7948ea9baff8f7db0d3e1c15707995ad1e5bd603ac65e5da24f1e68b9821ca9",
+      "archive": "brajesh31-dev-wla-signature-field-0.1.0.tgz",
+      "archiveSize": 4342,
+      "sourceCommit": "c7399cde541613f04f92e744d8c478a6ff3d333c"
+    },
+    {
+      "name": "@brajesh31-dev/wla-stamp-composer",
+      "version": "0.1.0",
+      "slug": "stamp-composer",
+      "sourcePath": "kits/correspondence/stamp-composer",
+      "sha256": "5ff6a89ecb1002524b356afd18af77cf2d8b8965eacab017d40d4c416747b1cc",
+      "archive": "brajesh31-dev-wla-stamp-composer-0.1.0.tgz",
+      "archiveSize": 4129,
+      "sourceCommit": "a0b39129f241d61544980bfbd6861fadf8c512dc"
+    },
+    {
+      "name": "@brajesh31-dev/wla-stationery-grid",
+      "version": "0.1.0",
+      "slug": "stationery-grid",
+      "sourcePath": "kits/correspondence/stationery-grid",
+      "sha256": "436bf49c270962e5b6f0c54d13c79b23ab95f05e4d7f6e83f5b4c566adb18c2a",
+      "archive": "brajesh31-dev-wla-stationery-grid-0.1.0.tgz",
+      "archiveSize": 4368,
+      "sourceCommit": "87540327c1a194b267142dcc889d8da1e5b76c11"
+    },
+    {
+      "name": "@brajesh31-dev/wla-batch-selector",
+      "version": "0.1.0",
+      "slug": "batch-selector",
+      "sourcePath": "kits/dispatch/batch-selector",
+      "sha256": "cdd22291e2c2cf4f771f1432172a775125132ae9d21b8e97e854408c7e751a14",
+      "archive": "brajesh31-dev-wla-batch-selector-0.1.0.tgz",
+      "archiveSize": 4532,
+      "sourceCommit": "71ca0c5ae8c90f03dc07456ec064d2e08f855286"
+    },
+    {
+      "name": "@brajesh31-dev/wla-compartment-selector",
+      "version": "0.1.0",
+      "slug": "compartment-selector",
+      "sourcePath": "kits/dispatch/compartment-selector",
+      "sha256": "9a66d613bc50923bd7fdedf840f9f7d732a21e11f3a5f825ef800f0336f6162e",
+      "archive": "brajesh31-dev-wla-compartment-selector-0.1.0.tgz",
+      "archiveSize": 4315,
+      "sourceCommit": "7f35843392504e4dec93d2489f899b298638ddeb"
+    },
+    {
+      "name": "@brajesh31-dev/wla-delivery-calendar",
+      "version": "0.1.0",
+      "slug": "delivery-calendar",
+      "sourcePath": "kits/dispatch/delivery-calendar",
+      "sha256": "ab271b13a1294a8d2e690591ed9f07f6e8bdb367e44f0aff8650f18be86e15e7",
+      "archive": "brajesh31-dev-wla-delivery-calendar-0.1.0.tgz",
+      "archiveSize": 4506,
+      "sourceCommit": "c36cc58462cdf25277796f2b70814bd5ec6e48fa"
+    },
+    {
+      "name": "@brajesh31-dev/wla-delivery-milestones",
+      "version": "0.1.0",
+      "slug": "delivery-milestones",
+      "sourcePath": "kits/dispatch/delivery-milestones",
+      "sha256": "f1035e039980801c2acb03b50971918860853f3f3f0b494203c50d2e96a85cdb",
+      "archive": "brajesh31-dev-wla-delivery-milestones-0.1.0.tgz",
+      "archiveSize": 4352,
+      "sourceCommit": "96fd00276ee58d9ff59293492a1d1978fa97d2e4"
+    },
+    {
+      "name": "@brajesh31-dev/wla-destination-matrix",
+      "version": "0.1.0",
+      "slug": "destination-matrix",
+      "sourcePath": "kits/dispatch/destination-matrix",
+      "sha256": "be215e36efb8a5634f1aacf1f11091dfd7df7a21ccbcb399b3ccd2db6ac14262",
+      "archive": "brajesh31-dev-wla-destination-matrix-0.1.0.tgz",
+      "archiveSize": 4801,
+      "sourceCommit": "4d8401787568fbccbce0e931a7885105d9d1a4a0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-dispatch-filter",
+      "version": "0.2.0",
+      "slug": "dispatch-filter",
+      "sourcePath": "kits/dispatch/dispatch-filter",
+      "sha256": "bb94b4114d58fa50cba0c565bca446591505ba0f0ccf00d2a884fd6b09a5da69",
+      "archive": "brajesh31-dev-wla-dispatch-filter-0.2.0.tgz",
+      "archiveSize": 4534,
+      "sourceCommit": "2988d723bea55426675cb0b31ef52b5a5c342838"
+    },
+    {
+      "name": "@brajesh31-dev/wla-dispatch-window",
+      "version": "0.1.0",
+      "slug": "dispatch-window",
+      "sourcePath": "kits/dispatch/dispatch-window",
+      "sha256": "1128640b9a4160036ea6dda3f4f05be865715fe7cd28e2b7b79f7552acb61747",
+      "archive": "brajesh31-dev-wla-dispatch-window-0.1.0.tgz",
+      "archiveSize": 4611,
+      "sourceCommit": "32bc9e7686154997942f5fdca9ce484448abf051"
+    },
+    {
+      "name": "@brajesh31-dev/wla-label-duplex",
+      "version": "0.1.0",
+      "slug": "label-duplex",
+      "sourcePath": "kits/dispatch/label-duplex",
+      "sha256": "05ad799b1c3a278b7598127b0e7489b7fd1348f5c2d9decd567c4e9c26ade9ea",
+      "archive": "brajesh31-dev-wla-label-duplex-0.1.0.tgz",
+      "archiveSize": 4028,
+      "sourceCommit": "5a003c9be156cfd67fbcaa205aad8b0330ac4450"
+    },
+    {
+      "name": "@brajesh31-dev/wla-label-format",
+      "version": "0.1.0",
+      "slug": "label-format",
+      "sourcePath": "kits/dispatch/label-format",
+      "sha256": "fd885ed201513e50c29c30f60641fdeae07dc5b4d562fc9eea08c56e2bdaf3a2",
+      "archive": "brajesh31-dev-wla-label-format-0.1.0.tgz",
+      "archiveSize": 4096,
+      "sourceCommit": "c1c83b5b44a344b2df4c6ce250f343e3cd8af3a2"
+    },
+    {
+      "name": "@brajesh31-dev/wla-parcel-compare",
+      "version": "0.1.0",
+      "slug": "parcel-compare",
+      "sourcePath": "kits/dispatch/parcel-compare",
+      "sha256": "43f4ae045cf593efb215eeb41d158a5b767215b111d701a45b8f3ba7c5baddb7",
+      "archive": "brajesh31-dev-wla-parcel-compare-0.1.0.tgz",
+      "archiveSize": 4515,
+      "sourceCommit": "373c05f38edb12b4be17e81ac00dde719bdfcd3b"
+    },
+    {
+      "name": "@brajesh31-dev/wla-parcel-counter",
+      "version": "0.1.0",
+      "slug": "parcel-counter",
+      "sourcePath": "kits/dispatch/parcel-counter",
+      "sha256": "558a1e192a7479b8f8ab27409bebab367757c9dbc601f4867b0c4c886f48f96e",
+      "archive": "brajesh31-dev-wla-parcel-counter-0.1.0.tgz",
+      "archiveSize": 4195,
+      "sourceCommit": "f0ce012040932a9cae45e8593eeb64277553233e"
+    },
+    {
+      "name": "@brajesh31-dev/wla-parcel-dimensions",
+      "version": "0.1.0",
+      "slug": "parcel-dimensions",
+      "sourcePath": "kits/dispatch/parcel-dimensions",
+      "sha256": "50cb64b24955b13adacdfb8bf0b3e6a1536adbef9f2cafa3244e3351ce16b03f",
+      "archive": "brajesh31-dev-wla-parcel-dimensions-0.1.0.tgz",
+      "archiveSize": 4356,
+      "sourceCommit": "ddae2746ba6e9db03c0c2a8344ea4656b4a63f7a"
+    },
+    {
+      "name": "@brajesh31-dev/wla-pickup-queue",
+      "version": "0.1.0",
+      "slug": "pickup-queue",
+      "sourcePath": "kits/dispatch/pickup-queue",
+      "sha256": "1742ed777d92b86eca8b0b1334116c9cc97c441ad246ed80babed2bcc4ca25d1",
+      "archive": "brajesh31-dev-wla-pickup-queue-0.1.0.tgz",
+      "archiveSize": 4114,
+      "sourceCommit": "8eb47436b1843da8b5f68fb575cb76c5ef25b7c2"
+    },
+    {
+      "name": "@brajesh31-dev/wla-route-legend",
+      "version": "0.1.0",
+      "slug": "route-legend",
+      "sourcePath": "kits/dispatch/route-legend",
+      "sha256": "92caf124aa0d78328ad5f9b9ec739db29b6fb6b670ae4a253fe99ed76b49c46f",
+      "archive": "brajesh31-dev-wla-route-legend-0.1.0.tgz",
+      "archiveSize": 4503,
+      "sourceCommit": "abe918975e322de0297904667ba03914a391d021"
+    },
+    {
+      "name": "@brajesh31-dev/wla-route-map",
+      "version": "0.1.1",
+      "slug": "route-map",
+      "sourcePath": "kits/dispatch/route-map",
+      "sha256": "8e6831d46a2705aa7e390d493a44bcb02ff45ce9e516a39d2aa3e6834f05891a",
+      "archive": "brajesh31-dev-wla-route-map-0.1.1.tgz",
+      "archiveSize": 5023,
+      "sourceCommit": "ba1c1644de1cf4e5777b6faba068c71395f1c588"
+    },
+    {
+      "name": "@brajesh31-dev/wla-route-sequence",
+      "version": "0.1.0",
+      "slug": "route-sequence",
+      "sourcePath": "kits/dispatch/route-sequence",
+      "sha256": "360b962b7085158fd69d30c1be48678f2e91be0d59296ddf18e92e61496942bd",
+      "archive": "brajesh31-dev-wla-route-sequence-0.1.0.tgz",
+      "archiveSize": 4229,
+      "sourceCommit": "4e71bc658dd2a359bdf558c058c70ef76c450988"
+    },
+    {
+      "name": "@brajesh31-dev/wla-sortable-dispatch-table",
+      "version": "0.1.0",
+      "slug": "sortable-dispatch-table",
+      "sourcePath": "kits/dispatch/sortable-dispatch-table",
+      "sha256": "ed078d5708ec6c7af5bbd07f1055d7b4086c350194a87e90d171c8dcd1085462",
+      "archive": "brajesh31-dev-wla-sortable-dispatch-table-0.1.0.tgz",
+      "archiveSize": 4473,
+      "sourceCommit": "691d88c8cf510a98b6c4ae51dec6305af63ab49c"
+    },
+    {
+      "name": "@brajesh31-dev/wla-timeline-range",
+      "version": "0.1.0",
+      "slug": "timeline-range",
+      "sourcePath": "kits/dispatch/timeline-range",
+      "sha256": "e4a468960485c6d0482d30c7de22355d7eb7b7763db856279f4717f7f1969189",
+      "archive": "brajesh31-dev-wla-timeline-range-0.1.0.tgz",
+      "archiveSize": 3991,
+      "sourceCommit": "9637086cd55d6ca3247b29b69c331af74de74632"
+    },
+    {
+      "name": "@brajesh31-dev/wla-weight-bands",
+      "version": "0.1.0",
+      "slug": "weight-bands",
+      "sourcePath": "kits/dispatch/weight-bands",
+      "sha256": "05ff14c3977aafe11a3f868f9458bda556c6896cc2a660773b3d55597fe8b8a4",
+      "archive": "brajesh31-dev-wla-weight-bands-0.1.0.tgz",
+      "archiveSize": 4345,
+      "sourceCommit": "c9a4f7e4e046cdef1001b791c110ebca022acf22"
+    },
+    {
+      "name": "@brajesh31-dev/wla-appointment-choice",
+      "version": "0.1.0",
+      "slug": "appointment-choice",
+      "sourcePath": "kits/planning/appointment-choice",
+      "sha256": "1c25340f4efe77dc1338ab488f7cdcda4bb449d325608b24a762c0465194574f",
+      "archive": "brajesh31-dev-wla-appointment-choice-0.1.0.tgz",
+      "archiveSize": 4605,
+      "sourceCommit": "07d9ff27a46258b3f27fb1d9084f605eac76760c"
+    },
+    {
+      "name": "@brajesh31-dev/wla-atelier-budget",
+      "version": "0.1.0",
+      "slug": "atelier-budget",
+      "sourcePath": "kits/planning/atelier-budget",
+      "sha256": "c9fc7011abf3705571e8f91bd61af20465a6a6b9f8af0820f9e65856be1d0704",
+      "archive": "brajesh31-dev-wla-atelier-budget-0.1.0.tgz",
+      "archiveSize": 4550,
+      "sourceCommit": "839b862d9ecb040ec05af3824d3db628b0c3c9df"
+    },
+    {
+      "name": "@brajesh31-dev/wla-date-range",
+      "version": "0.1.0",
+      "slug": "date-range",
+      "sourcePath": "kits/planning/date-range",
+      "sha256": "8a50c06f5651b2f8e843d9baa05b61c88580b384b9972ed828deb496daeb233c",
+      "archive": "brajesh31-dev-wla-date-range-0.1.0.tgz",
+      "archiveSize": 4318,
+      "sourceCommit": "b4baac6fcd37c8307fe94315b2d04b93a3725664"
+    },
+    {
+      "name": "@brajesh31-dev/wla-day-schedule",
+      "version": "0.1.0",
+      "slug": "day-schedule",
+      "sourcePath": "kits/planning/day-schedule",
+      "sha256": "072f964c785c554e930b0f08481bad2b1359a21602e44d8c46b3c3c7ed4d612c",
+      "archive": "brajesh31-dev-wla-day-schedule-0.1.0.tgz",
+      "archiveSize": 4930,
+      "sourceCommit": "8a9ca05020fd0ba7066dddfb85e5c4ee5890eaea"
+    },
+    {
+      "name": "@brajesh31-dev/wla-deadline-sorter",
+      "version": "0.1.0",
+      "slug": "deadline-sorter",
+      "sourcePath": "kits/planning/deadline-sorter",
+      "sha256": "91bccce5c8b35f260a878dd8889874d6ecdfccdc6c47d12b877e0ed29b70ecb7",
+      "archive": "brajesh31-dev-wla-deadline-sorter-0.1.0.tgz",
+      "archiveSize": 4372,
+      "sourceCommit": "97acda5e0de6e49a88cfb297355a39c7aeae50f4"
+    },
+    {
+      "name": "@brajesh31-dev/wla-inventory-editor",
+      "version": "0.1.0",
+      "slug": "inventory-editor",
+      "sourcePath": "kits/planning/inventory-editor",
+      "sha256": "82a6f93dc664dc951df5664f7a341345389dd28ce8b31af330121e441b52cea3",
+      "archive": "brajesh31-dev-wla-inventory-editor-0.1.0.tgz",
+      "archiveSize": 4244,
+      "sourceCommit": "903b63afb31fd7b041d3a99e4b82449538244fb0"
+    },
+    {
+      "name": "@brajesh31-dev/wla-overlap-checker",
+      "version": "0.1.0",
+      "slug": "overlap-checker",
+      "sourcePath": "kits/planning/overlap-checker",
+      "sha256": "725b146a9dc66690fc163592e204781450996486eed4ba83b1e3a0f32ff4833f",
+      "archive": "brajesh31-dev-wla-overlap-checker-0.1.0.tgz",
+      "archiveSize": 4347,
+      "sourceCommit": "8e14dacdd8a83844c95f0c4ea9dc4ebe55cd7a2d"
+    },
+    {
+      "name": "@brajesh31-dev/wla-planning-summary",
+      "version": "0.1.0",
+      "slug": "planning-summary",
+      "sourcePath": "kits/planning/planning-summary",
+      "sha256": "c89402d29655b8e7e7978ae77eedd9f0accae4908ac989e312ba38e8c03ffe09",
+      "archive": "brajesh31-dev-wla-planning-summary-0.1.0.tgz",
+      "archiveSize": 4328,
+      "sourceCommit": "ae7ec6be931ddad2fa6550773621b2d83a6be6dc"
+    },
+    {
+      "name": "@brajesh31-dev/wla-progress-compare",
+      "version": "0.1.0",
+      "slug": "progress-compare",
+      "sourcePath": "kits/planning/progress-compare",
+      "sha256": "c186e05337b6fe9c0381c8eceec999abf8e35490daf8a7cd85cecbb229308b7e",
+      "archive": "brajesh31-dev-wla-progress-compare-0.1.0.tgz",
+      "archiveSize": 4153,
+      "sourceCommit": "4637469c1dd19727fca5ee8ff933fe3b718dd15e"
+    },
+    {
+      "name": "@brajesh31-dev/wla-resource-assignment",
+      "version": "0.1.0",
+      "slug": "resource-assignment",
+      "sourcePath": "kits/planning/resource-assignment",
+      "sha256": "7567553c372d6e403dc8c928456ee777611bb9f3917ea00c2514401044a0c7db",
+      "archive": "brajesh31-dev-wla-resource-assignment-0.1.0.tgz",
+      "archiveSize": 4571,
+      "sourceCommit": "0294192989a93170459b67092a4cecdacc739a10"
+    },
+    {
+      "name": "@brajesh31-dev/wla-stage-history",
+      "version": "0.1.0",
+      "slug": "stage-history",
+      "sourcePath": "kits/planning/stage-history",
+      "sha256": "89d676fd40fafeea994994df9f02fae6dc1ee33005eec0cacff4d18cd40dfe8b",
+      "archive": "brajesh31-dev-wla-stage-history-0.1.0.tgz",
+      "archiveSize": 3974,
+      "sourceCommit": "ef7b15d39065f06e3ed2d74df6ec1337dbdd9c01"
+    },
+    {
+      "name": "@brajesh31-dev/wla-task-notes",
+      "version": "0.1.0",
+      "slug": "task-notes",
+      "sourcePath": "kits/planning/task-notes",
+      "sha256": "9071ed3ce9c31f72e96295039b29ee90e0a1c72c3ffc0de13697f102265b395b",
+      "archive": "brajesh31-dev-wla-task-notes-0.1.0.tgz",
+      "archiveSize": 4645,
+      "sourceCommit": "22453dcf3d5d2bd2ab1fac1b17b2df4c9b12acfe"
+    },
+    {
+      "name": "@brajesh31-dev/wla-task-priority",
+      "version": "0.1.0",
+      "slug": "task-priority",
+      "sourcePath": "kits/planning/task-priority",
+      "sha256": "00fe06412275e9f5131b7ac5c30111c3a84e61e931cd1700b2363a4212ced1bc",
+      "archive": "brajesh31-dev-wla-task-priority-0.1.0.tgz",
+      "archiveSize": 4219,
+      "sourceCommit": "7c3f84d4091b51bdcc5c29c1ed0b07b39da596f3"
+    },
+    {
+      "name": "@brajesh31-dev/wla-weekly-goal",
+      "version": "0.1.0",
+      "slug": "weekly-goal",
+      "sourcePath": "kits/planning/weekly-goal",
+      "sha256": "a303973935f51efa7cef93160a12f6763b554ac86bf73198a8f77e42e530d65c",
+      "archive": "brajesh31-dev-wla-weekly-goal-0.1.0.tgz",
+      "archiveSize": 3867,
+      "sourceCommit": "1fc0c01740a11feb1ac91251f7b23bd846c01fce"
+    },
+    {
+      "name": "@brajesh31-dev/wla-workload-gauge",
+      "version": "0.1.0",
+      "slug": "workload-gauge",
+      "sourcePath": "kits/planning/workload-gauge",
+      "sha256": "f99d22b09d934ce0a8537a8d4d10d9cfe8b130b12a8bba92cbe67876c4b5eb03",
+      "archive": "brajesh31-dev-wla-workload-gauge-0.1.0.tgz",
+      "archiveSize": 4057,
+      "sourceCommit": "cddeecc42527dfc745769f690c9901385c0ac931"
+    },
+    {
+      "name": "@brajesh31-dev/wla-workroom-board",
+      "version": "0.1.0",
+      "slug": "workroom-board",
+      "sourcePath": "kits/planning/workroom-board",
+      "sha256": "93692a78715860b875bd5d1319d14916d42b467e526aaa24830b2425c4a7f1d5",
+      "archive": "brajesh31-dev-wla-workroom-board-0.1.0.tgz",
+      "archiveSize": 4222,
+      "sourceCommit": "53c157edc539c378e04dd6a2e0dbab6cae92465a"
+    },
+    {
+      "name": "@brajesh31-dev/wla-workroom-checklist",
+      "version": "0.1.0",
+      "slug": "workroom-checklist",
+      "sourcePath": "kits/planning/workroom-checklist",
+      "sha256": "7ea5b7901f0603063c65e1d576940e2ebf12549a171e930ee2f0f83995334b80",
+      "archive": "brajesh31-dev-wla-workroom-checklist-0.1.0.tgz",
+      "archiveSize": 4718,
+      "sourceCommit": "7d3b30366b537284d65b655f96951d2107182f96"
+    },
+    {
+      "name": "@brajesh31-dev/wla-annotation-list",
+      "version": "0.1.0",
+      "slug": "annotation-list",
+      "sourcePath": "kits/reading-room/annotation-list",
+      "sha256": "a8f4fcdfa297608bbf674da164054e48baf2437e6a9050c96bc0fec22cc78629",
+      "archive": "brajesh31-dev-wla-annotation-list-0.1.0.tgz",
+      "archiveSize": 4248,
+      "sourceCommit": "62aa3b99ac3594931ed703e4555b5c3fd62b9693"
+    },
+    {
+      "name": "@brajesh31-dev/wla-book-spine-picker",
+      "version": "0.1.0",
+      "slug": "book-spine-picker",
+      "sourcePath": "kits/reading-room/book-spine-picker",
+      "sha256": "882dbd8ee763ae586966f97409ddde1bdc5c2889519f522bc88f6477c90361d2",
+      "archive": "brajesh31-dev-wla-book-spine-picker-0.1.0.tgz",
+      "archiveSize": 4565,
+      "sourceCommit": "1ca17b679dad2fb8ae20c7f593f2990371d11fa4"
+    },
+    {
+      "name": "@brajesh31-dev/wla-chapter-outline",
+      "version": "0.1.0",
+      "slug": "chapter-outline",
+      "sourcePath": "kits/reading-room/chapter-outline",
+      "sha256": "a70d5727d36920f2453252600058da960508a8a32ff3dcdacdbf4c45483fd8ec",
+      "archive": "brajesh31-dev-wla-chapter-outline-0.1.0.tgz",
+      "archiveSize": 4185,
+      "sourceCommit": "0341415a411dcb1fdcc7158da40678ce14175deb"
+    },
+    {
+      "name": "@brajesh31-dev/wla-chapter-search",
+      "version": "0.1.0",
+      "slug": "chapter-search",
+      "sourcePath": "kits/reading-room/chapter-search",
+      "sha256": "216a3c745bdc52eab2c5bd167179db3306c138ceb40417cea672302e64d52285",
+      "archive": "brajesh31-dev-wla-chapter-search-0.1.0.tgz",
+      "archiveSize": 4256,
+      "sourceCommit": "d2525a0fafd4f736238dfc7ef3d30a2020bcf1e4"
+    },
+    {
+      "name": "@brajesh31-dev/wla-font-switch",
+      "version": "0.1.0",
+      "slug": "font-switch",
+      "sourcePath": "kits/reading-room/font-switch",
+      "sha256": "5b84f558450bf9dd48e4565ed9fb0a810670a23be8273debc2725abda7137222",
+      "archive": "brajesh31-dev-wla-font-switch-0.1.0.tgz",
+      "archiveSize": 3830,
+      "sourceCommit": "6642913042efa277d02c7a9fc9b9f8c74ef4ec3a"
+    },
+    {
+      "name": "@brajesh31-dev/wla-footnote-viewer",
+      "version": "0.1.0",
+      "slug": "footnote-viewer",
+      "sourcePath": "kits/reading-room/footnote-viewer",
+      "sha256": "457fab98a7090bb8b7ee813df5a92c11cfa9cf87efecee811a1b1366d1384ed5",
+      "archive": "brajesh31-dev-wla-footnote-viewer-0.1.0.tgz",
+      "archiveSize": 4150,
+      "sourceCommit": "eab8b7ebce802ddaddce484e71ccec8fe3115164"
+    },
+    {
+      "name": "@brajesh31-dev/wla-index-navigator",
+      "version": "0.1.0",
+      "slug": "index-navigator",
+      "sourcePath": "kits/reading-room/index-navigator",
+      "sha256": "43f7031613d72e01e2d801709d2d8b022d171dc5d72d28cb441b4ed7723e8228",
+      "archive": "brajesh31-dev-wla-index-navigator-0.1.0.tgz",
+      "archiveSize": 4377,
+      "sourceCommit": "25a6c781ccd2cd2ae48f29631ec6d36f701dcdf5"
+    },
+    {
+      "name": "@brajesh31-dev/wla-page-spread",
+      "version": "0.1.0",
+      "slug": "page-spread",
+      "sourcePath": "kits/reading-room/page-spread",
+      "sha256": "220483308eededa30917ce1dd72d9633bd2c7bbc4b38c387d188b819320033aa",
+      "archive": "brajesh31-dev-wla-page-spread-0.1.0.tgz",
+      "archiveSize": 4264,
+      "sourceCommit": "478754c819bafbb9b5bdb5923f8008a469046a1b"
+    },
+    {
+      "name": "@brajesh31-dev/wla-page-zoom",
+      "version": "0.1.0",
+      "slug": "page-zoom",
+      "sourcePath": "kits/reading-room/page-zoom",
+      "sha256": "9dba9b990b6662ff590c9b2fe88ffacefef7101bab2514fc3218007c9eb3541c",
+      "archive": "brajesh31-dev-wla-page-zoom-0.1.0.tgz",
+      "archiveSize": 3944,
+      "sourceCommit": "bedc2ee9df30db3069093bf24e02e36e336e0673"
+    },
+    {
+      "name": "@brajesh31-dev/wla-passage-checklist",
+      "version": "0.1.0",
+      "slug": "passage-checklist",
+      "sourcePath": "kits/reading-room/passage-checklist",
+      "sha256": "c31f80d639dd08b23e9615b8a09fbcfa46fbe80aa971ea79b8c6000e8ee68081",
+      "archive": "brajesh31-dev-wla-passage-checklist-0.1.0.tgz",
+      "archiveSize": 4439,
+      "sourceCommit": "1b0ba02735eb4e87483617e5051345164ca987b1"
+    },
+    {
+      "name": "@brajesh31-dev/wla-quote-card",
+      "version": "0.1.0",
+      "slug": "quote-card",
+      "sourcePath": "kits/reading-room/quote-card",
+      "sha256": "ffb43f3e42e5080fb960a590fd6b3ff39f1e15b269d958c1855f30baa8ee0d91",
+      "archive": "brajesh31-dev-wla-quote-card-0.1.0.tgz",
+      "archiveSize": 4003,
+      "sourceCommit": "f23be99b7c67f0794f153f8ff26b54596e03777b"
+    },
+    {
+      "name": "@brajesh31-dev/wla-reader-settings",
+      "version": "0.1.0",
+      "slug": "reader-settings",
+      "sourcePath": "kits/reading-room/reader-settings",
+      "sha256": "19e48c52b82bd073a683a5b3562a571cf2abfffbf19436040a091e2ab9c965e3",
+      "archive": "brajesh31-dev-wla-reader-settings-0.1.0.tgz",
+      "archiveSize": 4292,
+      "sourceCommit": "77e718518d6f6279d2629308e2f95aa7d5a0cfdd"
+    },
+    {
+      "name": "@brajesh31-dev/wla-reading-bookmark",
+      "version": "0.1.0",
+      "slug": "reading-bookmark",
+      "sourcePath": "kits/reading-room/reading-bookmark",
+      "sha256": "5e8ae5b3107c0057d2ac7b6d361f16c1215c10bf82c556e403580c513663428d",
+      "archive": "brajesh31-dev-wla-reading-bookmark-0.1.0.tgz",
+      "archiveSize": 4222,
+      "sourceCommit": "8b4134f00cd7be150ac7bb60f89190bbe20e89ea"
+    },
+    {
+      "name": "@brajesh31-dev/wla-reading-drawer",
+      "version": "0.1.0",
+      "slug": "reading-drawer",
+      "sourcePath": "kits/reading-room/reading-drawer",
+      "sha256": "73c37873fa8154121dd748dace048b022b12018c8b49a2034565c9358ee10c43",
+      "archive": "brajesh31-dev-wla-reading-drawer-0.1.0.tgz",
+      "archiveSize": 4266,
+      "sourceCommit": "fa08742570925048db613b93b36e658eef35a510"
+    },
+    {
+      "name": "@brajesh31-dev/wla-reading-mode",
+      "version": "0.1.0",
+      "slug": "reading-mode",
+      "sourcePath": "kits/reading-room/reading-mode",
+      "sha256": "2664a7afad675e843885e3ef1abb5b55e8102a19de9f57aa21ed4eb06dc15012",
+      "archive": "brajesh31-dev-wla-reading-mode-0.1.0.tgz",
+      "archiveSize": 4312,
+      "sourceCommit": "b35acf1b6a9ac4ddd28282c6a2478160aa9687f3"
+    },
+    {
+      "name": "@brajesh31-dev/wla-reading-progress",
+      "version": "0.1.0",
+      "slug": "reading-progress",
+      "sourcePath": "kits/reading-room/reading-progress",
+      "sha256": "ff1b5c82f916b51498a80a158e45504679a901d0c53baa8195a03d6c5f48ca9c",
+      "archive": "brajesh31-dev-wla-reading-progress-0.1.0.tgz",
+      "archiveSize": 4086,
+      "sourceCommit": "412baeb90f48d0417853a7c13b9b6deb68d760e7"
+    },
+    {
+      "name": "@brajesh31-dev/wla-reading-ruler",
+      "version": "0.1.0",
+      "slug": "reading-ruler",
+      "sourcePath": "kits/reading-room/reading-ruler",
+      "sha256": "ab142059ebc03d0a93061ae1e72cf142090cea842e9fbf76ddaf3b374444f6aa",
+      "archive": "brajesh31-dev-wla-reading-ruler-0.1.0.tgz",
+      "archiveSize": 3960,
+      "sourceCommit": "5fe08c6a97c5ab80ce816c18af5c383fd547d46e"
+    },
+    {
+      "name": "@brajesh31-dev/wla-reading-timer",
+      "version": "0.1.0",
+      "slug": "reading-timer",
+      "sourcePath": "kits/reading-room/reading-timer",
+      "sha256": "c2af1cb588bddd726fb3476da37ce7cd53f1ffd8c789d1548fb665975ddcfac6",
+      "archive": "brajesh31-dev-wla-reading-timer-0.1.0.tgz",
+      "archiveSize": 4058,
+      "sourceCommit": "4be7bc90ec8ebc940e5900439afe7d97ddeb2484"
+    },
+    {
+      "name": "@brajesh31-dev/wla-shelf-arrangement",
+      "version": "0.1.0",
+      "slug": "shelf-arrangement",
+      "sourcePath": "kits/reading-room/shelf-arrangement",
+      "sha256": "a2650fbe92ccbae1dfbab7b39b0e84f2ec3a6e46eaa6e8f5e27f7a6165bf99e6",
+      "archive": "brajesh31-dev-wla-shelf-arrangement-0.1.0.tgz",
+      "archiveSize": 4788,
+      "sourceCommit": "5b363d74d37367f4ca4eebd7cfd82aaa74c334ed"
+    },
+    {
+      "name": "@brajesh31-dev/wla-text-preview-truncation",
+      "version": "0.1.0",
+      "slug": "text-preview-truncation",
+      "sourcePath": "kits/reading-room/text-preview-truncation",
+      "sha256": "fd1e1ea9917bacdb3de89cfbf3698e62c7a84a79233b3862d2caeb9ccf48e59c",
+      "archive": "brajesh31-dev-wla-text-preview-truncation-0.1.0.tgz",
+      "archiveSize": 3924,
+      "sourceCommit": "d017ca3e86b8e882830e16512e24b1759cc75f39"
+    },
+    {
+      "name": "@brajesh31-dev/witch-letter-atelier-ui",
+      "version": "1.0.0",
+      "slug": "umbrella",
+      "sourcePath": ".",
+      "sha256": "b1e7a412018b4c7eea1f599b853ffba85ad4a6e6e47fad7fdf1e835fac420105",
+      "archive": "brajesh31-dev-witch-letter-atelier-ui-1.0.0.tgz",
+      "archiveSize": 178662,
+      "sourceCommit": "ac3257500299eecbb5e15ed9487f8d1e43119dc7"
+    }
+  ],
+  "held": []
+}
