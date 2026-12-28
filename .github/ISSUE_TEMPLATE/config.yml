@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private security reporting policy
+    url: https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/blob/main/SECURITY.md
+    about: Do not disclose vulnerabilities or credentials in public issues.
+  - name: Support and troubleshooting
+    url: https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui/blob/main/SUPPORT.md
+    about: Check exact installed version and reproduction context first.
