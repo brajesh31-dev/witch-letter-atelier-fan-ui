@@ -36,4 +36,11 @@ Describe the path, input method, focus location, visible and spoken labels, brow
 
 ## What happens next
 
-A reproducible report should produce a narrow fix, independently observable browser test, and updated contract where needed. Existing published versions remain immutable. New versions or source fixes receive explicit provenance. The current preview's live count must not be advanced until its real hosted test and deployment gates pass.
+A reproducible report should produce a narrow fix, independently observable browser test, and updated contract where needed. Existing published versions remain immutable. New versions or source fixes receive explicit provenance. Historical production 97-component gallery evidence does not establish a newly changed source deployment; require exact current hosted gates before claiming new verification.
+
+
+## Installed-version and release questions
+
+Consult [installation](docs/INSTALLATION.md), [distribution](docs/DISTRIBUTION.md) and [troubleshooting](docs/TROUBLESHOOTING.md). GitHub historical version list differs across individuals; umbrella version 1.0.0. Do not assume latest source documentation was packed into any immutable historical archive. Individual release assets are proposed exact original registry bytes, not new registry package versions. No actual new individual release claimed. Personal/organization npm scope forms remain offline-only; do not point scoped clients to public npm to fix GitHub authentication errors.
+
+For metadata or broken demo links see [SEO and Pages](docs/SEO.md); for privacy [local data boundary](docs/PRIVACY.md).
